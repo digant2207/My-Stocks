@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "30-Nov-2026 04:16:01 PM IST (Indian Standard Time)",
+    "last_updated": "30-Nov-2026 04:31:19 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "26,150.55",
@@ -22,7 +22,7 @@ window.stockData = {
     "strong_buys_count": 46,
     "pattern_breakouts_count": 53,
     "upcoming_3d_events_count": 133,
-    "scan_time_seconds": 13.9
+    "scan_time_seconds": 22.4
   },
   "top_20_swing": [
     {
