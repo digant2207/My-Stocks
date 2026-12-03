@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "03-Dec-2026 08:42:06 AM IST (Indian Standard Time)",
+    "last_updated": "03-Dec-2026 09:06:29 AM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,670.00",
@@ -22,7 +22,7 @@
     "strong_buys_count": 35,
     "pattern_breakouts_count": 45,
     "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 19.1
+    "scan_time_seconds": 24.4
   },
   "top_20_swing": [
     {
@@ -7632,7 +7632,7 @@
       "macd_val": -20.34,
       "macd_signal": -64.5,
       "macd_hist": 44.17,
-      "pe_ratio": 35.54,
+      "pe_ratio": 35.71,
       "roe": 0.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -9119,7 +9119,7 @@
       "macd_val": 0.26,
       "macd_signal": 0.03,
       "macd_hist": 0.22,
-      "pe_ratio": 50.27,
+      "pe_ratio": 52.54,
       "roe": 12.1,
       "debt_to_equity": 0.27,
       "debt_status": "Low Debt (Healthy)",
@@ -10109,7 +10109,7 @@
       "macd_val": 2.34,
       "macd_signal": 1.45,
       "macd_hist": 0.88,
-      "pe_ratio": 35.71,
+      "pe_ratio": 37.53,
       "roe": 11.5,
       "debt_to_equity": 3.3,
       "debt_status": "High Debt Warning",
@@ -12645,7 +12645,7 @@
       "macd_val": -12.24,
       "macd_signal": -13.93,
       "macd_hist": 1.68,
-      "pe_ratio": 25.9,
+      "pe_ratio": 26.69,
       "roe": 9.4,
       "debt_to_equity": 0.55,
       "debt_status": "Moderate Debt",
