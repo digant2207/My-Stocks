@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "04-Dec-2026 04:15:56 PM IST (Indian Standard Time)",
+    "last_updated": "04-Dec-2026 04:31:18 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,698.90",
@@ -22,7 +22,7 @@ window.stockData = {
     "strong_buys_count": 31,
     "pattern_breakouts_count": 40,
     "upcoming_3d_events_count": 144,
-    "scan_time_seconds": 17.5
+    "scan_time_seconds": 16.9
   },
   "top_20_swing": [
     {
@@ -7136,7 +7136,7 @@ window.stockData = {
       "macd_val": 29.71,
       "macd_signal": 38.96,
       "macd_hist": -9.26,
-      "pe_ratio": 22.13,
+      "pe_ratio": 22.25,
       "roe": 5.8,
       "debt_to_equity": 0.17,
       "debt_status": "Low Debt (Healthy)",
@@ -9617,7 +9617,7 @@ window.stockData = {
       "macd_val": 0.75,
       "macd_signal": 5.18,
       "macd_hist": -4.44,
-      "pe_ratio": 16.1,
+      "pe_ratio": 16.0,
       "roe": 10.3,
       "debt_to_equity": 0.05,
       "debt_status": "Low Debt (Healthy)",
@@ -9697,7 +9697,7 @@ window.stockData = {
       "macd_val": 2.51,
       "macd_signal": 0.45,
       "macd_hist": 2.06,
-      "pe_ratio": 38.37,
+      "pe_ratio": 35.84,
       "roe": 3.8,
       "debt_to_equity": 0.57,
       "debt_status": "Moderate Debt",
