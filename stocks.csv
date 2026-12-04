@@ -22,6 +22,7 @@ BOROLTD.NS,Borosil Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 BOROSCI.NS,Borosil Scientific Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 CAMS.NS,Computer Age Management Services Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 CANBK.NS,Canara Bank,Spark Watchlist,Equity,Google Sheet Spark Stock List
+CDSL.NS,Central Depository Services (India) Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 CERA.NS,Cera Sanitaryware Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 CHEMCON.NS,Chemcon Speciality Chemicals Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 COCHINSHIP.NS,Cochin Shipyard Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
@@ -55,16 +56,17 @@ HBLENGINE.NS,HBL Engineering Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock
 HDFCBANK.NS,HDFC Bank Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 HDIL.NS,Housing Development & Infrastructure,Spark Watchlist,Equity,Google Sheet Spark Stock List
 HEROMOTOCO.NS,Hero Motocorp Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
+HINDCOPPER.NS,Hindustan Copper Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 HINDZINC.NS,Hindustan Zinc Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 HMAAGRO.NS,HMA Agro Industries Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 HPL.NS,HPL Electric & Power Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 IFCI.NS,IFCI Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
+IGARASHI.NS,Igarashi Motors India Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 IKIO.NS,IKIO Technologies Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 INDRAMEDCO.NS,Indraprastha Medical Corporation Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 INDUSINDBK.NS,Indusind Bank Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 INOXINDIA.NS,INOX India Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 INTLCONV.NS,International Conveyors Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
-IOC.NS,Indian Oil Corporation Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 IRCTC.NS,Indian Railway Ctrng nd Trsm Corp Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 IRFC.NS,Indian Railway Finance Corp Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 ITCHOTELS.NS,ITC Hotels Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
@@ -72,13 +74,15 @@ JAMNAAUTO.NS,Jamna Auto Industries Ltd,Spark Watchlist,Equity,Google Sheet Spark
 JAYBARMARU.NS,Jay Bharat Maruti Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 JINDALSAW.NS,Jindal SAW Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 JIOFIN.NS,Jio Financial Services Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
-JMA.NS,Jullundur Motor Agency (Delhi) Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 JPL.NS,Jio Platforms Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 JPOLYINVST.NS,Jindal Poly Investment & Finance Co Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 JYOTICNC.NS,Jyoti CNC Automation Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
+KALAMANDIR.NS,Sai Silks (Kalamandir) Limited,Spark Watchlist,Equity,Google Sheet Spark Stock List
+KAUSHALYA.NS,Kaushalya Infrastructure Dev Corp Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 KICL.NS,Kalyani Investment Company Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 KINGFA.NS,Kingfa Science and Technolgy (India) Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 KOKUYOCMLN.NS,Kokuyo Camlin Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
+KRN.NS,KRN Heat Exchanger and Refrigeration Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 KROSS.NS,Kross Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 KUANTUM.NS,Kuantum Papers Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 LAURUSLABS.NS,Laurus Labs Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
@@ -114,12 +118,10 @@ RCF.NS,Rashtriya Chemicals and Fertilizers Ltd,Spark Watchlist,Equity,Google She
 RCOM.NS,Reliance Communications Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 REDINGTON.NS,Redington Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 RELIANCE.NS,Reliance Industries Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
-RHFL.NS,Reliance Home Finance Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 RIIL.NS,Reliance Industrial Infrastructure Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 RML.NS,Rane (Madras) Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 RPOWER.NS,Reliance Power Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 RVNL.NS,Rail Vikas Nigam Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
-SADHNANIQ.NS,Sadhana Nitro Chem Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SAKSOFT.NS,Saksoft Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SANSTAR.NS,Sanstar Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SARDAEN.NS,Sarda Energy & Minerals Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
@@ -127,6 +129,7 @@ SBICARD.NS,SBI Cards and Payment Services Ltd,Spark Watchlist,Equity,Google Shee
 SHAILY.NS,Shaily Engineering Plastics Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SHAKTIPUMP.NS,Shakti Pumps (India) Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SHALBY.NS,Shalby Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
+SHANTIGEAR.NS,Shanthi Gears Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SHARDAMOTR.NS,Sharda Motor Industries Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SHRENIK.NS,Shrenik Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SHYAMCENT.NS,Shyam Century Ferrous Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
@@ -142,7 +145,6 @@ STAR.NS,Strides Pharma Science Ltd,Spark Watchlist,Equity,Google Sheet Spark Sto
 SUMEETINDS.NS,Sumeet Industries Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SUMMITSEC.NS,Summit Securities Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SUZLON.NS,Suzlon Energy Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
-SYMPHONY.NS,Symphony Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 SYNGENE.NS,Syngene International Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 TARIL.NS,Transformers and Rectifiers (India) Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 TATACONSUM.NS,Tata Consumer Products Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
@@ -150,7 +152,6 @@ TATAPOWER.NS,Tata Power Company Ltd,Spark Watchlist,Equity,Google Sheet Spark St
 UNIVPHOTO.NS,Universus Photo Imagings Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 UTKARSHBNK.NS,Utkarsh Small Finance Bank Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 VIJAYA.NS,Vijaya Diagnostic Centre Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
-VIRINCHI.NS,Virinchi Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 VMM.NS,Vishal Mega Mart Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 WAAREEENER.NS,Waaree Energies Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
 WIPRO.NS,Wipro Ltd,Spark Watchlist,Equity,Google Sheet Spark Stock List
