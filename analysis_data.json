@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "07-Dec-2026 04:46:02 PM IST (Indian Standard Time)",
+    "last_updated": "07-Dec-2026 07:47:01 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,921.20",
@@ -10,10 +10,10 @@
         "is_positive": true
       },
       "sensex": {
-        "price": "84,478.13",
-        "raw_price": 84478.13,
-        "change_pts": "+681.19",
-        "change_pct": "+0.81%",
+        "price": "84,199.85",
+        "raw_price": 84199.85,
+        "change_pts": "+402.91",
+        "change_pct": "+0.48%",
         "is_positive": true
       }
     },
@@ -22,7 +22,7 @@
     "strong_buys_count": 36,
     "pattern_breakouts_count": 43,
     "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 15.2
+    "scan_time_seconds": 19.3
   },
   "top_20_swing": [
     {
@@ -1178,7 +1178,7 @@
       "macd_val": 82.67,
       "macd_signal": 57.72,
       "macd_hist": 24.95,
-      "pe_ratio": 83.96,
+      "pe_ratio": 81.0,
       "roe": 23.6,
       "debt_to_equity": 0.02,
       "debt_status": "Low Debt (Healthy)",
@@ -1238,7 +1238,7 @@
         "\ud83c\udfaf RSI Bullish Momentum Zone: 68.0"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 84.0x"
+        "\u26a0\ufe0f High Valuation P/E: 81.0x"
       ]
     },
     {
@@ -2909,7 +2909,7 @@
       "macd_val": 82.67,
       "macd_signal": 57.72,
       "macd_hist": 24.95,
-      "pe_ratio": 83.96,
+      "pe_ratio": 81.0,
       "roe": 23.6,
       "debt_to_equity": 0.02,
       "debt_status": "Low Debt (Healthy)",
@@ -2969,7 +2969,7 @@
         "\ud83c\udfaf RSI Bullish Momentum Zone: 68.0"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 84.0x"
+        "\u26a0\ufe0f High Valuation P/E: 81.0x"
       ]
     },
     {
