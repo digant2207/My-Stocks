@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "08-Dec-2026 03:46:01 PM IST (Indian Standard Time)",
+    "last_updated": "08-Dec-2026 04:01:08 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,935.35",
@@ -10,10 +10,10 @@
         "is_positive": true
       },
       "sensex": {
-        "price": "84,525.00",
-        "raw_price": 84525.0,
-        "change_pts": "+325.15",
-        "change_pct": "+0.39%",
+        "price": "84,539.02",
+        "raw_price": 84539.02,
+        "change_pts": "+339.17",
+        "change_pct": "+0.40%",
         "is_positive": true
       }
     },
@@ -22,7 +22,7 @@
     "strong_buys_count": 36,
     "pattern_breakouts_count": 36,
     "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 18.5
+    "scan_time_seconds": 18.8
   },
   "top_20_swing": [
     {
@@ -7148,8 +7148,8 @@
       "day_change_pct": -0.34,
       "day_high": 734.55,
       "day_low": 720.0,
-      "volume": 841034,
-      "vol_1m_avg": 1848434,
+      "volume": 834658,
+      "vol_1m_avg": 1848115,
       "vol_surge_ratio": 0.45,
       "52w_high": 844.9,
       "52w_low": 603.67,
@@ -10287,9 +10287,9 @@
       "day_change_pct": 2.05,
       "day_high": 269.95,
       "day_low": 261.85,
-      "volume": 4354555,
-      "vol_1m_avg": 4176426,
-      "vol_surge_ratio": 1.04,
+      "volume": 4293873,
+      "vol_1m_avg": 4173392,
+      "vol_surge_ratio": 1.03,
       "52w_high": 338.6,
       "52w_low": 229.2,
       "sma_20": 274.49,
@@ -10330,7 +10330,7 @@
       "swing_stoploss": 253.59,
       "breakout_proximity_pct": 8.9,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 39.2,
+      "breakout_readiness_score": 39.0,
       "composite_score": 33,
       "long_term_signal": "REDUCE / AVOID",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -10347,7 +10347,7 @@
           "impact_reason": "Beating growth expectations provides positive fundamental momentum."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9292.69** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 1.04x. \u2022 **Sell/Stop Loss Trigger:** \u20b9253.59 \u2022 **Target 1:** \u20b9288.64 \u2022 **Target 2:** \u20b9305.03",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9292.69** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 1.03x. \u2022 **Sell/Stop Loss Trigger:** \u20b9253.59 \u2022 **Target 1:** \u20b9288.64 \u2022 **Target 2:** \u20b9305.03",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+32.4%) & Revenue (+31.4%)",
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +32.4%)"
