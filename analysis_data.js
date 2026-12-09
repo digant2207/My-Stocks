@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "09-Dec-2026 04:16:20 PM IST (Indian Standard Time)",
+    "last_updated": "09-Dec-2026 04:31:17 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,963.35",
@@ -17,12 +17,12 @@ window.stockData = {
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 159,
+    "total_stocks_scanned": 158,
     "swing_top_20_count": 20,
     "strong_buys_count": 36,
     "pattern_breakouts_count": 45,
-    "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 34.7
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 20.3
   },
   "top_20_swing": [
     {
@@ -11751,91 +11751,6 @@ window.stockData = {
       ]
     },
     {
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 407.0,
-      "prev_close": 402.5,
-      "day_change_pct": 1.12,
-      "day_high": 407.65,
-      "day_low": 394.5,
-      "volume": 688733,
-      "vol_1m_avg": 870207,
-      "vol_surge_ratio": 0.79,
-      "52w_high": 476.9,
-      "52w_low": 195.73,
-      "sma_20": 412.8,
-      "sma_50": 414.82,
-      "sma_200": 350.25,
-      "rsi_14": 47.1,
-      "macd_val": -1.29,
-      "macd_signal": 0.2,
-      "macd_hist": -1.48,
-      "pe_ratio": 35.18,
-      "roe": 11.5,
-      "debt_to_equity": 3.3,
-      "debt_status": "High Debt Warning",
-      "debt_score_penalty": 15,
-      "rev_growth_yoy": 89.6,
-      "earnings_growth_yoy": 99.5,
-      "dividend_yield": 5.0,
-      "promoter_holding": 71.6,
-      "institutional_holding": 20.6,
-      "pledged_pct": 0.0,
-      "primary_pattern": "NR7 Range Expansion \ud83d\udca5",
-      "pattern_bias": "Volatility Surge \u26a1",
-      "pattern_confidence": 75,
-      "breakout_level": 407.0,
-      "pattern_description": "NR7 (7-Day Narrowest Range) explosive expansion breakout.",
-      "accumulation_status": "Moderate Buying Interest \ud83d\udfe2",
-      "is_volume_dryup": false,
-      "breakout_summary": "NR7 Volatility Expansion \ud83d\udca5",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": true,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 407.0,
-      "sell_trigger_price": 392.67,
-      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
-      "swing_target_1": 441.03,
-      "swing_target_2": 468.87,
-      "swing_stoploss": 392.67,
-      "breakout_proximity_pct": 0.0,
-      "is_near_breakout_zone": true,
-      "breakout_readiness_score": 131.3,
-      "composite_score": 29,
-      "long_term_signal": "REDUCE / AVOID",
-      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
-      "swing_reason": "NR7 (7-Day Narrowest Range) explosive expansion breakout.",
-      "events": [
-        {
-          "date": "2026-12-09",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-          "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9407.00** \u2022 Breakout triggered on **NR7 Range Expansion \ud83d\udca5** with **0.79x** volume surge and Moderate Buying Interest \ud83d\udfe2. \u2022 **Sell/Stop Loss Trigger:** \u20b9392.67 \u2022 **Target 1:** \u20b9441.03 \u2022 **Target 2:** \u20b9468.87",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+99.5%) & Revenue (+89.6%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +99.5%)",
-        "\ud83d\udcc8 Chart Pattern: NR7 Range Expansion \ud83d\udca5 (Volatility Surge \u26a1)",
-        "\ud83d\ude80 Range Breakout: NR7 Volatility Expansion \ud83d\udca5",
-        "\u26a1 Breakout Zone: Only 0.0% away from breakout trigger (\u20b9407.00)",
-        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
-      ],
-      "weaknesses": [
-        "\u26a0\ufe0f High Debt Ratio: 3.30"
-      ]
-    },
-    {
       "symbol": "SPARC.NS",
       "clean_symbol": "SPARC",
       "name": "Sun Pharma Advanced Research Co Ltd",
@@ -16454,19 +16369,6 @@ window.stockData = {
       "symbol": "IRFC.NS",
       "clean_symbol": "IRFC",
       "name": "Indian Railway Finance Corp Ltd"
-    },
-    {
-      "date": "2026-12-09",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-      "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd"
     },
     {
       "date": "2026-12-09",
