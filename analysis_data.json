@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "09-Dec-2026 03:46:05 PM IST (Indian Standard Time)",
+    "last_updated": "09-Dec-2026 04:01:09 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,963.35",
@@ -10,10 +10,10 @@
         "is_positive": true
       },
       "sensex": {
-        "price": "84,290.15",
-        "raw_price": 84290.15,
-        "change_pts": "-248.89",
-        "change_pct": "-0.29%",
+        "price": "84,492.79",
+        "raw_price": 84492.79,
+        "change_pts": "-46.25",
+        "change_pct": "-0.05%",
         "is_positive": false
       }
     },
@@ -22,7 +22,7 @@
     "strong_buys_count": 36,
     "pattern_breakouts_count": 45,
     "upcoming_3d_events_count": 142,
-    "scan_time_seconds": 17.5
+    "scan_time_seconds": 15.5
   },
   "top_20_swing": [
     {
@@ -226,7 +226,7 @@
       "macd_val": 96.91,
       "macd_signal": 74.69,
       "macd_hist": 22.22,
-      "pe_ratio": 85.21,
+      "pe_ratio": 85.13,
       "roe": 25.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -286,7 +286,7 @@
         "\ud83c\udfaf RSI Bullish Momentum Zone: 62.5"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 85.2x"
+        "\u26a0\ufe0f High Valuation P/E: 85.1x"
       ]
     },
     {
@@ -389,9 +389,9 @@
       "day_change_pct": 2.6,
       "day_high": 4339.0,
       "day_low": 4224.0,
-      "volume": 882783,
-      "vol_1m_avg": 731080,
-      "vol_surge_ratio": 1.21,
+      "volume": 850278,
+      "vol_1m_avg": 729455,
+      "vol_surge_ratio": 1.17,
       "52w_high": 5650.0,
       "52w_low": 2516.97,
       "sma_20": 4287.03,
@@ -432,7 +432,7 @@
       "swing_stoploss": 4222.72,
       "breakout_proximity_pct": 4.1,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 81.1,
+      "breakout_readiness_score": 80.1,
       "composite_score": 82,
       "long_term_signal": "STRONG BUY",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -449,7 +449,7 @@
           "impact_reason": "Beating growth expectations provides positive fundamental momentum."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b94,522.52** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 1.21x. \u2022 **Sell/Stop Loss Trigger:** \u20b94,222.72 \u2022 **Target 1:** \u20b94,518.00 \u2022 **Target 2:** \u20b95,650.00",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b94,522.52** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 1.17x. \u2022 **Sell/Stop Loss Trigger:** \u20b94,222.72 \u2022 **Target 1:** \u20b94,518.00 \u2022 **Target 2:** \u20b95,650.00",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+43.9%) & Revenue (+31.8%)",
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +43.9%)",
@@ -1254,8 +1254,8 @@
       "day_change_pct": 0.63,
       "day_high": 985.7,
       "day_low": 972.25,
-      "volume": 1368756,
-      "vol_1m_avg": 1915308,
+      "volume": 1350059,
+      "vol_1m_avg": 1914373,
       "vol_surge_ratio": 0.71,
       "52w_high": 994.0,
       "52w_low": 435.02,
@@ -1959,7 +1959,7 @@
       "macd_val": 96.91,
       "macd_signal": 74.69,
       "macd_hist": 22.22,
-      "pe_ratio": 85.21,
+      "pe_ratio": 85.13,
       "roe": 25.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -2019,7 +2019,7 @@
         "\ud83c\udfaf RSI Bullish Momentum Zone: 62.5"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 85.2x"
+        "\u26a0\ufe0f High Valuation P/E: 85.1x"
       ]
     },
     {
@@ -2122,9 +2122,9 @@
       "day_change_pct": 2.6,
       "day_high": 4339.0,
       "day_low": 4224.0,
-      "volume": 882783,
-      "vol_1m_avg": 731080,
-      "vol_surge_ratio": 1.21,
+      "volume": 850278,
+      "vol_1m_avg": 729455,
+      "vol_surge_ratio": 1.17,
       "52w_high": 5650.0,
       "52w_low": 2516.97,
       "sma_20": 4287.03,
@@ -2165,7 +2165,7 @@
       "swing_stoploss": 4222.72,
       "breakout_proximity_pct": 4.1,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 81.1,
+      "breakout_readiness_score": 80.1,
       "composite_score": 82,
       "long_term_signal": "STRONG BUY",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -2182,7 +2182,7 @@
           "impact_reason": "Beating growth expectations provides positive fundamental momentum."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b94,522.52** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 1.21x. \u2022 **Sell/Stop Loss Trigger:** \u20b94,222.72 \u2022 **Target 1:** \u20b94,518.00 \u2022 **Target 2:** \u20b95,650.00",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b94,522.52** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 1.17x. \u2022 **Sell/Stop Loss Trigger:** \u20b94,222.72 \u2022 **Target 1:** \u20b94,518.00 \u2022 **Target 2:** \u20b95,650.00",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+43.9%) & Revenue (+31.8%)",
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +43.9%)",
@@ -2987,8 +2987,8 @@
       "day_change_pct": 0.63,
       "day_high": 985.7,
       "day_low": 972.25,
-      "volume": 1368756,
-      "vol_1m_avg": 1915308,
+      "volume": 1350059,
+      "vol_1m_avg": 1914373,
       "vol_surge_ratio": 0.71,
       "52w_high": 994.0,
       "52w_low": 435.02,
@@ -4123,7 +4123,7 @@
       "macd_val": -5.83,
       "macd_signal": -10.63,
       "macd_hist": 4.8,
-      "pe_ratio": 72.43,
+      "pe_ratio": 65.82,
       "roe": 13.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -4184,7 +4184,7 @@
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -26.8% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 72.4x"
+        "\u26a0\ufe0f High Valuation P/E: 65.8x"
       ]
     },
     {
@@ -5303,8 +5303,8 @@
       "day_change_pct": 0.7,
       "day_high": 468.0,
       "day_low": 463.05,
-      "volume": 851128,
-      "vol_1m_avg": 2807590,
+      "volume": 844799,
+      "vol_1m_avg": 2807273,
       "vol_surge_ratio": 0.3,
       "52w_high": 524.0,
       "52w_low": 364.65,
@@ -5557,9 +5557,9 @@
       "day_change_pct": -2.05,
       "day_high": 5565.0,
       "day_low": 5402.0,
-      "volume": 554228,
-      "vol_1m_avg": 791356,
-      "vol_surge_ratio": 0.7,
+      "volume": 530864,
+      "vol_1m_avg": 790188,
+      "vol_surge_ratio": 0.67,
       "52w_high": 6049.0,
       "52w_low": 4603.78,
       "sma_20": 5480.7,
@@ -5600,7 +5600,7 @@
       "swing_stoploss": 5155.0,
       "breakout_proximity_pct": 7.6,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 40.7,
+      "breakout_readiness_score": 40.0,
       "composite_score": 58,
       "long_term_signal": "HOLD",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -5617,7 +5617,7 @@
           "impact_reason": "Beating growth expectations provides positive fundamental momentum."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b95,853.85** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.7x. \u2022 **Sell/Stop Loss Trigger:** \u20b95,155.00 \u2022 **Target 1:** \u20b95,909.58 \u2022 **Target 2:** \u20b96,297.87",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b95,853.85** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.67x. \u2022 **Sell/Stop Loss Trigger:** \u20b95,155.00 \u2022 **Target 1:** \u20b95,909.58 \u2022 **Target 2:** \u20b96,297.87",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+42.2%) & Revenue (+22.5%)",
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +42.2%)",
@@ -6483,9 +6483,9 @@
       "day_change_pct": -1.11,
       "day_high": 310.85,
       "day_low": 304.5,
-      "volume": 5329283,
-      "vol_1m_avg": 7025597,
-      "vol_surge_ratio": 0.76,
+      "volume": 5149763,
+      "vol_1m_avg": 7016621,
+      "vol_surge_ratio": 0.73,
       "52w_high": 445.15,
       "52w_low": 250.72,
       "sma_20": 309.34,
@@ -6526,7 +6526,7 @@
       "swing_stoploss": 282.85,
       "breakout_proximity_pct": 8.9,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 39.8,
+      "breakout_readiness_score": 39.0,
       "composite_score": 52,
       "long_term_signal": "HOLD",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -6543,7 +6543,7 @@
           "impact_reason": "Beating growth expectations provides positive fundamental momentum."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9335.08** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.76x. \u2022 **Sell/Stop Loss Trigger:** \u20b9282.85 \u2022 **Target 1:** \u20b9328.40 \u2022 **Target 2:** \u20b9345.54",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9335.08** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.73x. \u2022 **Sell/Stop Loss Trigger:** \u20b9282.85 \u2022 **Target 1:** \u20b9328.40 \u2022 **Target 2:** \u20b9345.54",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+28.2%) & Revenue (+26.3%)",
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +28.2%)",
@@ -10203,8 +10203,8 @@
       "day_change_pct": 1.6,
       "day_high": 162.82,
       "day_low": 157.22,
-      "volume": 6372004,
-      "vol_1m_avg": 8606998,
+      "volume": 6344687,
+      "vol_1m_avg": 8605632,
       "vol_surge_ratio": 0.74,
       "52w_high": 220.76,
       "52w_low": 133.1,
@@ -11527,7 +11527,7 @@
       "macd_val": -4.55,
       "macd_signal": -4.34,
       "macd_hist": -0.21,
-      "pe_ratio": 12.14,
+      "pe_ratio": 12.42,
       "roe": 15.3,
       "debt_to_equity": 0.13,
       "debt_status": "Low Debt (Healthy)",
@@ -13314,9 +13314,9 @@
       "day_change_pct": -3.25,
       "day_high": 1654.0,
       "day_low": 1585.3,
-      "volume": 1981348,
-      "vol_1m_avg": 1394026,
-      "vol_surge_ratio": 1.42,
+      "volume": 1963926,
+      "vol_1m_avg": 1393154,
+      "vol_surge_ratio": 1.41,
       "52w_high": 3414.8,
       "52w_low": 1568.4,
       "sma_20": 1641.33,
@@ -13357,7 +13357,7 @@
       "swing_stoploss": 1544.87,
       "breakout_proximity_pct": 11.0,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 43.1,
+      "breakout_readiness_score": 42.9,
       "composite_score": 19,
       "long_term_signal": "REDUCE / AVOID",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -13374,7 +13374,7 @@
           "impact_reason": "Margin pressure may trigger short-term profit booking."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b91,780.58** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 1.42x. \u2022 **Sell/Stop Loss Trigger:** \u20b91,544.87 \u2022 **Target 1:** \u20b91,693.84 \u2022 **Target 2:** \u20b91,767.99",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b91,780.58** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 1.41x. \u2022 **Sell/Stop Loss Trigger:** \u20b91,544.87 \u2022 **Target 1:** \u20b91,693.84 \u2022 **Target 2:** \u20b91,767.99",
       "strengths": [
         "\ud83d\udcc5 Upcoming Event (Yesterday): Earnings Caution - Earnings De-growth (YoY Profit Drop -70.2%)",
         "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25"
