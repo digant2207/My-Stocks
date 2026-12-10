@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "10-Dec-2026 04:46:12 PM IST (Indian Standard Time)",
+    "last_updated": "11-Dec-2026 12:28:36 AM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,719.45",
@@ -10,19 +10,19 @@ window.stockData = {
         "is_positive": false
       },
       "sensex": {
-        "price": "83,839.77",
-        "raw_price": 83839.77,
-        "change_pts": "-653.02",
-        "change_pct": "-0.77%",
+        "price": "83,968.29",
+        "raw_price": 83968.29,
+        "change_pts": "-524.50",
+        "change_pct": "-0.62%",
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 157,
+    "total_stocks_scanned": 159,
     "swing_top_20_count": 20,
     "strong_buys_count": 36,
     "pattern_breakouts_count": 35,
-    "upcoming_3d_events_count": 141,
-    "scan_time_seconds": 26.4
+    "upcoming_3d_events_count": 143,
+    "scan_time_seconds": 23.4
   },
   "top_20_swing": [
     {
@@ -49,7 +49,7 @@ window.stockData = {
       "macd_val": 108.13,
       "macd_signal": 81.38,
       "macd_hist": 26.75,
-      "pe_ratio": 88.51,
+      "pe_ratio": 87.95,
       "roe": 25.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -87,7 +87,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b93604.20.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -109,7 +109,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 88.5x"
+        "\u26a0\ufe0f High Valuation P/E: 88.0x"
       ]
     },
     {
@@ -174,7 +174,7 @@ window.stockData = {
       "swing_reason": "Double Bottom W-reversal pattern formed around \u20b91445.50 support zone with neckline at \u20b91630.64.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -260,7 +260,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b92776.60.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -346,7 +346,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9242.88.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -433,7 +433,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b92304.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -482,7 +482,7 @@ window.stockData = {
       "macd_val": 7.51,
       "macd_signal": 7.59,
       "macd_hist": -0.08,
-      "pe_ratio": 49.27,
+      "pe_ratio": 47.65,
       "roe": 26.7,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -520,7 +520,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9428.80.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -607,7 +607,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b91379.80.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -694,7 +694,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b91368.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -742,7 +742,7 @@ window.stockData = {
       "macd_val": 65.91,
       "macd_signal": 55.57,
       "macd_hist": 10.33,
-      "pe_ratio": 17.44,
+      "pe_ratio": 18.67,
       "roe": 28.2,
       "debt_to_equity": 0.04,
       "debt_status": "Low Debt (Healthy)",
@@ -780,7 +780,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b91175.90.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -866,7 +866,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9323.65.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -954,7 +954,7 @@ window.stockData = {
       "swing_reason": "Classic Cup & Handle pattern. Rounded base (11.7% depth) with tight handle consolidation and 1.6x volume breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -1042,7 +1042,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9384.55.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1091,7 +1091,7 @@ window.stockData = {
       "macd_val": 0.0,
       "macd_signal": -3.1,
       "macd_hist": 3.11,
-      "pe_ratio": 19.86,
+      "pe_ratio": 20.06,
       "roe": 9.3,
       "debt_to_equity": 0.77,
       "debt_status": "Moderate Debt",
@@ -1129,7 +1129,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9288.40.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1215,7 +1215,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9994.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1300,7 +1300,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9877.95.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1387,7 +1387,7 @@ window.stockData = {
       "swing_reason": "Classic Cup & Handle pattern. Rounded base (21.6% depth) with tight handle consolidation and 2.28x volume breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1436,7 +1436,7 @@ window.stockData = {
       "macd_val": 35.97,
       "macd_signal": 28.65,
       "macd_hist": 7.32,
-      "pe_ratio": 86.32,
+      "pe_ratio": 85.73,
       "roe": 32.7,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -1474,7 +1474,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1493,7 +1493,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 86.3x"
+        "\u26a0\ufe0f High Valuation P/E: 85.7x"
       ]
     },
     {
@@ -1520,7 +1520,7 @@ window.stockData = {
       "macd_val": 8.1,
       "macd_signal": 7.57,
       "macd_hist": 0.53,
-      "pe_ratio": 44.83,
+      "pe_ratio": 45.03,
       "roe": 8.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -1558,7 +1558,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9207.35.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1605,7 +1605,7 @@ window.stockData = {
       "macd_val": -0.07,
       "macd_signal": -8.51,
       "macd_hist": 8.45,
-      "pe_ratio": 67.39,
+      "pe_ratio": 74.16,
       "roe": 13.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -1643,7 +1643,7 @@ window.stockData = {
       "swing_reason": "Double Bottom W-reversal pattern formed around \u20b9457.00 support zone with neckline at \u20b9537.95.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -1666,7 +1666,7 @@ window.stockData = {
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -26.8% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 67.4x"
+        "\u26a0\ufe0f High Valuation P/E: 74.2x"
       ]
     },
     {
@@ -1693,7 +1693,7 @@ window.stockData = {
       "macd_val": 5.51,
       "macd_signal": 6.26,
       "macd_hist": -0.74,
-      "pe_ratio": 7.7,
+      "pe_ratio": 7.45,
       "roe": 15.1,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -1731,7 +1731,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9156.49.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -1783,7 +1783,7 @@ window.stockData = {
       "macd_val": 108.13,
       "macd_signal": 81.38,
       "macd_hist": 26.75,
-      "pe_ratio": 88.51,
+      "pe_ratio": 87.95,
       "roe": 25.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -1821,7 +1821,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b93604.20.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1843,7 +1843,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 88.5x"
+        "\u26a0\ufe0f High Valuation P/E: 88.0x"
       ]
     },
     {
@@ -1908,7 +1908,7 @@ window.stockData = {
       "swing_reason": "Double Bottom W-reversal pattern formed around \u20b91445.50 support zone with neckline at \u20b91630.64.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -1994,7 +1994,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b92776.60.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2080,7 +2080,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9242.88.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2167,7 +2167,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b92304.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -2216,7 +2216,7 @@ window.stockData = {
       "macd_val": 7.51,
       "macd_signal": 7.59,
       "macd_hist": -0.08,
-      "pe_ratio": 49.27,
+      "pe_ratio": 47.65,
       "roe": 26.7,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -2254,7 +2254,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9428.80.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2341,7 +2341,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b91379.80.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2428,7 +2428,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b91368.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2476,7 +2476,7 @@ window.stockData = {
       "macd_val": 65.91,
       "macd_signal": 55.57,
       "macd_hist": 10.33,
-      "pe_ratio": 17.44,
+      "pe_ratio": 18.67,
       "roe": 28.2,
       "debt_to_equity": 0.04,
       "debt_status": "Low Debt (Healthy)",
@@ -2514,7 +2514,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b91175.90.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2600,7 +2600,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9323.65.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2688,7 +2688,7 @@ window.stockData = {
       "swing_reason": "Classic Cup & Handle pattern. Rounded base (11.7% depth) with tight handle consolidation and 1.6x volume breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -2776,7 +2776,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9384.55.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2825,7 +2825,7 @@ window.stockData = {
       "macd_val": 0.0,
       "macd_signal": -3.1,
       "macd_hist": 3.11,
-      "pe_ratio": 19.86,
+      "pe_ratio": 20.06,
       "roe": 9.3,
       "debt_to_equity": 0.77,
       "debt_status": "Moderate Debt",
@@ -2863,7 +2863,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9288.40.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -2949,7 +2949,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9994.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3034,7 +3034,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9877.95.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3121,7 +3121,7 @@ window.stockData = {
       "swing_reason": "Classic Cup & Handle pattern. Rounded base (21.6% depth) with tight handle consolidation and 2.28x volume breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3208,7 +3208,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3291,7 +3291,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3337,7 +3337,7 @@ window.stockData = {
       "macd_val": 35.97,
       "macd_signal": 28.65,
       "macd_hist": 7.32,
-      "pe_ratio": 86.32,
+      "pe_ratio": 85.73,
       "roe": 32.7,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -3375,7 +3375,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3394,7 +3394,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 86.3x"
+        "\u26a0\ufe0f High Valuation P/E: 85.7x"
       ]
     },
     {
@@ -3421,7 +3421,7 @@ window.stockData = {
       "macd_val": 8.1,
       "macd_signal": 7.57,
       "macd_hist": 0.53,
-      "pe_ratio": 44.83,
+      "pe_ratio": 45.03,
       "roe": 8.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -3459,7 +3459,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9207.35.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3544,7 +3544,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3591,7 +3591,7 @@ window.stockData = {
       "macd_val": -0.07,
       "macd_signal": -8.51,
       "macd_hist": 8.45,
-      "pe_ratio": 67.39,
+      "pe_ratio": 74.16,
       "roe": 13.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -3629,7 +3629,7 @@ window.stockData = {
       "swing_reason": "Double Bottom W-reversal pattern formed around \u20b9457.00 support zone with neckline at \u20b9537.95.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -3652,7 +3652,7 @@ window.stockData = {
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -26.8% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 67.4x"
+        "\u26a0\ufe0f High Valuation P/E: 74.2x"
       ]
     },
     {
@@ -3679,7 +3679,7 @@ window.stockData = {
       "macd_val": 5.51,
       "macd_signal": 6.26,
       "macd_hist": -0.74,
-      "pe_ratio": 7.7,
+      "pe_ratio": 7.45,
       "roe": 15.1,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -3717,7 +3717,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9156.49.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -3805,7 +3805,7 @@ window.stockData = {
       "swing_reason": "Classic Cup & Handle pattern. Rounded base (28.8% depth) with tight handle consolidation and 1.31x volume breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -3890,7 +3890,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9205.17.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -3977,7 +3977,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4062,7 +4062,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4147,7 +4147,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4232,7 +4232,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4318,7 +4318,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4403,7 +4403,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9140.30.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -4490,7 +4490,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4573,7 +4573,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9228.71.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4656,7 +4656,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -4740,7 +4740,7 @@ window.stockData = {
       "swing_reason": "Bull Flag continuation pattern. Strong +8.1% pole surge followed by tight flag consolidation.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -4787,7 +4787,7 @@ window.stockData = {
       "macd_val": 13.92,
       "macd_signal": 13.7,
       "macd_hist": 0.22,
-      "pe_ratio": 25.22,
+      "pe_ratio": 25.07,
       "roe": 4.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -4825,7 +4825,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b91004.60.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -4910,7 +4910,7 @@ window.stockData = {
       "swing_reason": "NR7 (7-Day Narrowest Range) explosive expansion breakout.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -4958,7 +4958,7 @@ window.stockData = {
       "macd_val": 10.76,
       "macd_signal": 11.51,
       "macd_hist": -0.76,
-      "pe_ratio": 190.27,
+      "pe_ratio": 191.84,
       "roe": 1.9,
       "debt_to_equity": 0.15,
       "debt_status": "Low Debt (Healthy)",
@@ -4996,7 +4996,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9476.50.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5016,7 +5016,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 63.6"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 190.3x"
+        "\u26a0\ufe0f High Valuation P/E: 191.8x"
       ]
     },
     {
@@ -5043,7 +5043,7 @@ window.stockData = {
       "macd_val": 18.29,
       "macd_signal": -11.67,
       "macd_hist": 29.96,
-      "pe_ratio": 35.99,
+      "pe_ratio": 36.12,
       "roe": 0.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -5081,7 +5081,7 @@ window.stockData = {
       "swing_reason": "Double Bottom W-reversal pattern formed around \u20b94289.00 support zone with neckline at \u20b94639.90.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5165,7 +5165,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5249,7 +5249,7 @@ window.stockData = {
       "swing_reason": "Double Bottom W-reversal pattern formed around \u20b9155.21 support zone with neckline at \u20b9174.99.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -5334,7 +5334,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5419,7 +5419,7 @@ window.stockData = {
       "swing_reason": "Classic Cup & Handle pattern. Rounded base (13.4% depth) with tight handle consolidation and 1.49x volume breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5504,7 +5504,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5588,7 +5588,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5671,7 +5671,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5715,7 +5715,7 @@ window.stockData = {
       "macd_val": 43.65,
       "macd_signal": 34.48,
       "macd_hist": 9.17,
-      "pe_ratio": 85.87,
+      "pe_ratio": 85.0,
       "roe": 15.6,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -5753,7 +5753,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5773,7 +5773,7 @@ window.stockData = {
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -15.2% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 85.9x"
+        "\u26a0\ufe0f High Valuation P/E: 85.0x"
       ]
     },
     {
@@ -5838,7 +5838,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5884,7 +5884,7 @@ window.stockData = {
       "macd_val": -4.53,
       "macd_signal": -5.0,
       "macd_hist": 0.47,
-      "pe_ratio": 70.57,
+      "pe_ratio": 72.05,
       "roe": 20.9,
       "debt_to_equity": 0.05,
       "debt_status": "Low Debt (Healthy)",
@@ -5922,7 +5922,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -5941,7 +5941,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 70.6x"
+        "\u26a0\ufe0f High Valuation P/E: 72.0x"
       ]
     },
     {
@@ -6006,7 +6006,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9816.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -6092,7 +6092,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6176,7 +6176,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6222,7 +6222,7 @@ window.stockData = {
       "macd_val": 2.06,
       "macd_signal": -2.56,
       "macd_hist": 4.62,
-      "pe_ratio": 1.25,
+      "pe_ratio": 1.24,
       "roe": 47.1,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -6260,7 +6260,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6341,7 +6341,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b94259.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6426,7 +6426,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6508,7 +6508,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6591,7 +6591,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -6675,7 +6675,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6721,7 +6721,7 @@ window.stockData = {
       "macd_val": -9.87,
       "macd_signal": -10.42,
       "macd_hist": 0.55,
-      "pe_ratio": 13.89,
+      "pe_ratio": 13.8,
       "roe": 15.5,
       "debt_to_equity": 0.58,
       "debt_status": "Moderate Debt",
@@ -6759,7 +6759,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6842,7 +6842,7 @@ window.stockData = {
       "swing_reason": "Bull Flag continuation pattern. Strong +8.7% pole surge followed by tight flag consolidation.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -6927,7 +6927,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9535.40.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -6975,7 +6975,7 @@ window.stockData = {
       "macd_val": 5.91,
       "macd_signal": 0.23,
       "macd_hist": 5.68,
-      "pe_ratio": 17.74,
+      "pe_ratio": 17.17,
       "roe": 16.3,
       "debt_to_equity": 0.04,
       "debt_status": "Low Debt (Healthy)",
@@ -7013,7 +7013,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -7097,7 +7097,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b9472.00.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -7182,7 +7182,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -7265,7 +7265,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -7348,7 +7348,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -7430,7 +7430,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -7513,7 +7513,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -7558,7 +7558,7 @@ window.stockData = {
       "macd_val": 9.1,
       "macd_signal": 22.5,
       "macd_hist": -13.4,
-      "pe_ratio": 21.26,
+      "pe_ratio": 21.07,
       "roe": 8.8,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -7596,7 +7596,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -7639,7 +7639,7 @@ window.stockData = {
       "macd_val": 1.7,
       "macd_signal": 1.48,
       "macd_hist": 0.23,
-      "pe_ratio": 7.8,
+      "pe_ratio": 7.82,
       "roe": 11.2,
       "debt_to_equity": 13.82,
       "debt_status": "High Debt Warning",
@@ -7677,7 +7677,7 @@ window.stockData = {
       "swing_reason": "Ascending Triangle pattern with higher lows support line coiling under flat resistance at \u20b986.00.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -7762,7 +7762,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -7805,7 +7805,7 @@ window.stockData = {
       "macd_val": -30.67,
       "macd_signal": -34.75,
       "macd_hist": 4.08,
-      "pe_ratio": 33.9,
+      "pe_ratio": 33.99,
       "roe": 21.8,
       "debt_to_equity": 0.78,
       "debt_status": "Moderate Debt",
@@ -7843,7 +7843,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -7925,7 +7925,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -8007,7 +8007,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8090,7 +8090,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8172,7 +8172,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8254,7 +8254,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8336,7 +8336,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -8419,7 +8419,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -8501,7 +8501,7 @@ window.stockData = {
       "swing_reason": "NR7 (7-Day Narrowest Range) explosive expansion breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8586,7 +8586,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8668,7 +8668,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -8712,7 +8712,7 @@ window.stockData = {
       "macd_val": -34.31,
       "macd_signal": -22.5,
       "macd_hist": -11.8,
-      "pe_ratio": 45.61,
+      "pe_ratio": 45.34,
       "roe": 14.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -8750,7 +8750,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8831,7 +8831,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8914,7 +8914,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -8958,7 +8958,7 @@ window.stockData = {
       "macd_val": 0.43,
       "macd_signal": 1.23,
       "macd_hist": -0.81,
-      "pe_ratio": 40.33,
+      "pe_ratio": 39.54,
       "roe": 10.3,
       "debt_to_equity": 0.14,
       "debt_status": "Low Debt (Healthy)",
@@ -8996,7 +8996,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -9040,7 +9040,7 @@ window.stockData = {
       "macd_val": -95.89,
       "macd_signal": -87.4,
       "macd_hist": -8.49,
-      "pe_ratio": 36.54,
+      "pe_ratio": 36.12,
       "roe": 16.6,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -9078,7 +9078,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9123,7 +9123,7 @@ window.stockData = {
       "macd_val": 4.66,
       "macd_signal": 4.88,
       "macd_hist": -0.22,
-      "pe_ratio": 11.14,
+      "pe_ratio": 11.57,
       "roe": 10.3,
       "debt_to_equity": 0.3,
       "debt_status": "Low Debt (Healthy)",
@@ -9161,7 +9161,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -9244,7 +9244,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9287,7 +9287,7 @@ window.stockData = {
       "macd_val": -12.47,
       "macd_signal": -12.01,
       "macd_hist": -0.46,
-      "pe_ratio": 18.6,
+      "pe_ratio": 18.93,
       "roe": 26.7,
       "debt_to_equity": 0.31,
       "debt_status": "Low Debt (Healthy)",
@@ -9325,7 +9325,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9406,7 +9406,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9488,7 +9488,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9571,7 +9571,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9615,7 +9615,7 @@ window.stockData = {
       "macd_val": 2.86,
       "macd_signal": 1.84,
       "macd_hist": 1.02,
-      "pe_ratio": 38.07,
+      "pe_ratio": 38.4,
       "roe": 3.8,
       "debt_to_equity": 0.57,
       "debt_status": "Moderate Debt",
@@ -9653,7 +9653,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -9735,7 +9735,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -9818,7 +9818,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9899,7 +9899,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -9981,7 +9981,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -10025,7 +10025,7 @@ window.stockData = {
       "macd_val": -34.21,
       "macd_signal": -30.74,
       "macd_hist": -3.47,
-      "pe_ratio": 14.51,
+      "pe_ratio": 15.39,
       "roe": 14.9,
       "debt_to_equity": 0.13,
       "debt_status": "Low Debt (Healthy)",
@@ -10063,7 +10063,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -10144,7 +10144,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -10224,7 +10224,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -10305,7 +10305,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -10349,7 +10349,7 @@ window.stockData = {
       "macd_val": -16.01,
       "macd_signal": -22.1,
       "macd_hist": 6.09,
-      "pe_ratio": 47.71,
+      "pe_ratio": 47.16,
       "roe": 10.7,
       "debt_to_equity": 0.39,
       "debt_status": "Low Debt (Healthy)",
@@ -10387,7 +10387,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -10404,6 +10404,88 @@ window.stockData = {
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -50.1% YoY)",
         "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure"
+      ]
+    },
+    {
+      "symbol": "ACMESOLAR.NS",
+      "clean_symbol": "ACMESOLAR",
+      "name": "Acme Solar Holdings Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 399.55,
+      "prev_close": 407.0,
+      "day_change_pct": -1.83,
+      "day_high": 408.6,
+      "day_low": 394.9,
+      "volume": 576086,
+      "vol_1m_avg": 861734,
+      "vol_surge_ratio": 0.67,
+      "52w_high": 476.9,
+      "52w_low": 195.73,
+      "sma_20": 411.85,
+      "sma_50": 413.95,
+      "sma_200": 351.12,
+      "rsi_14": 43.2,
+      "macd_val": -2.07,
+      "macd_signal": -0.26,
+      "macd_hist": -1.81,
+      "pe_ratio": 34.18,
+      "roe": 11.5,
+      "debt_to_equity": 3.3,
+      "debt_status": "High Debt Warning",
+      "debt_score_penalty": 15,
+      "rev_growth_yoy": 89.6,
+      "earnings_growth_yoy": 99.5,
+      "dividend_yield": 5.0,
+      "promoter_holding": 71.5,
+      "institutional_holding": 20.6,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Range Consolidation",
+      "pattern_bias": "Neutral",
+      "pattern_confidence": 60,
+      "breakout_level": 436.6,
+      "pattern_description": "Stock trading in a sideways consolidation range.",
+      "accumulation_status": "Moderate Buying Interest \ud83d\udfe2",
+      "is_volume_dryup": true,
+      "breakout_summary": "Consolidation Range",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 437.04,
+      "sell_trigger_price": 388.58,
+      "buy_status": "\u26a1 BUY ABOVE \u20b9437.04 (9.4% away)",
+      "swing_target_1": 435.45,
+      "swing_target_2": 464.82,
+      "swing_stoploss": 388.58,
+      "breakout_proximity_pct": 9.3,
+      "is_near_breakout_zone": false,
+      "breakout_readiness_score": 29.6,
+      "composite_score": 32,
+      "long_term_signal": "REDUCE / AVOID",
+      "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
+      "swing_reason": "Stock trading in a sideways consolidation range.",
+      "events": [
+        {
+          "date": "2026-12-11",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +99.5%)",
+          "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9437.04** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.67x. \u2022 **Sell/Stop Loss Trigger:** \u20b9388.58 \u2022 **Target 1:** \u20b9435.45 \u2022 **Target 2:** \u20b9464.82",
+      "strengths": [
+        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+99.5%) & Revenue (+89.6%)",
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +99.5%)",
+        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
+      ],
+      "weaknesses": [
+        "\u26a0\ufe0f High Debt Ratio: 3.30"
       ]
     },
     {
@@ -10468,7 +10550,7 @@ window.stockData = {
       "swing_reason": "NR7 (7-Day Narrowest Range) explosive expansion breakout.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -10552,7 +10634,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -10597,7 +10679,7 @@ window.stockData = {
       "macd_val": -1.91,
       "macd_signal": -0.61,
       "macd_hist": -1.3,
-      "pe_ratio": 19.95,
+      "pe_ratio": 20.32,
       "roe": 16.3,
       "debt_to_equity": 2.79,
       "debt_status": "High Debt Warning",
@@ -10635,7 +10717,7 @@ window.stockData = {
       "swing_reason": "NR7 (7-Day Narrowest Range) explosive expansion breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -10684,7 +10766,7 @@ window.stockData = {
       "macd_val": -4.8,
       "macd_signal": -5.13,
       "macd_hist": 0.33,
-      "pe_ratio": 21.83,
+      "pe_ratio": 21.77,
       "roe": 6.0,
       "debt_to_equity": 0.06,
       "debt_status": "Low Debt (Healthy)",
@@ -10722,7 +10804,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -10803,7 +10885,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -10848,7 +10930,7 @@ window.stockData = {
       "macd_val": -2.05,
       "macd_signal": -1.53,
       "macd_hist": -0.52,
-      "pe_ratio": 28.74,
+      "pe_ratio": 29.15,
       "roe": 10.7,
       "debt_to_equity": 0.56,
       "debt_status": "Moderate Debt",
@@ -10886,7 +10968,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -10968,7 +11050,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11012,7 +11094,7 @@ window.stockData = {
       "macd_val": -2.25,
       "macd_signal": -0.79,
       "macd_hist": -1.46,
-      "pe_ratio": 13.73,
+      "pe_ratio": 13.56,
       "roe": 7.3,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -11050,7 +11132,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11132,7 +11214,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11174,7 +11256,7 @@ window.stockData = {
       "macd_val": -8.77,
       "macd_signal": -13.18,
       "macd_hist": 4.41,
-      "pe_ratio": 45.46,
+      "pe_ratio": 45.23,
       "roe": 15.0,
       "debt_to_equity": 0.21,
       "debt_status": "Low Debt (Healthy)",
@@ -11212,7 +11294,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -11294,7 +11376,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11376,7 +11458,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11457,7 +11539,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11540,7 +11622,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11621,7 +11703,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -11705,7 +11787,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11747,7 +11829,7 @@ window.stockData = {
       "macd_val": -34.31,
       "macd_signal": -31.32,
       "macd_hist": -2.98,
-      "pe_ratio": 7.12,
+      "pe_ratio": 7.22,
       "roe": 48.7,
       "debt_to_equity": 1.16,
       "debt_status": "High Debt Warning",
@@ -11785,7 +11867,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11869,7 +11951,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -11951,7 +12033,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -12032,7 +12114,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12076,7 +12158,7 @@ window.stockData = {
       "macd_val": -0.4,
       "macd_signal": -0.31,
       "macd_hist": -0.09,
-      "pe_ratio": 6.22,
+      "pe_ratio": 6.25,
       "roe": 13.9,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -12114,7 +12196,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12195,7 +12277,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12276,7 +12358,7 @@ window.stockData = {
       "swing_reason": "Insufficient history for pattern recognition.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -12321,7 +12403,7 @@ window.stockData = {
       "macd_val": -1.46,
       "macd_signal": -1.07,
       "macd_hist": -0.38,
-      "pe_ratio": 2.99,
+      "pe_ratio": 3.04,
       "roe": 32.6,
       "debt_to_equity": 0.25,
       "debt_status": "Low Debt (Healthy)",
@@ -12359,7 +12441,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12440,7 +12522,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12522,7 +12604,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12603,7 +12685,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12685,7 +12767,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12767,7 +12849,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12810,7 +12892,7 @@ window.stockData = {
       "macd_val": -1.7,
       "macd_signal": -0.34,
       "macd_hist": -1.36,
-      "pe_ratio": 82.1,
+      "pe_ratio": 80.25,
       "roe": 1.3,
       "debt_to_equity": 0.32,
       "debt_status": "Low Debt (Healthy)",
@@ -12848,7 +12930,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -12864,7 +12946,7 @@ window.stockData = {
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -53.6% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 82.1x"
+        "\u26a0\ufe0f High Valuation P/E: 80.2x"
       ]
     },
     {
@@ -12929,7 +13011,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -13010,7 +13092,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -13092,7 +13174,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -13174,7 +13256,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -13254,7 +13336,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -13334,7 +13416,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -13377,7 +13459,7 @@ window.stockData = {
       "macd_val": -1.7,
       "macd_signal": -1.66,
       "macd_hist": -0.04,
-      "pe_ratio": 42.68,
+      "pe_ratio": 42.58,
       "roe": 9.3,
       "debt_to_equity": 0.43,
       "debt_status": "Low Debt (Healthy)",
@@ -13415,7 +13497,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -13496,7 +13578,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -13577,7 +13659,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -13657,7 +13739,7 @@ window.stockData = {
       "swing_reason": "NR7 (7-Day Narrowest Range) explosive expansion breakout.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -13741,7 +13823,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Quarterly Earnings Growth",
@@ -13823,7 +13905,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -13903,7 +13985,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -13984,7 +14066,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14065,7 +14147,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14146,7 +14228,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -14164,6 +14246,90 @@ window.stockData = {
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -41.7% YoY)",
         "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure"
+      ]
+    },
+    {
+      "symbol": "ELEVATE.NS",
+      "clean_symbol": "ELEVATE",
+      "name": "Elevate Campuses Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 307.6,
+      "prev_close": 303.3,
+      "day_change_pct": 1.42,
+      "day_high": 315.8,
+      "day_low": 300.9,
+      "volume": 330291,
+      "vol_1m_avg": 411113,
+      "vol_surge_ratio": 0.8,
+      "52w_high": 372.75,
+      "52w_low": 266.7,
+      "sma_20": 311.1,
+      "sma_50": 311.1,
+      "sma_200": 311.1,
+      "rsi_14": 49.3,
+      "macd_val": 0.98,
+      "macd_signal": 1.64,
+      "macd_hist": -0.66,
+      "pe_ratio": 35.73,
+      "roe": 0.0,
+      "debt_to_equity": 1.07,
+      "debt_status": "High Debt Warning",
+      "debt_score_penalty": 15,
+      "rev_growth_yoy": 30.5,
+      "earnings_growth_yoy": -41.0,
+      "dividend_yield": 0.0,
+      "promoter_holding": 66.7,
+      "institutional_holding": 17.1,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Base Consolidation",
+      "pattern_bias": "Neutral",
+      "pattern_confidence": 50,
+      "breakout_level": 307.6,
+      "pattern_description": "Insufficient history for pattern recognition.",
+      "accumulation_status": "Neutral Balance \u2696\ufe0f",
+      "is_volume_dryup": true,
+      "breakout_summary": "No active range breakout",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 307.6,
+      "sell_trigger_price": 282.99,
+      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
+      "swing_target_1": 325.7,
+      "swing_target_2": 340.51,
+      "swing_stoploss": 282.99,
+      "breakout_proximity_pct": 0.0,
+      "is_near_breakout_zone": true,
+      "breakout_readiness_score": 124.4,
+      "composite_score": 11,
+      "long_term_signal": "REDUCE / AVOID",
+      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
+      "swing_reason": "Insufficient history for pattern recognition.",
+      "events": [
+        {
+          "date": "2026-12-11",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
+          "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9307.60** \u2022 Breakout triggered on **Base Consolidation** with **0.8x** volume surge and Neutral Balance \u2696\ufe0f. \u2022 **Sell/Stop Loss Trigger:** \u20b9282.99 \u2022 **Target 1:** \u20b9325.70 \u2022 **Target 2:** \u20b9340.51",
+      "strengths": [
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +-41.0%)",
+        "\ud83d\udcc8 Chart Pattern: Base Consolidation (Neutral)",
+        "\ud83d\ude80 Range Breakout: No active range breakout",
+        "\u26a1 Breakout Zone: Only 0.0% away from breakout trigger (\u20b9307.60)"
+      ],
+      "weaknesses": [
+        "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -41.0% YoY)",
+        "\u26a0\ufe0f High Debt Ratio: 1.07"
       ]
     },
     {
@@ -14228,7 +14394,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14308,7 +14474,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -14389,7 +14555,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14471,7 +14637,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14551,7 +14717,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14594,7 +14760,7 @@ window.stockData = {
       "macd_val": -2.94,
       "macd_signal": -2.32,
       "macd_hist": -0.62,
-      "pe_ratio": 86.17,
+      "pe_ratio": 87.71,
       "roe": 2.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -14632,7 +14798,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14649,7 +14815,7 @@ window.stockData = {
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -8.9% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 86.2x"
+        "\u26a0\ufe0f High Valuation P/E: 87.7x"
       ]
     },
     {
@@ -14714,7 +14880,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "date_tag": "Today",
           "is_upcoming_3_days": true,
           "type": "Trading Monitoring",
@@ -14794,7 +14960,7 @@ window.stockData = {
       "swing_reason": "Stock trading in a sideways consolidation range.",
       "events": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "date_tag": "Yesterday",
           "is_upcoming_3_days": false,
           "type": "Earnings Caution",
@@ -14816,7 +14982,7 @@ window.stockData = {
   ],
   "upcoming_3d_events": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14829,7 +14995,7 @@ window.stockData = {
       "name": "Shaily Engineering Plastics Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14842,7 +15008,7 @@ window.stockData = {
       "name": "Great Eastern Shipping Company Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14855,7 +15021,7 @@ window.stockData = {
       "name": "Laurus Labs Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14868,7 +15034,7 @@ window.stockData = {
       "name": "Billionbrains Garage Ventures Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -14881,7 +15047,7 @@ window.stockData = {
       "name": "Garden Reach Shipbuilders & Enginers Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14894,7 +15060,7 @@ window.stockData = {
       "name": "Bharat Electronics Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14907,7 +15073,7 @@ window.stockData = {
       "name": "Rainbow Children's Medicare Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14920,7 +15086,7 @@ window.stockData = {
       "name": "Action Construction Equipment Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14933,7 +15099,7 @@ window.stockData = {
       "name": "Sharda Motor Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14946,7 +15112,7 @@ window.stockData = {
       "name": "Engineers India Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -14959,7 +15125,7 @@ window.stockData = {
       "name": "Hindustan Aeronautics Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14972,7 +15138,7 @@ window.stockData = {
       "name": "Fsn E-Commerce Ventures Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14985,7 +15151,7 @@ window.stockData = {
       "name": "HPL Electric & Power Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -14998,7 +15164,7 @@ window.stockData = {
       "name": "Sona Blw Precision Forgings Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15011,7 +15177,7 @@ window.stockData = {
       "name": "HDFC Bank Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15024,7 +15190,7 @@ window.stockData = {
       "name": "DCW Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15037,7 +15203,7 @@ window.stockData = {
       "name": "GE Vernova T&D India Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15050,7 +15216,7 @@ window.stockData = {
       "name": "Himadri Speciality Chemical Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15063,7 +15229,7 @@ window.stockData = {
       "name": "Sigma Advanced Systems Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15076,7 +15242,7 @@ window.stockData = {
       "name": "ITC Hotels Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15089,7 +15255,7 @@ window.stockData = {
       "name": "Vijaya Diagnostic Centre Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15102,7 +15268,7 @@ window.stockData = {
       "name": "Punjab National Bank"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15115,7 +15281,7 @@ window.stockData = {
       "name": "Aegis Vopak Terminals Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15128,7 +15294,7 @@ window.stockData = {
       "name": "Wipro Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15141,7 +15307,7 @@ window.stockData = {
       "name": "Anthem Biosciences Limited"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15154,7 +15320,7 @@ window.stockData = {
       "name": "INOX India Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15167,7 +15333,7 @@ window.stockData = {
       "name": "Exide Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15180,7 +15346,7 @@ window.stockData = {
       "name": "Central Depository Services (India) Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15193,7 +15359,7 @@ window.stockData = {
       "name": "Dhanlaxmi Bank Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15206,7 +15372,7 @@ window.stockData = {
       "name": "Canara Bank"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15219,7 +15385,7 @@ window.stockData = {
       "name": "Samvardhana Motherson International Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15232,7 +15398,7 @@ window.stockData = {
       "name": "Oil and Natural Gas Corporation Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15245,7 +15411,7 @@ window.stockData = {
       "name": "Computer Age Management Services Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15258,7 +15424,7 @@ window.stockData = {
       "name": "Tata Consumer Products Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15271,7 +15437,7 @@ window.stockData = {
       "name": "Indusind Bank Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15284,7 +15450,7 @@ window.stockData = {
       "name": "Delhivery"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15297,7 +15463,7 @@ window.stockData = {
       "name": "Kalyani Investment Company Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15310,7 +15476,7 @@ window.stockData = {
       "name": "Fineotex Chemical Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15323,7 +15489,7 @@ window.stockData = {
       "name": "Ncl Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15336,7 +15502,7 @@ window.stockData = {
       "name": "HMA Agro Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15349,7 +15515,7 @@ window.stockData = {
       "name": "Bajaj Holdings And Investment Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15362,7 +15528,7 @@ window.stockData = {
       "name": "Hero Motocorp Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15375,7 +15541,7 @@ window.stockData = {
       "name": "Yes Bank Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15388,7 +15554,7 @@ window.stockData = {
       "name": "Hindustan Zinc Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15401,7 +15567,7 @@ window.stockData = {
       "name": "Jyoti CNC Automation Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15414,7 +15580,7 @@ window.stockData = {
       "name": "Savita Oil Technologies Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15427,7 +15593,7 @@ window.stockData = {
       "name": "Aeroflex Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15440,7 +15606,7 @@ window.stockData = {
       "name": "DLF Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15453,7 +15619,7 @@ window.stockData = {
       "name": "NHPC Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15466,7 +15632,7 @@ window.stockData = {
       "name": "Azad Engineering Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15479,7 +15645,7 @@ window.stockData = {
       "name": "Jindal Poly Investment & Finance Co Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15492,7 +15658,7 @@ window.stockData = {
       "name": "Larsen and Toubro Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15505,7 +15671,7 @@ window.stockData = {
       "name": "Polycab India Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15518,7 +15684,7 @@ window.stockData = {
       "name": "National Aluminium Co Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15531,7 +15697,7 @@ window.stockData = {
       "name": "Balu Forge Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15544,7 +15710,7 @@ window.stockData = {
       "name": "Amal Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15557,7 +15723,7 @@ window.stockData = {
       "name": "Redington Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15570,7 +15736,7 @@ window.stockData = {
       "name": "Bajaj Finance Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15583,7 +15749,7 @@ window.stockData = {
       "name": "Universus Photo Imagings Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15596,7 +15762,7 @@ window.stockData = {
       "name": "Indraprastha Medical Corporation Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15609,7 +15775,7 @@ window.stockData = {
       "name": "Blue Jet Healthcare Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15622,7 +15788,7 @@ window.stockData = {
       "name": "Borosil Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15635,7 +15801,7 @@ window.stockData = {
       "name": "NDR Auto Components Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15648,7 +15814,7 @@ window.stockData = {
       "name": "Reliance Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15661,7 +15827,7 @@ window.stockData = {
       "name": "PNB Gilts Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15674,7 +15840,7 @@ window.stockData = {
       "name": "GNG Electronics Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15687,7 +15853,7 @@ window.stockData = {
       "name": "Happiest Minds Technologies Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15700,7 +15866,7 @@ window.stockData = {
       "name": "Hindustan Copper Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15713,7 +15879,7 @@ window.stockData = {
       "name": "Transformers and Rectifiers (India) Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15726,7 +15892,7 @@ window.stockData = {
       "name": "Jamna Auto Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15739,7 +15905,7 @@ window.stockData = {
       "name": "Ddev Plastiks Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15752,7 +15918,7 @@ window.stockData = {
       "name": "Gujarat Pipavav Port Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15765,7 +15931,7 @@ window.stockData = {
       "name": "Anant Raj Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15778,7 +15944,7 @@ window.stockData = {
       "name": "Igarashi Motors India Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15791,7 +15957,7 @@ window.stockData = {
       "name": "Strides Pharma Science Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15804,7 +15970,7 @@ window.stockData = {
       "name": "Delta Corp Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15817,7 +15983,7 @@ window.stockData = {
       "name": "ZF Commercial Vehl Cntrl Sytm India Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15830,7 +15996,7 @@ window.stockData = {
       "name": "Jay Bharat Maruti Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15843,7 +16009,7 @@ window.stockData = {
       "name": "Kross Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15856,7 +16022,7 @@ window.stockData = {
       "name": "Elecon Engineering Company Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15869,7 +16035,7 @@ window.stockData = {
       "name": "Kingfa Science and Technolgy (India) Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15882,7 +16048,7 @@ window.stockData = {
       "name": "Bharat Bijlee Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15895,7 +16061,7 @@ window.stockData = {
       "name": "Waaree Energies Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15908,7 +16074,7 @@ window.stockData = {
       "name": "Indian Railway Ctrng nd Trsm Corp Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15921,7 +16087,7 @@ window.stockData = {
       "name": "IKIO Technologies Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15934,7 +16100,7 @@ window.stockData = {
       "name": "Tata Power Company Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15947,7 +16113,7 @@ window.stockData = {
       "name": "Shalby Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -15960,7 +16126,7 @@ window.stockData = {
       "name": "Genus Power Infrastructures Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15973,7 +16139,7 @@ window.stockData = {
       "name": "Suzlon Energy Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15986,7 +16152,7 @@ window.stockData = {
       "name": "Premier Explosives Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -15999,7 +16165,7 @@ window.stockData = {
       "name": "Sigachi Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16012,7 +16178,7 @@ window.stockData = {
       "name": "LG Balakrishnan & Bros Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16025,7 +16191,7 @@ window.stockData = {
       "name": "Cera Sanitaryware Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16038,7 +16204,7 @@ window.stockData = {
       "name": "Vishal Mega Mart Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16051,7 +16217,20 @@ window.stockData = {
       "name": "NMDC Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "date_tag": "Today",
+      "is_upcoming_3_days": true,
+      "type": "Quarterly Earnings Growth",
+      "title": "Strong Earnings Growth (YoY Profit +99.5%)",
+      "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
+      "impact": "Bullish Re-rating \ud83d\ude80",
+      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
+      "symbol": "ACMESOLAR.NS",
+      "clean_symbol": "ACMESOLAR",
+      "name": "Acme Solar Holdings Ltd"
+    },
+    {
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16064,7 +16243,7 @@ window.stockData = {
       "name": "SBI Cards and Payment Services Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16077,7 +16256,7 @@ window.stockData = {
       "name": "Chemcon Speciality Chemicals Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16090,7 +16269,7 @@ window.stockData = {
       "name": "Lumax Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16103,7 +16282,7 @@ window.stockData = {
       "name": "Arihant Capital Markets Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16116,7 +16295,7 @@ window.stockData = {
       "name": "Sumeet Industries Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16129,7 +16308,7 @@ window.stockData = {
       "name": "Bandhan Bank Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16142,7 +16321,7 @@ window.stockData = {
       "name": "AWL Agri Business Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16155,7 +16334,7 @@ window.stockData = {
       "name": "Olectra Greentech Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16168,7 +16347,7 @@ window.stockData = {
       "name": "Gujarat Ambuja Exports Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16181,7 +16360,7 @@ window.stockData = {
       "name": "NTPC Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16194,7 +16373,7 @@ window.stockData = {
       "name": "Oricon Enterprises Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16207,7 +16386,7 @@ window.stockData = {
       "name": "Borosil Scientific Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16220,7 +16399,7 @@ window.stockData = {
       "name": "Shrenik Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16233,7 +16412,7 @@ window.stockData = {
       "name": "Mahanagar Gas Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16246,7 +16425,7 @@ window.stockData = {
       "name": "Rane (Madras) Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16259,7 +16438,7 @@ window.stockData = {
       "name": "Mahanagar Telephone Nigam Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16272,7 +16451,7 @@ window.stockData = {
       "name": "Sun Pharma Advanced Research Co Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16285,7 +16464,7 @@ window.stockData = {
       "name": "Southern Petrochemical Industries CorpLd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16298,7 +16477,7 @@ window.stockData = {
       "name": "L&T Finance Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16311,7 +16490,7 @@ window.stockData = {
       "name": "Jio Platforms Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16324,7 +16503,7 @@ window.stockData = {
       "name": "International Conveyors Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16337,7 +16516,7 @@ window.stockData = {
       "name": "Kaushalya Infrastructure Dev Corp Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16350,7 +16529,7 @@ window.stockData = {
       "name": "Sanstar Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16363,7 +16542,7 @@ window.stockData = {
       "name": "Edelweiss Financial Services Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16376,7 +16555,7 @@ window.stockData = {
       "name": "Adani Total Gas Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16389,7 +16568,7 @@ window.stockData = {
       "name": "Gujarat State Fertilizers & Chemicls Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16402,7 +16581,7 @@ window.stockData = {
       "name": "Jio Financial Services Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16415,7 +16594,7 @@ window.stockData = {
       "name": "Bajaj Housing Finance Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16428,7 +16607,7 @@ window.stockData = {
       "name": "SJVN Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16441,7 +16620,7 @@ window.stockData = {
       "name": "Indian Railway Finance Corp Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16454,7 +16633,7 @@ window.stockData = {
       "name": "Gujarat Mineral Development Corpn Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16467,7 +16646,7 @@ window.stockData = {
       "name": "Rail Vikas Nigam Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16480,7 +16659,7 @@ window.stockData = {
       "name": "Shyam Century Ferrous Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16493,7 +16672,7 @@ window.stockData = {
       "name": "Bharat Coking Coal Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16506,7 +16685,7 @@ window.stockData = {
       "name": "Rashtriya Chemicals and Fertilizers Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
@@ -16519,7 +16698,7 @@ window.stockData = {
       "name": "Asian Granito India Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16532,7 +16711,7 @@ window.stockData = {
       "name": "Sarda Energy & Minerals Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16545,7 +16724,7 @@ window.stockData = {
       "name": "Simbhaoli Sugars Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16558,7 +16737,7 @@ window.stockData = {
       "name": "IFCI Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16571,7 +16750,20 @@ window.stockData = {
       "name": "Utkarsh Small Finance Bank Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "date_tag": "Today",
+      "is_upcoming_3_days": true,
+      "type": "Quarterly Earnings Growth",
+      "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
+      "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
+      "impact": "Bullish Re-rating \ud83d\ude80",
+      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
+      "symbol": "ELEVATE.NS",
+      "clean_symbol": "ELEVATE",
+      "name": "Elevate Campuses Ltd"
+    },
+    {
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16584,7 +16776,7 @@ window.stockData = {
       "name": "NMDC Steel Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16597,7 +16789,7 @@ window.stockData = {
       "name": "DEN Networks Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16610,7 +16802,7 @@ window.stockData = {
       "name": "Onmobile Global Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16623,7 +16815,7 @@ window.stockData = {
       "name": "Reliance Communications Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
@@ -16636,7 +16828,7 @@ window.stockData = {
       "name": "Reliance Industrial Infrastructure Ltd"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Trading Monitoring",
