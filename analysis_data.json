@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "10-Dec-2026 04:31:25 PM IST (Indian Standard Time)",
+    "last_updated": "10-Dec-2026 04:46:12 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,719.45",
@@ -17,12 +17,12 @@
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 158,
+    "total_stocks_scanned": 157,
     "swing_top_20_count": 20,
-    "strong_buys_count": 35,
-    "pattern_breakouts_count": 34,
-    "upcoming_3d_events_count": 142,
-    "scan_time_seconds": 22.6
+    "strong_buys_count": 36,
+    "pattern_breakouts_count": 35,
+    "upcoming_3d_events_count": 141,
+    "scan_time_seconds": 26.4
   },
   "top_20_swing": [
     {
@@ -916,7 +916,7 @@
       "macd_val": 170.18,
       "macd_signal": 130.22,
       "macd_hist": 39.96,
-      "pe_ratio": 37.77,
+      "pe_ratio": 38.66,
       "roe": 23.6,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -1436,7 +1436,7 @@
       "macd_val": 35.97,
       "macd_signal": 28.65,
       "macd_hist": 7.32,
-      "pe_ratio": 85.73,
+      "pe_ratio": 86.32,
       "roe": 32.7,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -1493,7 +1493,7 @@
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 85.7x"
+        "\u26a0\ufe0f High Valuation P/E: 86.3x"
       ]
     },
     {
@@ -1520,7 +1520,7 @@
       "macd_val": 8.1,
       "macd_signal": 7.57,
       "macd_hist": 0.53,
-      "pe_ratio": 45.03,
+      "pe_ratio": 44.83,
       "roe": 8.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -1605,7 +1605,7 @@
       "macd_val": -0.07,
       "macd_signal": -8.51,
       "macd_hist": 8.45,
-      "pe_ratio": 74.16,
+      "pe_ratio": 67.39,
       "roe": 13.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -1666,7 +1666,7 @@
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -26.8% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 74.2x"
+        "\u26a0\ufe0f High Valuation P/E: 67.4x"
       ]
     },
     {
@@ -2650,7 +2650,7 @@
       "macd_val": 170.18,
       "macd_signal": 130.22,
       "macd_hist": 39.96,
-      "pe_ratio": 37.77,
+      "pe_ratio": 38.66,
       "roe": 23.6,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -3170,7 +3170,7 @@
       "macd_val": 37.77,
       "macd_signal": 40.28,
       "macd_hist": -2.51,
-      "pe_ratio": 74.5,
+      "pe_ratio": 75.7,
       "roe": 53.4,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -3226,7 +3226,7 @@
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 74.5x"
+        "\u26a0\ufe0f High Valuation P/E: 75.7x"
       ]
     },
     {
@@ -3337,7 +3337,7 @@
       "macd_val": 35.97,
       "macd_signal": 28.65,
       "macd_hist": 7.32,
-      "pe_ratio": 85.73,
+      "pe_ratio": 86.32,
       "roe": 32.7,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -3394,7 +3394,7 @@
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 85.7x"
+        "\u26a0\ufe0f High Valuation P/E: 86.3x"
       ]
     },
     {
@@ -3421,7 +3421,7 @@
       "macd_val": 8.1,
       "macd_signal": 7.57,
       "macd_hist": 0.53,
-      "pe_ratio": 45.03,
+      "pe_ratio": 44.83,
       "roe": 8.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -3591,7 +3591,7 @@
       "macd_val": -0.07,
       "macd_signal": -8.51,
       "macd_hist": 8.45,
-      "pe_ratio": 74.16,
+      "pe_ratio": 67.39,
       "roe": 13.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -3652,7 +3652,7 @@
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -26.8% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 74.2x"
+        "\u26a0\ufe0f High Valuation P/E: 67.4x"
       ]
     },
     {
@@ -3741,6 +3741,91 @@
       ],
       "weaknesses": [
         "No major red flags detected"
+      ]
+    },
+    {
+      "symbol": "AEGISVOPAK.NS",
+      "clean_symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 313.6,
+      "prev_close": 309.65,
+      "day_change_pct": 1.28,
+      "day_high": 315.65,
+      "day_low": 305.55,
+      "volume": 1034542,
+      "vol_1m_avg": 788112,
+      "vol_surge_ratio": 1.31,
+      "52w_high": 320.95,
+      "52w_low": 157.89,
+      "sma_20": 290.87,
+      "sma_50": 275.16,
+      "sma_200": 245.43,
+      "rsi_14": 71.4,
+      "macd_val": 11.66,
+      "macd_signal": 9.21,
+      "macd_hist": 2.45,
+      "pe_ratio": 121.08,
+      "roe": 7.0,
+      "debt_to_equity": 0.9,
+      "debt_status": "Moderate Debt",
+      "debt_score_penalty": 5,
+      "rev_growth_yoy": 44.3,
+      "earnings_growth_yoy": 59.2,
+      "dividend_yield": 7.0,
+      "promoter_holding": 87.3,
+      "institutional_holding": 5.0,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Cup and Handle \ud83c\udf75",
+      "pattern_bias": "Bullish Breakout \ud83d\ude80",
+      "pattern_confidence": 90,
+      "breakout_level": 295.29,
+      "pattern_description": "Classic Cup & Handle pattern. Rounded base (28.8% depth) with tight handle consolidation and 1.31x volume breakout.",
+      "accumulation_status": "Institutional Accumulation \ud83d\udd25",
+      "is_volume_dryup": false,
+      "breakout_summary": "Consolidation Range",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 313.6,
+      "sell_trigger_price": 288.51,
+      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
+      "swing_target_1": 317.9,
+      "swing_target_2": 376.7,
+      "swing_stoploss": 288.51,
+      "breakout_proximity_pct": 5.8,
+      "is_near_breakout_zone": true,
+      "breakout_readiness_score": 59.2,
+      "composite_score": 66,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
+      "swing_reason": "Classic Cup & Handle pattern. Rounded base (28.8% depth) with tight handle consolidation and 1.31x volume breakout.",
+      "events": [
+        {
+          "date": "2026-12-10",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +59.2%)",
+          "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9313.60** \u2022 Breakout triggered on **Cup and Handle \ud83c\udf75** with **1.31x** volume surge and Institutional Accumulation \ud83d\udd25. \u2022 **Sell/Stop Loss Trigger:** \u20b9288.51 \u2022 **Target 1:** \u20b9317.90 \u2022 **Target 2:** \u20b9376.70",
+      "strengths": [
+        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+59.2%) & Revenue (+44.3%)",
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +59.2%)",
+        "\ud83d\udcc8 Chart Pattern: Cup and Handle \ud83c\udf75 (Bullish Breakout \ud83d\ude80)",
+        "\u26a1 Breakout Zone: Only 5.8% away from breakout trigger (\u20b9313.60)",
+        "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25",
+        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
+      ],
+      "weaknesses": [
+        "\u26a0\ufe0f High Valuation P/E: 121.1x"
       ]
     },
     {
@@ -3854,7 +3939,7 @@
       "macd_val": 39.66,
       "macd_signal": 37.97,
       "macd_hist": 1.69,
-      "pe_ratio": 100.25,
+      "pe_ratio": 92.65,
       "roe": 20.4,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -3912,7 +3997,7 @@
       ],
       "weaknesses": [
         "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure",
-        "\u26a0\ufe0f High Valuation P/E: 100.2x"
+        "\u26a0\ufe0f High Valuation P/E: 92.7x"
       ]
     },
     {
@@ -4109,7 +4194,7 @@
       "macd_val": 23.33,
       "macd_signal": 29.66,
       "macd_hist": -6.33,
-      "pe_ratio": 59.77,
+      "pe_ratio": 58.24,
       "roe": 26.4,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -4450,7 +4535,7 @@
       "macd_val": 0.09,
       "macd_signal": 0.36,
       "macd_hist": -0.27,
-      "pe_ratio": 5.65,
+      "pe_ratio": 5.72,
       "roe": 12.1,
       "debt_to_equity": 0.42,
       "debt_status": "Low Debt (Healthy)",
@@ -4702,7 +4787,7 @@
       "macd_val": 13.92,
       "macd_signal": 13.7,
       "macd_hist": 0.22,
-      "pe_ratio": 25.07,
+      "pe_ratio": 25.22,
       "roe": 4.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -4873,7 +4958,7 @@
       "macd_val": 10.76,
       "macd_signal": 11.51,
       "macd_hist": -0.76,
-      "pe_ratio": 191.84,
+      "pe_ratio": 190.27,
       "roe": 1.9,
       "debt_to_equity": 0.15,
       "debt_status": "Low Debt (Healthy)",
@@ -4931,7 +5016,7 @@
         "\ud83c\udfaf RSI Bullish Momentum Zone: 63.6"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 191.8x"
+        "\u26a0\ufe0f High Valuation P/E: 190.3x"
       ]
     },
     {
@@ -4958,7 +5043,7 @@
       "macd_val": 18.29,
       "macd_signal": -11.67,
       "macd_hist": 29.96,
-      "pe_ratio": 36.12,
+      "pe_ratio": 35.99,
       "roe": 0.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -5465,7 +5550,7 @@
       "macd_val": 0.03,
       "macd_signal": -0.08,
       "macd_hist": 0.1,
-      "pe_ratio": 13.49,
+      "pe_ratio": 13.29,
       "roe": 8.2,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -5548,7 +5633,7 @@
       "macd_val": 1.32,
       "macd_signal": 0.02,
       "macd_hist": 1.3,
-      "pe_ratio": 11.06,
+      "pe_ratio": 10.82,
       "roe": 95.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -5630,7 +5715,7 @@
       "macd_val": 43.65,
       "macd_signal": 34.48,
       "macd_hist": 9.17,
-      "pe_ratio": 87.88,
+      "pe_ratio": 85.87,
       "roe": 15.6,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -5688,7 +5773,7 @@
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -15.2% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 87.9x"
+        "\u26a0\ufe0f High Valuation P/E: 85.9x"
       ]
     },
     {
@@ -6137,7 +6222,7 @@
       "macd_val": 2.06,
       "macd_signal": -2.56,
       "macd_hist": 4.62,
-      "pe_ratio": 1.24,
+      "pe_ratio": 1.25,
       "roe": 47.1,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -6636,7 +6721,7 @@
       "macd_val": -9.87,
       "macd_signal": -10.42,
       "macd_hist": 0.55,
-      "pe_ratio": 13.8,
+      "pe_ratio": 13.89,
       "roe": 15.5,
       "debt_to_equity": 0.58,
       "debt_status": "Moderate Debt",
@@ -6890,7 +6975,7 @@
       "macd_val": 5.91,
       "macd_signal": 0.23,
       "macd_hist": 5.68,
-      "pe_ratio": 17.17,
+      "pe_ratio": 17.74,
       "roe": 16.3,
       "debt_to_equity": 0.04,
       "debt_status": "Low Debt (Healthy)",
@@ -7473,7 +7558,7 @@
       "macd_val": 9.1,
       "macd_signal": 22.5,
       "macd_hist": -13.4,
-      "pe_ratio": 21.07,
+      "pe_ratio": 21.26,
       "roe": 8.8,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -7639,7 +7724,7 @@
       "macd_val": 3.12,
       "macd_signal": 2.0,
       "macd_hist": 1.12,
-      "pe_ratio": 17.42,
+      "pe_ratio": 17.5,
       "roe": 9.0,
       "debt_to_equity": 0.11,
       "debt_status": "Low Debt (Healthy)",
@@ -7720,7 +7805,7 @@
       "macd_val": -30.67,
       "macd_signal": -34.75,
       "macd_hist": 4.08,
-      "pe_ratio": 33.99,
+      "pe_ratio": 33.9,
       "roe": 21.8,
       "debt_to_equity": 0.78,
       "debt_status": "Moderate Debt",
@@ -7967,7 +8052,7 @@
       "macd_val": -2.69,
       "macd_signal": -2.25,
       "macd_hist": -0.45,
-      "pe_ratio": 28.61,
+      "pe_ratio": 29.12,
       "roe": 20.5,
       "debt_to_equity": 0.34,
       "debt_status": "Low Debt (Healthy)",
@@ -8627,7 +8712,7 @@
       "macd_val": -34.31,
       "macd_signal": -22.5,
       "macd_hist": -11.8,
-      "pe_ratio": 45.34,
+      "pe_ratio": 45.61,
       "roe": 14.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -8955,7 +9040,7 @@
       "macd_val": -95.89,
       "macd_signal": -87.4,
       "macd_hist": -8.49,
-      "pe_ratio": 36.12,
+      "pe_ratio": 36.54,
       "roe": 16.6,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -9121,7 +9206,7 @@
       "macd_val": 1.1,
       "macd_signal": 21.75,
       "macd_hist": -20.64,
-      "pe_ratio": 21.36,
+      "pe_ratio": 21.45,
       "roe": 5.8,
       "debt_to_equity": 0.17,
       "debt_status": "Low Debt (Healthy)",
@@ -9202,7 +9287,7 @@
       "macd_val": -12.47,
       "macd_signal": -12.01,
       "macd_hist": -0.46,
-      "pe_ratio": 18.93,
+      "pe_ratio": 18.6,
       "roe": 26.7,
       "debt_to_equity": 0.31,
       "debt_status": "Low Debt (Healthy)",
@@ -9940,7 +10025,7 @@
       "macd_val": -34.21,
       "macd_signal": -30.74,
       "macd_hist": -3.47,
-      "pe_ratio": 15.39,
+      "pe_ratio": 14.51,
       "roe": 14.9,
       "debt_to_equity": 0.13,
       "debt_status": "Low Debt (Healthy)",
@@ -10264,7 +10349,7 @@
       "macd_val": -16.01,
       "macd_signal": -22.1,
       "macd_hist": 6.09,
-      "pe_ratio": 47.16,
+      "pe_ratio": 47.71,
       "roe": 10.7,
       "debt_to_equity": 0.39,
       "debt_status": "Low Debt (Healthy)",
@@ -10319,88 +10404,6 @@
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -50.1% YoY)",
         "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure"
-      ]
-    },
-    {
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 399.55,
-      "prev_close": 407.0,
-      "day_change_pct": -1.83,
-      "day_high": 408.6,
-      "day_low": 394.9,
-      "volume": 576086,
-      "vol_1m_avg": 861734,
-      "vol_surge_ratio": 0.67,
-      "52w_high": 476.9,
-      "52w_low": 195.73,
-      "sma_20": 411.85,
-      "sma_50": 413.95,
-      "sma_200": 351.12,
-      "rsi_14": 43.2,
-      "macd_val": -2.07,
-      "macd_signal": -0.26,
-      "macd_hist": -1.81,
-      "pe_ratio": 34.18,
-      "roe": 11.5,
-      "debt_to_equity": 3.3,
-      "debt_status": "High Debt Warning",
-      "debt_score_penalty": 15,
-      "rev_growth_yoy": 89.6,
-      "earnings_growth_yoy": 99.5,
-      "dividend_yield": 5.0,
-      "promoter_holding": 71.5,
-      "institutional_holding": 20.6,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Range Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 60,
-      "breakout_level": 436.6,
-      "pattern_description": "Stock trading in a sideways consolidation range.",
-      "accumulation_status": "Moderate Buying Interest \ud83d\udfe2",
-      "is_volume_dryup": true,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 437.04,
-      "sell_trigger_price": 388.58,
-      "buy_status": "\u26a1 BUY ABOVE \u20b9437.04 (9.4% away)",
-      "swing_target_1": 435.45,
-      "swing_target_2": 464.82,
-      "swing_stoploss": 388.58,
-      "breakout_proximity_pct": 9.3,
-      "is_near_breakout_zone": false,
-      "breakout_readiness_score": 29.6,
-      "composite_score": 32,
-      "long_term_signal": "REDUCE / AVOID",
-      "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
-      "swing_reason": "Stock trading in a sideways consolidation range.",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-          "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9437.04** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.67x. \u2022 **Sell/Stop Loss Trigger:** \u20b9388.58 \u2022 **Target 1:** \u20b9435.45 \u2022 **Target 2:** \u20b9464.82",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+99.5%) & Revenue (+89.6%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +99.5%)",
-        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
-      ],
-      "weaknesses": [
-        "\u26a0\ufe0f High Debt Ratio: 3.30"
       ]
     },
     {
@@ -10594,7 +10597,7 @@
       "macd_val": -1.91,
       "macd_signal": -0.61,
       "macd_hist": -1.3,
-      "pe_ratio": 20.32,
+      "pe_ratio": 19.95,
       "roe": 16.3,
       "debt_to_equity": 2.79,
       "debt_status": "High Debt Warning",
@@ -10681,7 +10684,7 @@
       "macd_val": -4.8,
       "macd_signal": -5.13,
       "macd_hist": 0.33,
-      "pe_ratio": 21.77,
+      "pe_ratio": 21.83,
       "roe": 6.0,
       "debt_to_equity": 0.06,
       "debt_status": "Low Debt (Healthy)",
@@ -11009,7 +11012,7 @@
       "macd_val": -2.25,
       "macd_signal": -0.79,
       "macd_hist": -1.46,
-      "pe_ratio": 13.56,
+      "pe_ratio": 13.73,
       "roe": 7.3,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -11091,7 +11094,7 @@
       "macd_val": -2.15,
       "macd_signal": -2.13,
       "macd_hist": -0.02,
-      "pe_ratio": 18.62,
+      "pe_ratio": 18.37,
       "roe": 11.1,
       "debt_to_equity": 0.27,
       "debt_status": "Low Debt (Healthy)",
@@ -11171,7 +11174,7 @@
       "macd_val": -8.77,
       "macd_signal": -13.18,
       "macd_hist": 4.41,
-      "pe_ratio": 45.23,
+      "pe_ratio": 45.46,
       "roe": 15.0,
       "debt_to_equity": 0.21,
       "debt_status": "Low Debt (Healthy)",
@@ -11744,7 +11747,7 @@
       "macd_val": -34.31,
       "macd_signal": -31.32,
       "macd_hist": -2.98,
-      "pe_ratio": 7.22,
+      "pe_ratio": 7.12,
       "roe": 48.7,
       "debt_to_equity": 1.16,
       "debt_status": "High Debt Warning",
@@ -12073,7 +12076,7 @@
       "macd_val": -0.4,
       "macd_signal": -0.31,
       "macd_hist": -0.09,
-      "pe_ratio": 6.25,
+      "pe_ratio": 6.22,
       "roe": 13.9,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -12481,7 +12484,7 @@
       "macd_val": -1.0,
       "macd_signal": -0.9,
       "macd_hist": -0.1,
-      "pe_ratio": 36.07,
+      "pe_ratio": 34.59,
       "roe": 6.3,
       "debt_to_equity": 0.03,
       "debt_status": "Low Debt (Healthy)",
@@ -13051,7 +13054,7 @@
       "macd_val": 0.01,
       "macd_signal": 0.46,
       "macd_hist": -0.45,
-      "pe_ratio": 14.1,
+      "pe_ratio": 14.15,
       "roe": 12.6,
       "debt_to_equity": 7.15,
       "debt_status": "High Debt Warning",
@@ -14164,90 +14167,6 @@
       ]
     },
     {
-      "symbol": "ELEVATE.NS",
-      "clean_symbol": "ELEVATE",
-      "name": "Elevate Campuses Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 307.6,
-      "prev_close": 303.3,
-      "day_change_pct": 1.42,
-      "day_high": 315.8,
-      "day_low": 300.9,
-      "volume": 330291,
-      "vol_1m_avg": 411113,
-      "vol_surge_ratio": 0.8,
-      "52w_high": 372.75,
-      "52w_low": 266.7,
-      "sma_20": 311.1,
-      "sma_50": 311.1,
-      "sma_200": 311.1,
-      "rsi_14": 49.3,
-      "macd_val": 0.98,
-      "macd_signal": 1.64,
-      "macd_hist": -0.66,
-      "pe_ratio": 35.73,
-      "roe": 0.0,
-      "debt_to_equity": 1.07,
-      "debt_status": "High Debt Warning",
-      "debt_score_penalty": 15,
-      "rev_growth_yoy": 30.5,
-      "earnings_growth_yoy": -41.0,
-      "dividend_yield": 0.0,
-      "promoter_holding": 66.7,
-      "institutional_holding": 17.1,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Base Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 50,
-      "breakout_level": 307.6,
-      "pattern_description": "Insufficient history for pattern recognition.",
-      "accumulation_status": "Neutral Balance \u2696\ufe0f",
-      "is_volume_dryup": true,
-      "breakout_summary": "No active range breakout",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 307.6,
-      "sell_trigger_price": 282.99,
-      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
-      "swing_target_1": 325.7,
-      "swing_target_2": 340.51,
-      "swing_stoploss": 282.99,
-      "breakout_proximity_pct": 0.0,
-      "is_near_breakout_zone": true,
-      "breakout_readiness_score": 124.4,
-      "composite_score": 11,
-      "long_term_signal": "REDUCE / AVOID",
-      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
-      "swing_reason": "Insufficient history for pattern recognition.",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
-          "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9307.60** \u2022 Breakout triggered on **Base Consolidation** with **0.8x** volume surge and Neutral Balance \u2696\ufe0f. \u2022 **Sell/Stop Loss Trigger:** \u20b9282.99 \u2022 **Target 1:** \u20b9325.70 \u2022 **Target 2:** \u20b9340.51",
-      "strengths": [
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +-41.0%)",
-        "\ud83d\udcc8 Chart Pattern: Base Consolidation (Neutral)",
-        "\ud83d\ude80 Range Breakout: No active range breakout",
-        "\u26a1 Breakout Zone: Only 0.0% away from breakout trigger (\u20b9307.60)"
-      ],
-      "weaknesses": [
-        "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -41.0% YoY)",
-        "\u26a0\ufe0f High Debt Ratio: 1.07"
-      ]
-    },
-    {
       "symbol": "NSLNISP.NS",
       "clean_symbol": "NSLNISP",
       "name": "NMDC Steel Ltd",
@@ -15181,6 +15100,19 @@
       "symbol": "PNB.NS",
       "clean_symbol": "PNB",
       "name": "Punjab National Bank"
+    },
+    {
+      "date": "2026-12-10",
+      "date_tag": "Today",
+      "is_upcoming_3_days": true,
+      "type": "Quarterly Earnings Growth",
+      "title": "Strong Earnings Growth (YoY Profit +59.2%)",
+      "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
+      "impact": "Bullish Re-rating \ud83d\ude80",
+      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
+      "symbol": "AEGISVOPAK.NS",
+      "clean_symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd"
     },
     {
       "date": "2026-12-10",
@@ -16123,19 +16055,6 @@
       "date_tag": "Today",
       "is_upcoming_3_days": true,
       "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-      "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd"
-    },
-    {
-      "date": "2026-12-10",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
       "title": "Strong Earnings Growth (YoY Profit +74.9%)",
       "summary": "Company declared strong YoY revenue growth of 21.5% and Net Profit growth of 74.9%.",
       "impact": "Bullish Re-rating \ud83d\ude80",
@@ -16650,19 +16569,6 @@
       "symbol": "UTKARSHBNK.NS",
       "clean_symbol": "UTKARSHBNK",
       "name": "Utkarsh Small Finance Bank Ltd"
-    },
-    {
-      "date": "2026-12-10",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
-      "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "ELEVATE.NS",
-      "clean_symbol": "ELEVATE",
-      "name": "Elevate Campuses Ltd"
     },
     {
       "date": "2026-12-10",
