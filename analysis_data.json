@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "15-Dec-2026 01:34:25 AM IST (Indian Standard Time)",
+    "last_updated": "15-Dec-2026 02:08:03 AM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,931.50",
@@ -17,12 +17,12 @@
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 159,
+    "total_stocks_scanned": 158,
     "swing_top_20_count": 20,
-    "strong_buys_count": 31,
-    "pattern_breakouts_count": 34,
-    "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 19.5
+    "strong_buys_count": 30,
+    "pattern_breakouts_count": 33,
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 23.9
   },
   "top_20_swing": [
     {
@@ -3820,91 +3820,6 @@
       ],
       "weaknesses": [
         "No major red flags detected"
-      ]
-    },
-    {
-      "symbol": "AEGISVOPAK.NS",
-      "clean_symbol": "AEGISVOPAK",
-      "name": "Aegis Vopak Terminals Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 310.75,
-      "prev_close": 312.2,
-      "day_change_pct": -0.46,
-      "day_high": 314.95,
-      "day_low": 303.05,
-      "volume": 794491,
-      "vol_1m_avg": 664509,
-      "vol_surge_ratio": 1.2,
-      "52w_high": 320.95,
-      "52w_low": 157.89,
-      "sma_20": 294.37,
-      "sma_50": 275.77,
-      "sma_200": 246.34,
-      "rsi_14": 68.2,
-      "macd_val": 11.72,
-      "macd_signal": 10.13,
-      "macd_hist": 1.59,
-      "pe_ratio": 121.39,
-      "roe": 7.0,
-      "debt_to_equity": 0.9,
-      "debt_status": "Moderate Debt",
-      "debt_score_penalty": 5,
-      "rev_growth_yoy": 44.3,
-      "earnings_growth_yoy": 59.2,
-      "dividend_yield": 6.0,
-      "promoter_holding": 87.3,
-      "institutional_holding": 5.0,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Cup and Handle \ud83c\udf75",
-      "pattern_bias": "Bullish Breakout \ud83d\ude80",
-      "pattern_confidence": 90,
-      "breakout_level": 295.29,
-      "pattern_description": "Classic Cup & Handle pattern. Rounded base (29.8% depth) with tight handle consolidation and 1.2x volume breakout.",
-      "accumulation_status": "Institutional Accumulation \ud83d\udd25",
-      "is_volume_dryup": false,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 310.75,
-      "sell_trigger_price": 289.95,
-      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
-      "swing_target_1": 318.45,
-      "swing_target_2": 374.72,
-      "swing_stoploss": 289.95,
-      "breakout_proximity_pct": 5.0,
-      "is_near_breakout_zone": true,
-      "breakout_readiness_score": 55.6,
-      "composite_score": 64,
-      "long_term_signal": "ACCUMULATE",
-      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
-      "swing_reason": "Classic Cup & Handle pattern. Rounded base (29.8% depth) with tight handle consolidation and 1.2x volume breakout.",
-      "events": [
-        {
-          "date": "2026-12-15",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +59.2%)",
-          "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9310.75** \u2022 Breakout triggered on **Cup and Handle \ud83c\udf75** with **1.2x** volume surge and Institutional Accumulation \ud83d\udd25. \u2022 **Sell/Stop Loss Trigger:** \u20b9289.95 \u2022 **Target 1:** \u20b9318.45 \u2022 **Target 2:** \u20b9374.72",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+59.2%) & Revenue (+44.3%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +59.2%)",
-        "\ud83d\udcc8 Chart Pattern: Cup and Handle \ud83c\udf75 (Bullish Breakout \ud83d\ude80)",
-        "\u26a1 Breakout Zone: Only 5.0% away from breakout trigger (\u20b9310.75)",
-        "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25",
-        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
-      ],
-      "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 121.4x"
       ]
     },
     {
@@ -15295,19 +15210,6 @@
       "symbol": "EXIDEIND.NS",
       "clean_symbol": "EXIDEIND",
       "name": "Exide Industries Ltd"
-    },
-    {
-      "date": "2026-12-15",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +59.2%)",
-      "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "AEGISVOPAK.NS",
-      "clean_symbol": "AEGISVOPAK",
-      "name": "Aegis Vopak Terminals Ltd"
     },
     {
       "date": "2026-12-15",
