@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "17-Dec-2026 03:46:04 PM IST (Indian Standard Time)",
+    "last_updated": "17-Dec-2026 04:01:16 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,660.25",
@@ -10,10 +10,10 @@ window.stockData = {
         "is_positive": true
       },
       "sensex": {
-        "price": "83,593.48",
-        "raw_price": 83593.48,
-        "change_pts": "+65.24",
-        "change_pct": "+0.08%",
+        "price": "83,527.41",
+        "raw_price": 83527.41,
+        "change_pts": "-0.83",
+        "change_pct": "+-0.00%",
         "is_positive": true
       }
     },
@@ -22,7 +22,7 @@ window.stockData = {
     "strong_buys_count": 25,
     "pattern_breakouts_count": 22,
     "upcoming_3d_events_count": 142,
-    "scan_time_seconds": 13.1
+    "scan_time_seconds": 16.9
   },
   "top_20_swing": [
     {
@@ -1423,9 +1423,9 @@ window.stockData = {
       "day_change_pct": -0.17,
       "day_high": 1156.8,
       "day_low": 1139.4,
-      "volume": 729658,
-      "vol_1m_avg": 1382628,
-      "vol_surge_ratio": 0.53,
+      "volume": 691343,
+      "vol_1m_avg": 1380713,
+      "vol_surge_ratio": 0.5,
       "52w_high": 1282.7,
       "52w_low": 916.0,
       "sma_20": 1142.25,
@@ -1466,7 +1466,7 @@ window.stockData = {
       "swing_stoploss": 1125.12,
       "breakout_proximity_pct": 3.2,
       "is_near_breakout_zone": true,
-      "breakout_readiness_score": 73.2,
+      "breakout_readiness_score": 72.5,
       "composite_score": 60,
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "NEAR BREAKOUT ZONE \u26a1",
@@ -1483,7 +1483,7 @@ window.stockData = {
           "impact_reason": "Standard price discovery."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b91,186.99** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 0.53x. \u2022 **Sell/Stop Loss Trigger:** \u20b91,125.12 \u2022 **Target 1:** \u20b91,185.80 \u2022 **Target 2:** \u20b91,282.70",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b91,186.99** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 0.5x. \u2022 **Sell/Stop Loss Trigger:** \u20b91,125.12 \u2022 **Target 1:** \u20b91,185.80 \u2022 **Target 2:** \u20b91,282.70",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+15.9%) & Revenue (+14.0%)",
         "\ud83d\udcc5 Upcoming Event (Today): Trading Monitoring - Normal Volume & Price Watch",
@@ -3738,9 +3738,9 @@ window.stockData = {
       "day_change_pct": -0.17,
       "day_high": 1156.8,
       "day_low": 1139.4,
-      "volume": 729658,
-      "vol_1m_avg": 1382628,
-      "vol_surge_ratio": 0.53,
+      "volume": 691343,
+      "vol_1m_avg": 1380713,
+      "vol_surge_ratio": 0.5,
       "52w_high": 1282.7,
       "52w_low": 916.0,
       "sma_20": 1142.25,
@@ -3781,7 +3781,7 @@ window.stockData = {
       "swing_stoploss": 1125.12,
       "breakout_proximity_pct": 3.2,
       "is_near_breakout_zone": true,
-      "breakout_readiness_score": 73.2,
+      "breakout_readiness_score": 72.5,
       "composite_score": 60,
       "long_term_signal": "ACCUMULATE",
       "swing_signal": "NEAR BREAKOUT ZONE \u26a1",
@@ -3798,7 +3798,7 @@ window.stockData = {
           "impact_reason": "Standard price discovery."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b91,186.99** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 0.53x. \u2022 **Sell/Stop Loss Trigger:** \u20b91,125.12 \u2022 **Target 1:** \u20b91,185.80 \u2022 **Target 2:** \u20b91,282.70",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b91,186.99** \u2022 Consolidating in **Ascending Triangle \ud83d\udcd0** base (Consolidation Range). Volume RVOL: 0.5x. \u2022 **Sell/Stop Loss Trigger:** \u20b91,125.12 \u2022 **Target 1:** \u20b91,185.80 \u2022 **Target 2:** \u20b91,282.70",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+15.9%) & Revenue (+14.0%)",
         "\ud83d\udcc5 Upcoming Event (Today): Trading Monitoring - Normal Volume & Price Watch",
@@ -5588,9 +5588,9 @@ window.stockData = {
       "day_change_pct": 0.38,
       "day_high": 988.75,
       "day_low": 963.15,
-      "volume": 1895225,
-      "vol_1m_avg": 3720227,
-      "vol_surge_ratio": 0.51,
+      "volume": 1855206,
+      "vol_1m_avg": 3718226,
+      "vol_surge_ratio": 0.5,
       "52w_high": 1077.85,
       "52w_low": 749.29,
       "sma_20": 959.43,
@@ -5631,7 +5631,7 @@ window.stockData = {
       "swing_stoploss": 945.04,
       "breakout_proximity_pct": 2.6,
       "is_near_breakout_zone": true,
-      "breakout_readiness_score": 80.8,
+      "breakout_readiness_score": 80.5,
       "composite_score": 50,
       "long_term_signal": "HOLD",
       "swing_signal": "NEAR BREAKOUT ZONE \u26a1",
@@ -11439,9 +11439,9 @@ window.stockData = {
       "day_change_pct": 1.24,
       "day_high": 561.95,
       "day_low": 548.6,
-      "volume": 523110,
-      "vol_1m_avg": 1212627,
-      "vol_surge_ratio": 0.43,
+      "volume": 475954,
+      "vol_1m_avg": 1210270,
+      "vol_surge_ratio": 0.39,
       "52w_high": 906.4,
       "52w_low": 519.05,
       "sma_20": 568.61,
@@ -11482,7 +11482,7 @@ window.stockData = {
       "swing_stoploss": 537.27,
       "breakout_proximity_pct": 6.9,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 20.8,
+      "breakout_readiness_score": 19.8,
       "composite_score": 25,
       "long_term_signal": "REDUCE / AVOID",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -11499,7 +11499,7 @@ window.stockData = {
           "impact_reason": "Beating growth expectations provides positive fundamental momentum."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9599.30** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.43x. \u2022 **Sell/Stop Loss Trigger:** \u20b9537.27 \u2022 **Target 1:** \u20b9583.98 \u2022 **Target 2:** \u20b9603.60",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9599.30** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.39x. \u2022 **Sell/Stop Loss Trigger:** \u20b9537.27 \u2022 **Target 1:** \u20b9583.98 \u2022 **Target 2:** \u20b9603.60",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+74.9%) & Revenue (+21.5%)",
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +74.9%)",
