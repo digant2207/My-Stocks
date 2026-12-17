@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "17-Dec-2026 04:31:25 PM IST (Indian Standard Time)",
+    "last_updated": "17-Dec-2026 04:46:06 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,660.25",
@@ -10,10 +10,10 @@ window.stockData = {
         "is_positive": true
       },
       "sensex": {
-        "price": "83,527.41",
-        "raw_price": 83527.41,
-        "change_pts": "-0.83",
-        "change_pct": "+-0.00%",
+        "price": "83,586.55",
+        "raw_price": 83586.55,
+        "change_pts": "+58.31",
+        "change_pct": "+0.07%",
         "is_positive": true
       }
     },
@@ -22,7 +22,7 @@ window.stockData = {
     "strong_buys_count": 25,
     "pattern_breakouts_count": 22,
     "upcoming_3d_events_count": 142,
-    "scan_time_seconds": 13.5
+    "scan_time_seconds": 14.2
   },
   "top_20_swing": [
     {
