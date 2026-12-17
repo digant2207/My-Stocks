@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "17-Dec-2026 04:07:03 PM IST (Indian Standard Time)",
+    "last_updated": "17-Dec-2026 04:16:06 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,660.25",
@@ -17,12 +17,12 @@ window.stockData = {
         "is_positive": true
       }
     },
-    "total_stocks_scanned": 158,
+    "total_stocks_scanned": 159,
     "swing_top_20_count": 20,
     "strong_buys_count": 25,
     "pattern_breakouts_count": 22,
-    "upcoming_3d_events_count": 142,
-    "scan_time_seconds": 16.0
+    "upcoming_3d_events_count": 143,
+    "scan_time_seconds": 15.7
   },
   "top_20_swing": [
     {
@@ -137,7 +137,7 @@ window.stockData = {
       "macd_val": 105.27,
       "macd_signal": 99.22,
       "macd_hist": 6.05,
-      "pe_ratio": 85.76,
+      "pe_ratio": 87.81,
       "roe": 25.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -197,7 +197,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 62.4"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 85.8x"
+        "\u26a0\ufe0f High Valuation P/E: 87.8x"
       ]
     },
     {
@@ -399,7 +399,7 @@ window.stockData = {
       "macd_val": 42.7,
       "macd_signal": 46.99,
       "macd_hist": -4.29,
-      "pe_ratio": 31.1,
+      "pe_ratio": 31.27,
       "roe": 25.2,
       "debt_to_equity": 0.07,
       "debt_status": "Low Debt (Healthy)",
@@ -486,7 +486,7 @@ window.stockData = {
       "macd_val": 30.81,
       "macd_signal": 28.86,
       "macd_hist": 1.95,
-      "pe_ratio": 83.89,
+      "pe_ratio": 83.75,
       "roe": 11.9,
       "debt_to_equity": 0.1,
       "debt_status": "Low Debt (Healthy)",
@@ -544,7 +544,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 83.9x"
+        "\u26a0\ufe0f High Valuation P/E: 83.8x"
       ]
     },
     {
@@ -571,7 +571,7 @@ window.stockData = {
       "macd_val": 152.11,
       "macd_signal": 151.82,
       "macd_hist": 0.29,
-      "pe_ratio": 38.02,
+      "pe_ratio": 37.85,
       "roe": 23.6,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -724,7 +724,7 @@ window.stockData = {
     {
       "symbol": "MOTHERSON.NS",
       "clean_symbol": "MOTHERSON",
-      "name": "MOTHERSON",
+      "name": "Samvardhana Motherson International Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -982,7 +982,7 @@ window.stockData = {
     {
       "symbol": "ITCHOTELS.NS",
       "clean_symbol": "ITCHOTELS",
-      "name": "ITCHOTELS",
+      "name": "ITC Hotels Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -1003,7 +1003,7 @@ window.stockData = {
       "macd_val": 7.4,
       "macd_signal": 7.62,
       "macd_hist": -0.23,
-      "pe_ratio": 45.32,
+      "pe_ratio": 45.73,
       "roe": 8.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -1089,7 +1089,7 @@ window.stockData = {
       "macd_val": 10.93,
       "macd_signal": 10.67,
       "macd_hist": 0.27,
-      "pe_ratio": 121.84,
+      "pe_ratio": 119.96,
       "roe": 7.0,
       "debt_to_equity": 0.9,
       "debt_status": "Moderate Debt",
@@ -1148,7 +1148,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 66.2"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 121.8x"
+        "\u26a0\ufe0f High Valuation P/E: 120.0x"
       ]
     },
     {
@@ -1520,7 +1520,7 @@ window.stockData = {
       "macd_val": 10.45,
       "macd_signal": 10.81,
       "macd_hist": -0.36,
-      "pe_ratio": 195.64,
+      "pe_ratio": 196.45,
       "roe": 1.9,
       "debt_to_equity": 0.15,
       "debt_status": "Low Debt (Healthy)",
@@ -1578,7 +1578,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 67.2"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 195.6x"
+        "\u26a0\ufe0f High Valuation P/E: 196.4x"
       ]
     },
     {
@@ -1867,7 +1867,7 @@ window.stockData = {
       "macd_val": 105.27,
       "macd_signal": 99.22,
       "macd_hist": 6.05,
-      "pe_ratio": 85.76,
+      "pe_ratio": 87.81,
       "roe": 25.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -1927,7 +1927,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 62.4"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 85.8x"
+        "\u26a0\ufe0f High Valuation P/E: 87.8x"
       ]
     },
     {
@@ -2129,7 +2129,7 @@ window.stockData = {
       "macd_val": 42.7,
       "macd_signal": 46.99,
       "macd_hist": -4.29,
-      "pe_ratio": 31.1,
+      "pe_ratio": 31.27,
       "roe": 25.2,
       "debt_to_equity": 0.07,
       "debt_status": "Low Debt (Healthy)",
@@ -2216,7 +2216,7 @@ window.stockData = {
       "macd_val": 30.81,
       "macd_signal": 28.86,
       "macd_hist": 1.95,
-      "pe_ratio": 83.89,
+      "pe_ratio": 83.75,
       "roe": 11.9,
       "debt_to_equity": 0.1,
       "debt_status": "Low Debt (Healthy)",
@@ -2274,7 +2274,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 83.9x"
+        "\u26a0\ufe0f High Valuation P/E: 83.8x"
       ]
     },
     {
@@ -2301,7 +2301,7 @@ window.stockData = {
       "macd_val": 152.11,
       "macd_signal": 151.82,
       "macd_hist": 0.29,
-      "pe_ratio": 38.02,
+      "pe_ratio": 37.85,
       "roe": 23.6,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -2454,7 +2454,7 @@ window.stockData = {
     {
       "symbol": "MOTHERSON.NS",
       "clean_symbol": "MOTHERSON",
-      "name": "MOTHERSON",
+      "name": "Samvardhana Motherson International Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -2712,7 +2712,7 @@ window.stockData = {
     {
       "symbol": "ITCHOTELS.NS",
       "clean_symbol": "ITCHOTELS",
-      "name": "ITCHOTELS",
+      "name": "ITC Hotels Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -2733,7 +2733,7 @@ window.stockData = {
       "macd_val": 7.4,
       "macd_signal": 7.62,
       "macd_hist": -0.23,
-      "pe_ratio": 45.32,
+      "pe_ratio": 45.73,
       "roe": 8.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -2902,7 +2902,7 @@ window.stockData = {
       "macd_val": 10.93,
       "macd_signal": 10.67,
       "macd_hist": 0.27,
-      "pe_ratio": 121.84,
+      "pe_ratio": 119.96,
       "roe": 7.0,
       "debt_to_equity": 0.9,
       "debt_status": "Moderate Debt",
@@ -2961,7 +2961,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 66.2"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 121.8x"
+        "\u26a0\ufe0f High Valuation P/E: 120.0x"
       ]
     },
     {
@@ -3074,7 +3074,7 @@ window.stockData = {
       "macd_val": 58.37,
       "macd_signal": 60.49,
       "macd_hist": -2.12,
-      "pe_ratio": 18.2,
+      "pe_ratio": 17.56,
       "roe": 28.2,
       "debt_to_equity": 0.04,
       "debt_status": "Low Debt (Healthy)",
@@ -3412,7 +3412,7 @@ window.stockData = {
       "macd_val": 3.49,
       "macd_signal": 2.47,
       "macd_hist": 1.01,
-      "pe_ratio": 32.0,
+      "pe_ratio": 31.95,
       "roe": 7.3,
       "debt_to_equity": 0.12,
       "debt_status": "Low Debt (Healthy)",
@@ -3495,7 +3495,7 @@ window.stockData = {
       "macd_val": 20.75,
       "macd_signal": 26.15,
       "macd_hist": -5.41,
-      "pe_ratio": 86.31,
+      "pe_ratio": 85.72,
       "roe": 32.7,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -3552,7 +3552,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 86.3x"
+        "\u26a0\ufe0f High Valuation P/E: 85.7x"
       ]
     },
     {
@@ -3666,7 +3666,7 @@ window.stockData = {
       "macd_val": 16.09,
       "macd_signal": 7.29,
       "macd_hist": 8.8,
-      "pe_ratio": 19.43,
+      "pe_ratio": 22.07,
       "roe": 9.3,
       "debt_to_equity": 0.77,
       "debt_status": "Moderate Debt",
@@ -4003,7 +4003,7 @@ window.stockData = {
       "macd_val": 10.45,
       "macd_signal": 10.81,
       "macd_hist": -0.36,
-      "pe_ratio": 195.64,
+      "pe_ratio": 196.45,
       "roe": 1.9,
       "debt_to_equity": 0.15,
       "debt_status": "Low Debt (Healthy)",
@@ -4061,7 +4061,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 67.2"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 195.6x"
+        "\u26a0\ufe0f High Valuation P/E: 196.4x"
       ]
     },
     {
@@ -4088,7 +4088,7 @@ window.stockData = {
       "macd_val": 5.87,
       "macd_signal": 1.71,
       "macd_hist": 4.16,
-      "pe_ratio": 16.58,
+      "pe_ratio": 16.73,
       "roe": 10.3,
       "debt_to_equity": 0.05,
       "debt_status": "Low Debt (Healthy)",
@@ -4341,7 +4341,7 @@ window.stockData = {
       "macd_val": 13.96,
       "macd_signal": 14.03,
       "macd_hist": -0.08,
-      "pe_ratio": 44.35,
+      "pe_ratio": 45.28,
       "roe": 18.3,
       "debt_to_equity": 0.56,
       "debt_status": "Moderate Debt",
@@ -4844,7 +4844,7 @@ window.stockData = {
       "macd_val": 13.44,
       "macd_signal": 29.03,
       "macd_hist": -15.59,
-      "pe_ratio": 4.95,
+      "pe_ratio": 5.15,
       "roe": 26.0,
       "debt_to_equity": 0.04,
       "debt_status": "Low Debt (Healthy)",
@@ -5012,7 +5012,7 @@ window.stockData = {
       "macd_val": -91.92,
       "macd_signal": -106.05,
       "macd_hist": 14.13,
-      "pe_ratio": 35.26,
+      "pe_ratio": 35.41,
       "roe": 26.8,
       "debt_to_equity": 0.02,
       "debt_status": "Low Debt (Healthy)",
@@ -5160,7 +5160,7 @@ window.stockData = {
     {
       "symbol": "REDINGTON.NS",
       "clean_symbol": "REDINGTON",
-      "name": "redington",
+      "name": "Redington Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -5181,7 +5181,7 @@ window.stockData = {
       "macd_val": -9.64,
       "macd_signal": -10.08,
       "macd_hist": 0.43,
-      "pe_ratio": 13.67,
+      "pe_ratio": 13.58,
       "roe": 15.5,
       "debt_to_equity": 0.58,
       "debt_status": "Moderate Debt",
@@ -5264,7 +5264,7 @@ window.stockData = {
       "macd_val": -1.26,
       "macd_signal": -0.44,
       "macd_hist": -0.81,
-      "pe_ratio": 10.91,
+      "pe_ratio": 10.83,
       "roe": 95.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -5347,7 +5347,7 @@ window.stockData = {
       "macd_val": 36.72,
       "macd_signal": 38.54,
       "macd_hist": -1.81,
-      "pe_ratio": 85.78,
+      "pe_ratio": 84.9,
       "roe": 15.6,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -5405,7 +5405,7 @@ window.stockData = {
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -15.2% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 85.8x"
+        "\u26a0\ufe0f High Valuation P/E: 84.9x"
       ]
     },
     {
@@ -5600,7 +5600,7 @@ window.stockData = {
       "macd_val": 17.38,
       "macd_signal": 15.62,
       "macd_hist": 1.75,
-      "pe_ratio": 25.06,
+      "pe_ratio": 25.48,
       "roe": 4.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -5850,7 +5850,7 @@ window.stockData = {
       "macd_val": 1.23,
       "macd_signal": 1.72,
       "macd_hist": -0.49,
-      "pe_ratio": 11.31,
+      "pe_ratio": 11.28,
       "roe": 9.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -6250,7 +6250,7 @@ window.stockData = {
     {
       "symbol": "ORICONENT.NS",
       "clean_symbol": "ORICONENT",
-      "name": "ORICONENT",
+      "name": "Oricon Enterprises Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -6521,7 +6521,7 @@ window.stockData = {
       "macd_val": 0.04,
       "macd_signal": 0.01,
       "macd_hist": 0.03,
-      "pe_ratio": 13.64,
+      "pe_ratio": 13.43,
       "roe": 8.2,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -6603,7 +6603,7 @@ window.stockData = {
       "macd_val": 4.63,
       "macd_signal": 6.76,
       "macd_hist": -2.13,
-      "pe_ratio": 47.86,
+      "pe_ratio": 46.12,
       "roe": 8.9,
       "debt_to_equity": 0.21,
       "debt_status": "Low Debt (Healthy)",
@@ -6768,7 +6768,7 @@ window.stockData = {
       "macd_val": -0.71,
       "macd_signal": -1.08,
       "macd_hist": 0.37,
-      "pe_ratio": 3.16,
+      "pe_ratio": 3.21,
       "roe": 32.6,
       "debt_to_equity": 0.25,
       "debt_status": "Low Debt (Healthy)",
@@ -6935,7 +6935,7 @@ window.stockData = {
       "macd_val": -40.86,
       "macd_signal": -36.94,
       "macd_hist": -3.92,
-      "pe_ratio": 30.05,
+      "pe_ratio": 30.14,
       "roe": 21.8,
       "debt_to_equity": 0.78,
       "debt_status": "Moderate Debt",
@@ -7018,7 +7018,7 @@ window.stockData = {
       "macd_val": -66.17,
       "macd_signal": -77.31,
       "macd_hist": 11.14,
-      "pe_ratio": 36.37,
+      "pe_ratio": 35.95,
       "roe": 16.6,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -7331,7 +7331,7 @@ window.stockData = {
     {
       "symbol": "JAMNAAUTO.NS",
       "clean_symbol": "JAMNAAUTO",
-      "name": "JAMNAAUTO",
+      "name": "Jamna Auto Industries Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -7517,7 +7517,7 @@ window.stockData = {
       "macd_val": -28.01,
       "macd_signal": -31.11,
       "macd_hist": 3.1,
-      "pe_ratio": 15.06,
+      "pe_ratio": 15.41,
       "roe": 14.9,
       "debt_to_equity": 0.13,
       "debt_status": "Low Debt (Healthy)",
@@ -8256,7 +8256,7 @@ window.stockData = {
       "macd_val": -12.73,
       "macd_signal": 3.44,
       "macd_hist": -16.17,
-      "pe_ratio": 20.53,
+      "pe_ratio": 20.5,
       "roe": 8.8,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -8501,7 +8501,7 @@ window.stockData = {
       "macd_val": -21.14,
       "macd_signal": -15.02,
       "macd_hist": -6.12,
-      "pe_ratio": 18.02,
+      "pe_ratio": 18.34,
       "roe": 26.7,
       "debt_to_equity": 0.31,
       "debt_status": "Low Debt (Healthy)",
@@ -8748,7 +8748,7 @@ window.stockData = {
       "macd_val": -0.14,
       "macd_signal": 0.77,
       "macd_hist": -0.91,
-      "pe_ratio": 10.58,
+      "pe_ratio": 10.67,
       "roe": 14.5,
       "debt_to_equity": 1.26,
       "debt_status": "High Debt Warning",
@@ -8829,7 +8829,7 @@ window.stockData = {
       "macd_val": -2.58,
       "macd_signal": -2.77,
       "macd_hist": 0.19,
-      "pe_ratio": 18.69,
+      "pe_ratio": 18.86,
       "roe": 13.5,
       "debt_to_equity": 0.93,
       "debt_status": "Moderate Debt",
@@ -8972,7 +8972,7 @@ window.stockData = {
     {
       "symbol": "TATAPOWER.NS",
       "clean_symbol": "TATAPOWER",
-      "name": "TATAPOWER",
+      "name": "Tata Power Company Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -9156,7 +9156,7 @@ window.stockData = {
       "macd_val": -3.61,
       "macd_signal": -2.36,
       "macd_hist": -1.25,
-      "pe_ratio": 13.38,
+      "pe_ratio": 13.21,
       "roe": 7.3,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -9401,7 +9401,7 @@ window.stockData = {
       "macd_val": -27.07,
       "macd_signal": -29.74,
       "macd_hist": 2.67,
-      "pe_ratio": 7.2,
+      "pe_ratio": 7.31,
       "roe": 48.7,
       "debt_to_equity": 1.16,
       "debt_status": "High Debt Warning",
@@ -9566,7 +9566,7 @@ window.stockData = {
       "macd_val": -2.48,
       "macd_signal": -0.7,
       "macd_hist": -1.78,
-      "pe_ratio": 39.73,
+      "pe_ratio": 38.95,
       "roe": 10.3,
       "debt_to_equity": 0.14,
       "debt_status": "Low Debt (Healthy)",
@@ -10223,7 +10223,7 @@ window.stockData = {
       "macd_val": -6.87,
       "macd_signal": 0.42,
       "macd_hist": -7.29,
-      "pe_ratio": 34.57,
+      "pe_ratio": 34.53,
       "roe": 0.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -10306,7 +10306,7 @@ window.stockData = {
       "macd_val": -4.95,
       "macd_signal": -4.66,
       "macd_hist": -0.29,
-      "pe_ratio": 11.46,
+      "pe_ratio": 11.6,
       "roe": 15.3,
       "debt_to_equity": 0.13,
       "debt_status": "Low Debt (Healthy)",
@@ -10778,7 +10778,7 @@ window.stockData = {
     {
       "symbol": "JINDALSAW.NS",
       "clean_symbol": "JINDALSAW",
-      "name": "JINDALSAW",
+      "name": "Jindal SAW Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -10880,7 +10880,7 @@ window.stockData = {
       "macd_val": 2.08,
       "macd_signal": 2.22,
       "macd_hist": -0.15,
-      "pe_ratio": 37.36,
+      "pe_ratio": 37.47,
       "roe": 3.8,
       "debt_to_equity": 0.57,
       "debt_status": "Moderate Debt",
@@ -10940,7 +10940,7 @@ window.stockData = {
     {
       "symbol": "PREMEXPLN.NS",
       "clean_symbol": "PREMEXPLN",
-      "name": "PREMEXPLN",
+      "name": "Premier Explosives Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -11124,7 +11124,7 @@ window.stockData = {
       "macd_val": 0.38,
       "macd_signal": 1.63,
       "macd_hist": -1.25,
-      "pe_ratio": 5.58,
+      "pe_ratio": 5.62,
       "roe": 15.1,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -11370,7 +11370,7 @@ window.stockData = {
       "macd_val": -5.33,
       "macd_signal": -5.15,
       "macd_hist": -0.19,
-      "pe_ratio": 21.41,
+      "pe_ratio": 21.07,
       "roe": 6.0,
       "debt_to_equity": 0.06,
       "debt_status": "Low Debt (Healthy)",
@@ -11533,7 +11533,7 @@ window.stockData = {
       "macd_val": -2.23,
       "macd_signal": -1.94,
       "macd_hist": -0.3,
-      "pe_ratio": 42.38,
+      "pe_ratio": 42.0,
       "roe": 9.3,
       "debt_to_equity": 0.43,
       "debt_status": "Low Debt (Healthy)",
@@ -11594,7 +11594,7 @@ window.stockData = {
     {
       "symbol": "KAUSHALYA.NS",
       "clean_symbol": "KAUSHALYA",
-      "name": "KAUSHALYA",
+      "name": "Kaushalya Infrastructure Dev Corp Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -11859,7 +11859,7 @@ window.stockData = {
       "macd_val": -8.63,
       "macd_signal": -8.62,
       "macd_hist": -0.01,
-      "pe_ratio": 10.05,
+      "pe_ratio": 10.24,
       "roe": 29.9,
       "debt_to_equity": 0.97,
       "debt_status": "Moderate Debt",
@@ -12185,7 +12185,7 @@ window.stockData = {
       "macd_val": -19.47,
       "macd_signal": -19.24,
       "macd_hist": -0.23,
-      "pe_ratio": 45.53,
+      "pe_ratio": 45.99,
       "roe": 10.7,
       "debt_to_equity": 0.39,
       "debt_status": "Low Debt (Healthy)",
@@ -12346,7 +12346,7 @@ window.stockData = {
       "macd_val": -0.16,
       "macd_signal": 0.21,
       "macd_hist": -0.37,
-      "pe_ratio": 41.1,
+      "pe_ratio": 42.37,
       "roe": 4.6,
       "debt_to_equity": 0.32,
       "debt_status": "Low Debt (Healthy)",
@@ -12508,7 +12508,7 @@ window.stockData = {
       "macd_val": -11.9,
       "macd_signal": -10.75,
       "macd_hist": -1.15,
-      "pe_ratio": 43.51,
+      "pe_ratio": 43.94,
       "roe": 15.0,
       "debt_to_equity": 0.21,
       "debt_status": "Low Debt (Healthy)",
@@ -13385,7 +13385,7 @@ window.stockData = {
     {
       "symbol": "SHYAMCENT.NS",
       "clean_symbol": "SHYAMCENT",
-      "name": "SHYAMCENT",
+      "name": "Shyam Century Ferrous Ltd",
       "sector": "Spark Watchlist",
       "cap_type": "Equity",
       "tracking_notes": "Google Sheet Spark Stock List",
@@ -14196,6 +14196,90 @@ window.stockData = {
       ]
     },
     {
+      "symbol": "ELEVATE.NS",
+      "clean_symbol": "ELEVATE",
+      "name": "Elevate Campuses Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 304.15,
+      "prev_close": 296.45,
+      "day_change_pct": 2.6,
+      "day_high": 306.05,
+      "day_low": 294.65,
+      "volume": 163007,
+      "vol_1m_avg": 296278,
+      "vol_surge_ratio": 0.55,
+      "52w_high": 372.75,
+      "52w_low": 266.7,
+      "sma_20": 308.39,
+      "sma_50": 306.55,
+      "sma_200": 306.55,
+      "rsi_14": 48.3,
+      "macd_val": -1.42,
+      "macd_signal": -0.09,
+      "macd_hist": -1.33,
+      "pe_ratio": 35.0,
+      "roe": 0.0,
+      "debt_to_equity": 1.07,
+      "debt_status": "High Debt Warning",
+      "debt_score_penalty": 15,
+      "rev_growth_yoy": 30.5,
+      "earnings_growth_yoy": -41.0,
+      "dividend_yield": 0.0,
+      "promoter_holding": 66.7,
+      "institutional_holding": 17.4,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Base Consolidation",
+      "pattern_bias": "Neutral",
+      "pattern_confidence": 50,
+      "breakout_level": 304.15,
+      "pattern_description": "Insufficient history for pattern recognition.",
+      "accumulation_status": "Distribution / Selling Pressure \ud83d\udd34",
+      "is_volume_dryup": true,
+      "breakout_summary": "Consolidation Range",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 304.15,
+      "sell_trigger_price": 286.44,
+      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
+      "swing_target_1": 328.83,
+      "swing_target_2": 349.03,
+      "swing_stoploss": 286.44,
+      "breakout_proximity_pct": 0.0,
+      "is_near_breakout_zone": true,
+      "breakout_readiness_score": 118.2,
+      "composite_score": 11,
+      "long_term_signal": "REDUCE / AVOID",
+      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
+      "swing_reason": "Insufficient history for pattern recognition.",
+      "events": [
+        {
+          "date": "2026-12-17",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
+          "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9304.15** \u2022 Breakout triggered on **Base Consolidation** with **0.55x** volume surge and Distribution / Selling Pressure \ud83d\udd34. \u2022 **Sell/Stop Loss Trigger:** \u20b9286.44 \u2022 **Target 1:** \u20b9328.83 \u2022 **Target 2:** \u20b9349.03",
+      "strengths": [
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +-41.0%)",
+        "\ud83d\udcc8 Chart Pattern: Base Consolidation (Neutral)",
+        "\u26a1 Breakout Zone: Only 0.0% away from breakout trigger (\u20b9304.15)"
+      ],
+      "weaknesses": [
+        "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -41.0% YoY)",
+        "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure",
+        "\u26a0\ufe0f High Debt Ratio: 1.07"
+      ]
+    },
+    {
       "symbol": "IRFC.NS",
       "clean_symbol": "IRFC",
       "name": "Indian Railway Finance Corp Ltd",
@@ -14219,7 +14303,7 @@ window.stockData = {
       "macd_val": -0.64,
       "macd_signal": -0.12,
       "macd_hist": -0.52,
-      "pe_ratio": 13.92,
+      "pe_ratio": 13.72,
       "roe": 12.6,
       "debt_to_equity": 7.15,
       "debt_status": "High Debt Warning",
@@ -14959,7 +15043,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "MOTHERSON.NS",
       "clean_symbol": "MOTHERSON",
-      "name": "MOTHERSON"
+      "name": "Samvardhana Motherson International Ltd"
     },
     {
       "date": "2026-12-17",
@@ -14998,7 +15082,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "ITCHOTELS.NS",
       "clean_symbol": "ITCHOTELS",
-      "name": "ITCHOTELS"
+      "name": "ITC Hotels Ltd"
     },
     {
       "date": "2026-12-17",
@@ -15362,7 +15446,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "REDINGTON.NS",
       "clean_symbol": "REDINGTON",
-      "name": "redington"
+      "name": "Redington Ltd"
     },
     {
       "date": "2026-12-17",
@@ -15518,7 +15602,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "ORICONENT.NS",
       "clean_symbol": "ORICONENT",
-      "name": "ORICONENT"
+      "name": "Oricon Enterprises Ltd"
     },
     {
       "date": "2026-12-17",
@@ -15687,7 +15771,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "JAMNAAUTO.NS",
       "clean_symbol": "JAMNAAUTO",
-      "name": "JAMNAAUTO"
+      "name": "Jamna Auto Industries Ltd"
     },
     {
       "date": "2026-12-17",
@@ -15934,7 +16018,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "TATAPOWER.NS",
       "clean_symbol": "TATAPOWER",
-      "name": "TATAPOWER"
+      "name": "Tata Power Company Ltd"
     },
     {
       "date": "2026-12-17",
@@ -16207,7 +16291,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "PREMEXPLN.NS",
       "clean_symbol": "PREMEXPLN",
-      "name": "PREMEXPLN"
+      "name": "Premier Explosives Ltd"
     },
     {
       "date": "2026-12-17",
@@ -16311,7 +16395,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "KAUSHALYA.NS",
       "clean_symbol": "KAUSHALYA",
-      "name": "KAUSHALYA"
+      "name": "Kaushalya Infrastructure Dev Corp Ltd"
     },
     {
       "date": "2026-12-17",
@@ -16532,7 +16616,7 @@ window.stockData = {
       "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
       "symbol": "SHYAMCENT.NS",
       "clean_symbol": "SHYAMCENT",
-      "name": "SHYAMCENT"
+      "name": "Shyam Century Ferrous Ltd"
     },
     {
       "date": "2026-12-17",
@@ -16611,6 +16695,19 @@ window.stockData = {
       "symbol": "NSLNISP.NS",
       "clean_symbol": "NSLNISP",
       "name": "NMDC Steel Ltd"
+    },
+    {
+      "date": "2026-12-17",
+      "date_tag": "Today",
+      "is_upcoming_3_days": true,
+      "type": "Quarterly Earnings Growth",
+      "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
+      "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
+      "impact": "Bullish Re-rating \ud83d\ude80",
+      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
+      "symbol": "ELEVATE.NS",
+      "clean_symbol": "ELEVATE",
+      "name": "Elevate Campuses Ltd"
     },
     {
       "date": "2026-12-17",
