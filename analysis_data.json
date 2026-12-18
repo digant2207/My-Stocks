@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "18-Dec-2026 04:46:09 PM IST (Indian Standard Time)",
+    "last_updated": "18-Dec-2026 09:58:12 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,728.55",
@@ -10,10 +10,10 @@
         "is_positive": true
       },
       "sensex": {
-        "price": "83,654.40",
-        "raw_price": 83654.4,
-        "change_pts": "+126.99",
-        "change_pct": "+0.15%",
+        "price": "83,912.12",
+        "raw_price": 83912.12,
+        "change_pts": "+384.71",
+        "change_pct": "+0.46%",
         "is_positive": true
       }
     },
@@ -22,7 +22,7 @@
     "strong_buys_count": 30,
     "pattern_breakouts_count": 28,
     "upcoming_3d_events_count": 142,
-    "scan_time_seconds": 22.3
+    "scan_time_seconds": 25.0
   },
   "top_20_swing": [
     {
@@ -9350,7 +9350,7 @@
       "macd_val": -1.93,
       "macd_signal": -1.52,
       "macd_hist": -0.41,
-      "pe_ratio": 35.26,
+      "pe_ratio": 35.04,
       "roe": 11.5,
       "debt_to_equity": 3.3,
       "debt_status": "High Debt Warning",
