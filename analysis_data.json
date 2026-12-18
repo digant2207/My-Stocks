@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "18-Dec-2026 03:46:04 PM IST (Indian Standard Time)",
+    "last_updated": "18-Dec-2026 03:56:32 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,728.55",
@@ -10,11 +10,11 @@
         "is_positive": true
       },
       "sensex": {
-        "price": "82,433.61",
-        "raw_price": 82433.61,
-        "change_pts": "-1,093.80",
-        "change_pct": "-1.31%",
-        "is_positive": false
+        "price": "83,654.40",
+        "raw_price": 83654.4,
+        "change_pts": "+126.99",
+        "change_pct": "+0.15%",
+        "is_positive": true
       }
     },
     "total_stocks_scanned": 159,
@@ -22,7 +22,7 @@
     "strong_buys_count": 30,
     "pattern_breakouts_count": 28,
     "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 15.8
+    "scan_time_seconds": 25.6
   },
   "top_20_swing": [
     {
@@ -5028,7 +5028,7 @@
       "macd_val": 22.77,
       "macd_signal": 31.9,
       "macd_hist": -9.14,
-      "pe_ratio": 79.9,
+      "pe_ratio": 79.66,
       "roe": 21.2,
       "debt_to_equity": 0.48,
       "debt_status": "Low Debt (Healthy)",
@@ -5085,7 +5085,7 @@
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 79.9x"
+        "\u26a0\ufe0f High Valuation P/E: 79.7x"
       ]
     },
     {
@@ -5776,9 +5776,9 @@
       "day_change_pct": -1.64,
       "day_high": 7500.0,
       "day_low": 7337.0,
-      "volume": 297428,
-      "vol_1m_avg": 380211,
-      "vol_surge_ratio": 0.78,
+      "volume": 254698,
+      "vol_1m_avg": 378075,
+      "vol_surge_ratio": 0.67,
       "52w_high": 10126.0,
       "52w_low": 6631.53,
       "sma_20": 7458.45,
@@ -5805,7 +5805,7 @@
       "breakout_level": 7662.0,
       "pattern_description": "Stock trading in a sideways consolidation range.",
       "accumulation_status": "Distribution / Selling Pressure \ud83d\udd34",
-      "is_volume_dryup": false,
+      "is_volume_dryup": true,
       "breakout_summary": "Consolidation Range",
       "is_20d_high_breakout": false,
       "is_50d_box_breakout": false,
@@ -5819,7 +5819,7 @@
       "swing_stoploss": 7129.43,
       "breakout_proximity_pct": 4.4,
       "is_near_breakout_zone": false,
-      "breakout_readiness_score": 52.3,
+      "breakout_readiness_score": 49.5,
       "composite_score": 52,
       "long_term_signal": "HOLD",
       "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
@@ -5836,7 +5836,7 @@
           "impact_reason": "Beating growth expectations provides positive fundamental momentum."
         }
       ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b97,669.66** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.78x. \u2022 **Sell/Stop Loss Trigger:** \u20b97,129.43 \u2022 **Target 1:** \u20b97,644.99 \u2022 **Target 2:** \u20b97,896.99",
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b97,669.66** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.67x. \u2022 **Sell/Stop Loss Trigger:** \u20b97,129.43 \u2022 **Target 1:** \u20b97,644.99 \u2022 **Target 2:** \u20b97,896.99",
       "strengths": [
         "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+42.5%) & Revenue (+52.8%)",
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +42.5%)",
