@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "21-Dec-2026 04:16:13 PM IST (Indian Standard Time)",
+    "last_updated": "21-Dec-2026 04:31:33 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,562.55",
@@ -10,19 +10,19 @@
         "is_positive": false
       },
       "sensex": {
-        "price": "83,165.62",
-        "raw_price": 83165.62,
-        "change_pts": "-746.63",
-        "change_pct": "-0.89%",
+        "price": "83,277.82",
+        "raw_price": 83277.82,
+        "change_pts": "-634.43",
+        "change_pct": "-0.76%",
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 159,
+    "total_stocks_scanned": 158,
     "swing_top_20_count": 20,
     "strong_buys_count": 33,
     "pattern_breakouts_count": 28,
-    "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 18.9
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 26.9
   },
   "top_20_swing": [
     {
@@ -9826,88 +9826,6 @@
       ]
     },
     {
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 399.95,
-      "prev_close": 405.1,
-      "day_change_pct": -1.27,
-      "day_high": 405.0,
-      "day_low": 392.75,
-      "volume": 790764,
-      "vol_1m_avg": 1003203,
-      "vol_surge_ratio": 0.79,
-      "52w_high": 476.9,
-      "52w_low": 195.73,
-      "sma_20": 410.62,
-      "sma_50": 409.55,
-      "sma_200": 357.2,
-      "rsi_14": 43.9,
-      "macd_val": -2.38,
-      "macd_signal": -1.69,
-      "macd_hist": -0.69,
-      "pe_ratio": 34.84,
-      "roe": 11.5,
-      "debt_to_equity": 3.3,
-      "debt_status": "High Debt Warning",
-      "debt_score_penalty": 15,
-      "rev_growth_yoy": 89.6,
-      "earnings_growth_yoy": 99.5,
-      "dividend_yield": 5.0,
-      "promoter_holding": 71.5,
-      "institutional_holding": 20.5,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Range Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 60,
-      "breakout_level": 436.6,
-      "pattern_description": "Stock trading in a sideways consolidation range.",
-      "accumulation_status": "Neutral Balance \u2696\ufe0f",
-      "is_volume_dryup": false,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 437.04,
-      "sell_trigger_price": 376.86,
-      "buy_status": "\u26a1 BUY ABOVE \u20b9437.04 (9.3% away)",
-      "swing_target_1": 412.72,
-      "swing_target_2": 423.16,
-      "swing_stoploss": 376.86,
-      "breakout_proximity_pct": 9.2,
-      "is_near_breakout_zone": false,
-      "breakout_readiness_score": 32.5,
-      "composite_score": 32,
-      "long_term_signal": "REDUCE / AVOID",
-      "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
-      "swing_reason": "Stock trading in a sideways consolidation range.",
-      "events": [
-        {
-          "date": "2026-12-21",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-          "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9437.04** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.79x. \u2022 **Sell/Stop Loss Trigger:** \u20b9376.86 \u2022 **Target 1:** \u20b9412.72 \u2022 **Target 2:** \u20b9423.16",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+99.5%) & Revenue (+89.6%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +99.5%)",
-        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
-      ],
-      "weaknesses": [
-        "\u26a0\ufe0f High Debt Ratio: 3.30"
-      ]
-    },
-    {
       "symbol": "SYNGENE.NS",
       "clean_symbol": "SYNGENE",
       "name": "Syngene International Ltd",
@@ -16146,19 +16064,6 @@
       "symbol": "ELECON.NS",
       "clean_symbol": "ELECON",
       "name": "Elecon Engineering Company Ltd"
-    },
-    {
-      "date": "2026-12-21",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-      "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd"
     },
     {
       "date": "2026-12-21",
