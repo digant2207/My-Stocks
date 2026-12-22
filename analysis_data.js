@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "22-Dec-2026 04:16:06 PM IST (Indian Standard Time)",
+    "last_updated": "22-Dec-2026 04:21:16 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,465.20",
@@ -10,19 +10,19 @@ window.stockData = {
         "is_positive": false
       },
       "sensex": {
-        "price": "82,831.56",
-        "raw_price": 82831.56,
-        "change_pts": "-334.06",
-        "change_pct": "-0.40%",
+        "price": "82,756.25",
+        "raw_price": 82756.25,
+        "change_pts": "-409.37",
+        "change_pct": "-0.49%",
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 159,
+    "total_stocks_scanned": 158,
     "swing_top_20_count": 20,
-    "strong_buys_count": 23,
+    "strong_buys_count": 22,
     "pattern_breakouts_count": 17,
-    "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 19.7
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 26.7
   },
   "top_20_swing": [
     {
@@ -3464,91 +3464,6 @@ window.stockData = {
         "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +9.3%)",
         "\ud83d\udd25 Heavy Volume Surge: 2.02x of 1M Avg Volume",
         "\ud83d\udcb0 High ROE: 18.3%"
-      ],
-      "weaknesses": [
-        "No major red flags detected"
-      ]
-    },
-    {
-      "symbol": "ACE.NS",
-      "clean_symbol": "ACE",
-      "name": "Action Construction Equipment Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 1319.9,
-      "prev_close": 1319.0,
-      "day_change_pct": 0.07,
-      "day_high": 1326.8,
-      "day_low": 1282.7,
-      "volume": 234256,
-      "vol_1m_avg": 540858,
-      "vol_surge_ratio": 0.43,
-      "52w_high": 1407.0,
-      "52w_low": 743.73,
-      "sma_20": 1325.65,
-      "sma_50": 1202.97,
-      "sma_200": 1043.47,
-      "rsi_14": 56.5,
-      "macd_val": 36.4,
-      "macd_signal": 43.42,
-      "macd_hist": -7.02,
-      "pe_ratio": 30.75,
-      "roe": 25.2,
-      "debt_to_equity": 0.07,
-      "debt_status": "Low Debt (Healthy)",
-      "debt_score_penalty": 0,
-      "rev_growth_yoy": 19.1,
-      "earnings_growth_yoy": 82.3,
-      "dividend_yield": 15.0,
-      "promoter_holding": 66.8,
-      "institutional_holding": 8.4,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Range Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 60,
-      "breakout_level": 1407.0,
-      "pattern_description": "Stock trading in a sideways consolidation range.",
-      "accumulation_status": "Institutional Accumulation \ud83d\udd25",
-      "is_volume_dryup": false,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 1408.41,
-      "sell_trigger_price": 1214.31,
-      "buy_status": "\u26a1 BUY ABOVE \u20b91,408.41 (6.7% away)",
-      "swing_target_1": 1370.88,
-      "swing_target_2": 1412.58,
-      "swing_stoploss": 1214.31,
-      "breakout_proximity_pct": 6.6,
-      "is_near_breakout_zone": false,
-      "breakout_readiness_score": 35.2,
-      "composite_score": 61,
-      "long_term_signal": "ACCUMULATE",
-      "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
-      "swing_reason": "Stock trading in a sideways consolidation range.",
-      "events": [
-        {
-          "date": "2026-12-22",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +82.3%)",
-          "summary": "Company declared strong YoY revenue growth of 19.1% and Net Profit growth of 82.3%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b91,408.41** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.43x. \u2022 **Sell/Stop Loss Trigger:** \u20b91,214.31 \u2022 **Target 1:** \u20b91,370.88 \u2022 **Target 2:** \u20b91,412.58",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+82.3%) & Revenue (+19.1%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +82.3%)",
-        "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25",
-        "\ud83d\udcb0 High ROE: 25.2%",
-        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)",
-        "\ud83c\udfaf RSI Bullish Momentum Zone: 56.5"
       ],
       "weaknesses": [
         "No major red flags detected"
@@ -15185,19 +15100,6 @@ window.stockData = {
       "symbol": "RAINBOW.NS",
       "clean_symbol": "RAINBOW",
       "name": "Rainbow Children's Medicare Ltd"
-    },
-    {
-      "date": "2026-12-22",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +82.3%)",
-      "summary": "Company declared strong YoY revenue growth of 19.1% and Net Profit growth of 82.3%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "ACE.NS",
-      "clean_symbol": "ACE",
-      "name": "Action Construction Equipment Ltd"
     },
     {
       "date": "2026-12-22",
