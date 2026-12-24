@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "24-Dec-2026 04:46:09 PM IST (Indian Standard Time)",
+    "last_updated": "24-Dec-2026 04:48:11 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,280.40",
@@ -17,12 +17,12 @@ window.stockData = {
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 159,
+    "total_stocks_scanned": 158,
     "swing_top_20_count": 20,
     "strong_buys_count": 23,
     "pattern_breakouts_count": 18,
-    "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 25.7
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 23.6
   },
   "top_20_swing": [
     {
@@ -136,7 +136,7 @@ window.stockData = {
       "macd_val": 22.13,
       "macd_signal": -2.79,
       "macd_hist": 24.91,
-      "pe_ratio": 22.76,
+      "pe_ratio": 24.54,
       "roe": 5.8,
       "debt_to_equity": 0.17,
       "debt_status": "Low Debt (Healthy)",
@@ -223,7 +223,7 @@ window.stockData = {
       "macd_val": 2.8,
       "macd_signal": -3.07,
       "macd_hist": 5.88,
-      "pe_ratio": 78.22,
+      "pe_ratio": 73.87,
       "roe": 20.9,
       "debt_to_equity": 0.05,
       "debt_status": "Low Debt (Healthy)",
@@ -283,7 +283,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 63.8"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 78.2x"
+        "\u26a0\ufe0f High Valuation P/E: 73.9x"
       ]
     },
     {
@@ -399,7 +399,7 @@ window.stockData = {
       "macd_val": 5.96,
       "macd_signal": 4.25,
       "macd_hist": 1.7,
-      "pe_ratio": 33.23,
+      "pe_ratio": 32.62,
       "roe": 7.3,
       "debt_to_equity": 0.12,
       "debt_status": "Low Debt (Healthy)",
@@ -919,7 +919,7 @@ window.stockData = {
       "macd_val": 6.7,
       "macd_signal": 6.85,
       "macd_hist": -0.15,
-      "pe_ratio": 335.49,
+      "pe_ratio": 329.61,
       "roe": 20.8,
       "debt_to_equity": 0.89,
       "debt_status": "Moderate Debt",
@@ -979,7 +979,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 55.3"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 335.5x"
+        "\u26a0\ufe0f High Valuation P/E: 329.6x"
       ]
     },
     {
@@ -1091,7 +1091,7 @@ window.stockData = {
       "macd_val": 20.97,
       "macd_signal": 18.76,
       "macd_hist": 2.21,
-      "pe_ratio": 26.25,
+      "pe_ratio": 25.63,
       "roe": 4.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -1690,7 +1690,7 @@ window.stockData = {
       "macd_val": -24.16,
       "macd_signal": -27.88,
       "macd_hist": 3.72,
-      "pe_ratio": 7.54,
+      "pe_ratio": 7.43,
       "roe": 48.7,
       "debt_to_equity": 1.16,
       "debt_status": "High Debt Warning",
@@ -1864,7 +1864,7 @@ window.stockData = {
       "macd_val": 22.13,
       "macd_signal": -2.79,
       "macd_hist": 24.91,
-      "pe_ratio": 22.76,
+      "pe_ratio": 24.54,
       "roe": 5.8,
       "debt_to_equity": 0.17,
       "debt_status": "Low Debt (Healthy)",
@@ -1951,7 +1951,7 @@ window.stockData = {
       "macd_val": 2.8,
       "macd_signal": -3.07,
       "macd_hist": 5.88,
-      "pe_ratio": 78.22,
+      "pe_ratio": 73.87,
       "roe": 20.9,
       "debt_to_equity": 0.05,
       "debt_status": "Low Debt (Healthy)",
@@ -2011,7 +2011,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 63.8"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 78.2x"
+        "\u26a0\ufe0f High Valuation P/E: 73.9x"
       ]
     },
     {
@@ -2127,7 +2127,7 @@ window.stockData = {
       "macd_val": 5.96,
       "macd_signal": 4.25,
       "macd_hist": 1.7,
-      "pe_ratio": 33.23,
+      "pe_ratio": 32.62,
       "roe": 7.3,
       "debt_to_equity": 0.12,
       "debt_status": "Low Debt (Healthy)",
@@ -2647,7 +2647,7 @@ window.stockData = {
       "macd_val": 6.7,
       "macd_signal": 6.85,
       "macd_hist": -0.15,
-      "pe_ratio": 335.49,
+      "pe_ratio": 329.61,
       "roe": 20.8,
       "debt_to_equity": 0.89,
       "debt_status": "Moderate Debt",
@@ -2707,7 +2707,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 55.3"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 335.5x"
+        "\u26a0\ufe0f High Valuation P/E: 329.6x"
       ]
     },
     {
@@ -2819,7 +2819,7 @@ window.stockData = {
       "macd_val": 20.97,
       "macd_signal": 18.76,
       "macd_hist": 2.21,
-      "pe_ratio": 26.25,
+      "pe_ratio": 25.63,
       "roe": 4.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -3335,7 +3335,7 @@ window.stockData = {
       "macd_val": 0.03,
       "macd_signal": 0.05,
       "macd_hist": -0.02,
-      "pe_ratio": 53.26,
+      "pe_ratio": 50.25,
       "roe": 16.4,
       "debt_to_equity": 0.24,
       "debt_status": "Low Debt (Healthy)",
@@ -3586,7 +3586,7 @@ window.stockData = {
       "macd_val": 40.36,
       "macd_signal": 50.07,
       "macd_hist": -9.71,
-      "pe_ratio": 17.68,
+      "pe_ratio": 18.07,
       "roe": 28.2,
       "debt_to_equity": 0.04,
       "debt_status": "Low Debt (Healthy)",
@@ -3923,7 +3923,7 @@ window.stockData = {
       "macd_val": 7.9,
       "macd_signal": 17.71,
       "macd_hist": -9.81,
-      "pe_ratio": 80.61,
+      "pe_ratio": 81.17,
       "roe": 32.7,
       "debt_to_equity": 0.49,
       "debt_status": "Low Debt (Healthy)",
@@ -3980,7 +3980,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 80.6x"
+        "\u26a0\ufe0f High Valuation P/E: 81.2x"
       ]
     },
     {
@@ -4007,7 +4007,7 @@ window.stockData = {
       "macd_val": 33.66,
       "macd_signal": 18.72,
       "macd_hist": 14.93,
-      "pe_ratio": 1.41,
+      "pe_ratio": 1.42,
       "roe": 47.1,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -4090,7 +4090,7 @@ window.stockData = {
       "macd_val": 14.18,
       "macd_signal": 12.79,
       "macd_hist": 1.39,
-      "pe_ratio": 20.43,
+      "pe_ratio": 21.24,
       "roe": 9.3,
       "debt_to_equity": 0.77,
       "debt_status": "Moderate Debt",
@@ -4256,7 +4256,7 @@ window.stockData = {
       "macd_val": 4.53,
       "macd_signal": 6.19,
       "macd_hist": -1.66,
-      "pe_ratio": 43.71,
+      "pe_ratio": 43.32,
       "roe": 8.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -4425,7 +4425,7 @@ window.stockData = {
       "macd_val": -24.16,
       "macd_signal": -27.88,
       "macd_hist": 3.72,
-      "pe_ratio": 7.54,
+      "pe_ratio": 7.43,
       "roe": 48.7,
       "debt_to_equity": 1.16,
       "debt_status": "High Debt Warning",
@@ -5264,7 +5264,7 @@ window.stockData = {
       "macd_val": 30.69,
       "macd_signal": 34.83,
       "macd_hist": -4.15,
-      "pe_ratio": 84.52,
+      "pe_ratio": 85.64,
       "roe": 15.6,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -5322,7 +5322,7 @@ window.stockData = {
       ],
       "weaknesses": [
         "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -15.2% YoY)",
-        "\u26a0\ufe0f High Valuation P/E: 84.5x"
+        "\u26a0\ufe0f High Valuation P/E: 85.6x"
       ]
     },
     {
@@ -5349,7 +5349,7 @@ window.stockData = {
       "macd_val": -6.9,
       "macd_signal": -8.58,
       "macd_hist": 1.68,
-      "pe_ratio": 13.51,
+      "pe_ratio": 13.6,
       "roe": 15.5,
       "debt_to_equity": 0.58,
       "debt_status": "Moderate Debt",
@@ -5433,7 +5433,7 @@ window.stockData = {
       "macd_val": -0.56,
       "macd_signal": -0.74,
       "macd_hist": 0.17,
-      "pe_ratio": 31.12,
+      "pe_ratio": 31.55,
       "roe": 18.2,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -5601,7 +5601,7 @@ window.stockData = {
       "macd_val": -2.3,
       "macd_signal": -3.64,
       "macd_hist": 1.33,
-      "pe_ratio": 12.45,
+      "pe_ratio": 11.87,
       "roe": 15.3,
       "debt_to_equity": 0.13,
       "debt_status": "Low Debt (Healthy)",
@@ -5767,7 +5767,7 @@ window.stockData = {
       "macd_val": 0.64,
       "macd_signal": 1.11,
       "macd_hist": -0.46,
-      "pe_ratio": 11.25,
+      "pe_ratio": 11.28,
       "roe": 9.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -5851,7 +5851,7 @@ window.stockData = {
       "macd_val": 11.15,
       "macd_signal": 13.44,
       "macd_hist": -2.29,
-      "pe_ratio": 46.71,
+      "pe_ratio": 45.57,
       "roe": 18.3,
       "debt_to_equity": 0.56,
       "debt_status": "Moderate Debt",
@@ -5933,7 +5933,7 @@ window.stockData = {
       "macd_val": 4.54,
       "macd_signal": 5.54,
       "macd_hist": -1.0,
-      "pe_ratio": 47.91,
+      "pe_ratio": 47.84,
       "roe": 8.9,
       "debt_to_equity": 0.21,
       "debt_status": "Low Debt (Healthy)",
@@ -6520,7 +6520,7 @@ window.stockData = {
       "macd_val": -2.36,
       "macd_signal": 0.87,
       "macd_hist": -3.23,
-      "pe_ratio": 33.27,
+      "pe_ratio": 32.49,
       "roe": 18.5,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -6768,7 +6768,7 @@ window.stockData = {
       "macd_val": -37.27,
       "macd_signal": -38.22,
       "macd_hist": 0.95,
-      "pe_ratio": 29.65,
+      "pe_ratio": 29.57,
       "roe": 21.8,
       "debt_to_equity": 0.78,
       "debt_status": "Moderate Debt",
@@ -7097,7 +7097,7 @@ window.stockData = {
       "macd_val": -129.03,
       "macd_signal": -109.7,
       "macd_hist": -19.33,
-      "pe_ratio": 34.2,
+      "pe_ratio": 33.61,
       "roe": 26.8,
       "debt_to_equity": 0.02,
       "debt_status": "Low Debt (Healthy)",
@@ -7179,7 +7179,7 @@ window.stockData = {
       "macd_val": -3.86,
       "macd_signal": -3.24,
       "macd_hist": -0.62,
-      "pe_ratio": 18.45,
+      "pe_ratio": 18.66,
       "roe": 22.5,
       "debt_to_equity": 0.23,
       "debt_status": "Low Debt (Healthy)",
@@ -7429,7 +7429,7 @@ window.stockData = {
       "macd_val": -2.2,
       "macd_signal": -1.31,
       "macd_hist": -0.9,
-      "pe_ratio": 10.7,
+      "pe_ratio": 10.84,
       "roe": 95.4,
       "debt_to_equity": 0.22,
       "debt_status": "Low Debt (Healthy)",
@@ -7839,7 +7839,7 @@ window.stockData = {
       "macd_val": 5.77,
       "macd_signal": 8.54,
       "macd_hist": -2.77,
-      "pe_ratio": 189.73,
+      "pe_ratio": 188.95,
       "roe": 1.9,
       "debt_to_equity": 0.15,
       "debt_status": "Low Debt (Healthy)",
@@ -7894,7 +7894,7 @@ window.stockData = {
         "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 189.7x"
+        "\u26a0\ufe0f High Valuation P/E: 188.9x"
       ]
     },
     {
@@ -8416,7 +8416,7 @@ window.stockData = {
       "macd_val": -23.07,
       "macd_signal": -12.72,
       "macd_hist": -10.35,
-      "pe_ratio": 20.25,
+      "pe_ratio": 20.28,
       "roe": 8.8,
       "debt_to_equity": 0.44,
       "debt_status": "Low Debt (Healthy)",
@@ -8580,7 +8580,7 @@ window.stockData = {
       "macd_val": -3.82,
       "macd_signal": -3.35,
       "macd_hist": -0.47,
-      "pe_ratio": 13.22,
+      "pe_ratio": 13.39,
       "roe": 7.3,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -8830,7 +8830,7 @@ window.stockData = {
       "macd_val": -96.15,
       "macd_signal": -77.73,
       "macd_hist": -18.41,
-      "pe_ratio": 34.09,
+      "pe_ratio": 34.48,
       "roe": 16.6,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -8995,7 +8995,7 @@ window.stockData = {
       "macd_val": -0.73,
       "macd_signal": -0.82,
       "macd_hist": 0.09,
-      "pe_ratio": 3.07,
+      "pe_ratio": 3.05,
       "roe": 32.6,
       "debt_to_equity": 0.25,
       "debt_status": "Low Debt (Healthy)",
@@ -9076,7 +9076,7 @@ window.stockData = {
       "macd_val": -114.36,
       "macd_signal": -64.48,
       "macd_hist": -49.88,
-      "pe_ratio": 15.28,
+      "pe_ratio": 15.01,
       "roe": 26.7,
       "debt_to_equity": 0.31,
       "debt_status": "Low Debt (Healthy)",
@@ -9322,7 +9322,7 @@ window.stockData = {
       "macd_val": -36.5,
       "macd_signal": -33.79,
       "macd_hist": -2.71,
-      "pe_ratio": 14.88,
+      "pe_ratio": 14.55,
       "roe": 14.9,
       "debt_to_equity": 0.13,
       "debt_status": "Low Debt (Healthy)",
@@ -9403,7 +9403,7 @@ window.stockData = {
       "macd_val": -2.63,
       "macd_signal": -1.37,
       "macd_hist": -1.27,
-      "pe_ratio": 13.69,
+      "pe_ratio": 13.96,
       "roe": 22.7,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -9649,7 +9649,7 @@ window.stockData = {
       "macd_val": -0.07,
       "macd_signal": 0.05,
       "macd_hist": -0.12,
-      "pe_ratio": 43.95,
+      "pe_ratio": 42.64,
       "roe": 4.6,
       "debt_to_equity": 0.32,
       "debt_status": "Low Debt (Healthy)",
@@ -9976,7 +9976,7 @@ window.stockData = {
       "macd_val": -15.1,
       "macd_signal": -15.07,
       "macd_hist": -0.03,
-      "pe_ratio": 44.77,
+      "pe_ratio": 44.02,
       "roe": 15.0,
       "debt_to_equity": 0.21,
       "debt_status": "Low Debt (Healthy)",
@@ -10141,7 +10141,7 @@ window.stockData = {
       "macd_val": -4.35,
       "macd_signal": -2.24,
       "macd_hist": -2.12,
-      "pe_ratio": 8.07,
+      "pe_ratio": 7.76,
       "roe": 22.6,
       "debt_to_equity": 0.71,
       "debt_status": "Moderate Debt",
@@ -10387,7 +10387,7 @@ window.stockData = {
       "macd_val": -1.27,
       "macd_signal": 0.02,
       "macd_hist": -1.29,
-      "pe_ratio": 5.51,
+      "pe_ratio": 5.33,
       "roe": 15.1,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -10470,7 +10470,7 @@ window.stockData = {
       "macd_val": -0.46,
       "macd_signal": 0.11,
       "macd_hist": -0.57,
-      "pe_ratio": 10.61,
+      "pe_ratio": 10.52,
       "roe": 14.5,
       "debt_to_equity": 1.26,
       "debt_status": "High Debt Warning",
@@ -10796,7 +10796,7 @@ window.stockData = {
       "macd_val": -5.23,
       "macd_signal": -3.87,
       "macd_hist": -1.35,
-      "pe_ratio": 18.21,
+      "pe_ratio": 18.08,
       "roe": 13.5,
       "debt_to_equity": 0.93,
       "debt_status": "Moderate Debt",
@@ -11123,7 +11123,7 @@ window.stockData = {
       "macd_val": -5.85,
       "macd_signal": -5.62,
       "macd_hist": -0.22,
-      "pe_ratio": 20.91,
+      "pe_ratio": 20.94,
       "roe": 6.0,
       "debt_to_equity": 0.06,
       "debt_status": "Low Debt (Healthy)",
@@ -11447,7 +11447,7 @@ window.stockData = {
       "macd_val": -11.91,
       "macd_signal": -10.11,
       "macd_hist": -1.8,
-      "pe_ratio": 9.26,
+      "pe_ratio": 9.09,
       "roe": 29.9,
       "debt_to_equity": 0.97,
       "debt_status": "Moderate Debt",
@@ -11529,7 +11529,7 @@ window.stockData = {
       "macd_val": -23.49,
       "macd_signal": -21.04,
       "macd_hist": -2.45,
-      "pe_ratio": 44.73,
+      "pe_ratio": 44.28,
       "roe": 10.7,
       "debt_to_equity": 0.39,
       "debt_status": "Low Debt (Healthy)",
@@ -12258,7 +12258,7 @@ window.stockData = {
       "macd_val": -53.64,
       "macd_signal": -25.54,
       "macd_hist": -28.1,
-      "pe_ratio": 33.67,
+      "pe_ratio": 33.72,
       "roe": 0.5,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -12745,7 +12745,7 @@ window.stockData = {
       "macd_val": -2.24,
       "macd_signal": -2.17,
       "macd_hist": -0.07,
-      "pe_ratio": 41.61,
+      "pe_ratio": 41.99,
       "roe": 9.3,
       "debt_to_equity": 0.43,
       "debt_status": "Low Debt (Healthy)",
@@ -12907,7 +12907,7 @@ window.stockData = {
       "macd_val": 0.06,
       "macd_signal": 0.67,
       "macd_hist": -0.61,
-      "pe_ratio": 19.8,
+      "pe_ratio": 19.98,
       "roe": 6.2,
       "debt_to_equity": 0.3,
       "debt_status": "Low Debt (Healthy)",
@@ -13233,7 +13233,7 @@ window.stockData = {
       "macd_val": -1.02,
       "macd_signal": -0.97,
       "macd_hist": -0.06,
-      "pe_ratio": 11.09,
+      "pe_ratio": 11.53,
       "roe": 9.3,
       "debt_to_equity": 0.7,
       "debt_status": "Moderate Debt",
@@ -13808,7 +13808,7 @@ window.stockData = {
       "macd_val": -2.57,
       "macd_signal": -2.42,
       "macd_hist": -0.16,
-      "pe_ratio": 74.66,
+      "pe_ratio": 71.46,
       "roe": 2.4,
       "debt_to_equity": 0.15,
       "debt_status": "Low Debt (Healthy)",
@@ -13862,7 +13862,7 @@ window.stockData = {
         "\ud83d\udcc5 Upcoming Event (Today): Trading Monitoring - Normal Volume & Price Watch"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 74.7x"
+        "\u26a0\ufe0f High Valuation P/E: 71.5x"
       ]
     },
     {
@@ -13969,7 +13969,7 @@ window.stockData = {
       "macd_val": -1.01,
       "macd_signal": -0.69,
       "macd_hist": -0.32,
-      "pe_ratio": 13.59,
+      "pe_ratio": 13.66,
       "roe": 12.6,
       "debt_to_equity": 7.15,
       "debt_status": "High Debt Warning",
@@ -14270,90 +14270,6 @@ window.stockData = {
       ],
       "weaknesses": [
         "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure"
-      ]
-    },
-    {
-      "symbol": "ELEVATE.NS",
-      "clean_symbol": "ELEVATE",
-      "name": "Elevate Campuses Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 290.75,
-      "prev_close": 297.65,
-      "day_change_pct": -2.32,
-      "day_high": 298.0,
-      "day_low": 287.3,
-      "volume": 61404,
-      "vol_1m_avg": 255595,
-      "vol_surge_ratio": 0.24,
-      "52w_high": 372.75,
-      "52w_low": 266.7,
-      "sma_20": 305.22,
-      "sma_50": 302.74,
-      "sma_200": 302.74,
-      "rsi_14": 40.2,
-      "macd_val": -3.38,
-      "macd_signal": -1.81,
-      "macd_hist": -1.56,
-      "pe_ratio": 33.46,
-      "roe": 0.0,
-      "debt_to_equity": 1.07,
-      "debt_status": "High Debt Warning",
-      "debt_score_penalty": 15,
-      "rev_growth_yoy": 30.5,
-      "earnings_growth_yoy": -41.0,
-      "dividend_yield": 0.0,
-      "promoter_holding": 66.7,
-      "institutional_holding": 17.4,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Base Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 50,
-      "breakout_level": 290.75,
-      "pattern_description": "Insufficient history for pattern recognition.",
-      "accumulation_status": "Distribution / Selling Pressure \ud83d\udd34",
-      "is_volume_dryup": true,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 290.75,
-      "sell_trigger_price": 281.71,
-      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
-      "swing_target_1": 307.56,
-      "swing_target_2": 321.31,
-      "swing_stoploss": 281.71,
-      "breakout_proximity_pct": 0.0,
-      "is_near_breakout_zone": true,
-      "breakout_readiness_score": 110.4,
-      "composite_score": 11,
-      "long_term_signal": "REDUCE / AVOID",
-      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
-      "swing_reason": "Insufficient history for pattern recognition.",
-      "events": [
-        {
-          "date": "2026-12-24",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
-          "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9290.75** \u2022 Breakout triggered on **Base Consolidation** with **0.24x** volume surge and Distribution / Selling Pressure \ud83d\udd34. \u2022 **Sell/Stop Loss Trigger:** \u20b9281.71 \u2022 **Target 1:** \u20b9307.56 \u2022 **Target 2:** \u20b9321.31",
-      "strengths": [
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +-41.0%)",
-        "\ud83d\udcc8 Chart Pattern: Base Consolidation (Neutral)",
-        "\u26a1 Breakout Zone: Only 0.0% away from breakout trigger (\u20b9290.75)"
-      ],
-      "weaknesses": [
-        "\ud83d\udcca Last Result: Profit De-growth (Net Profit Declined -41.0% YoY)",
-        "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure",
-        "\u26a0\ufe0f High Debt Ratio: 1.07"
       ]
     },
     {
@@ -14784,7 +14700,7 @@ window.stockData = {
       "macd_val": -1.69,
       "macd_signal": -1.16,
       "macd_hist": -0.53,
-      "pe_ratio": 16.7,
+      "pe_ratio": 16.83,
       "roe": 2.7,
       "debt_to_equity": 0.81,
       "debt_status": "Moderate Debt",
@@ -16702,19 +16618,6 @@ window.stockData = {
       "symbol": "NSLNISP.NS",
       "clean_symbol": "NSLNISP",
       "name": "NMDC Steel Ltd"
-    },
-    {
-      "date": "2026-12-24",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +-41.0%)",
-      "summary": "Company declared strong YoY revenue growth of 30.5% and Net Profit growth of -41.0%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "ELEVATE.NS",
-      "clean_symbol": "ELEVATE",
-      "name": "Elevate Campuses Ltd"
     },
     {
       "date": "2026-12-24",
