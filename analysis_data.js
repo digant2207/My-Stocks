@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "25-Dec-2026 02:46:03 PM IST (Indian Standard Time)",
+    "last_updated": "25-Dec-2026 03:01:25 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,280.40",
@@ -17,12 +17,12 @@ window.stockData = {
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 158,
+    "total_stocks_scanned": 159,
     "swing_top_20_count": 20,
-    "strong_buys_count": 21,
-    "pattern_breakouts_count": 20,
-    "upcoming_3d_events_count": 141,
-    "scan_time_seconds": 16.0
+    "strong_buys_count": 22,
+    "pattern_breakouts_count": 21,
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 22.5
   },
   "top_20_swing": [
     {
@@ -312,7 +312,7 @@ window.stockData = {
       "macd_val": 16.4,
       "macd_signal": 20.96,
       "macd_hist": -4.56,
-      "pe_ratio": 83.71,
+      "pe_ratio": 81.42,
       "roe": 21.2,
       "debt_to_equity": 0.48,
       "debt_status": "Low Debt (Healthy)",
@@ -372,7 +372,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 57.1"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 83.7x"
+        "\u26a0\ufe0f High Valuation P/E: 81.4x"
       ]
     },
     {
@@ -1146,6 +1146,92 @@ window.stockData = {
       ],
       "weaknesses": [
         "No major red flags detected"
+      ]
+    },
+    {
+      "symbol": "AEGISVOPAK.NS",
+      "clean_symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 318.9,
+      "prev_close": 320.0,
+      "day_change_pct": -0.34,
+      "day_high": 332.85,
+      "day_low": 317.4,
+      "volume": 2172913,
+      "vol_1m_avg": 1084184,
+      "vol_surge_ratio": 2.0,
+      "52w_high": 332.85,
+      "52w_low": 157.89,
+      "sma_20": 309.04,
+      "sma_50": 280.09,
+      "sma_200": 250.51,
+      "rsi_14": 68.8,
+      "macd_val": 9.77,
+      "macd_signal": 10.15,
+      "macd_hist": -0.38,
+      "pe_ratio": 124.57,
+      "roe": 7.0,
+      "debt_to_equity": 0.9,
+      "debt_status": "Moderate Debt",
+      "debt_score_penalty": 5,
+      "rev_growth_yoy": 44.3,
+      "earnings_growth_yoy": 59.2,
+      "dividend_yield": 6.0,
+      "promoter_holding": 87.3,
+      "institutional_holding": 5.0,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Cup and Handle \ud83c\udf75",
+      "pattern_bias": "Bullish Breakout \ud83d\ude80",
+      "pattern_confidence": 90,
+      "breakout_level": 318.45,
+      "pattern_description": "Classic Cup & Handle pattern. Rounded base (32.0% depth) with tight handle consolidation and 2.0x volume breakout.",
+      "accumulation_status": "Institutional Accumulation \ud83d\udd25",
+      "is_volume_dryup": false,
+      "breakout_summary": "Consolidation Range",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 318.9,
+      "sell_trigger_price": 304.4,
+      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
+      "swing_target_1": 332.85,
+      "swing_target_2": 339.05,
+      "swing_stoploss": 304.4,
+      "breakout_proximity_pct": 0.1,
+      "is_near_breakout_zone": true,
+      "breakout_readiness_score": 173.6,
+      "composite_score": 64,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
+      "swing_reason": "Classic Cup & Handle pattern. Rounded base (32.0% depth) with tight handle consolidation and 2.0x volume breakout.",
+      "events": [
+        {
+          "date": "2026-12-25",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +59.2%)",
+          "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9318.90** \u2022 Breakout triggered on **Cup and Handle \ud83c\udf75** with **2.0x** volume surge and Institutional Accumulation \ud83d\udd25. \u2022 **Sell/Stop Loss Trigger:** \u20b9304.40 \u2022 **Target 1:** \u20b9332.85 \u2022 **Target 2:** \u20b9339.05",
+      "strengths": [
+        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+59.2%) & Revenue (+44.3%)",
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +59.2%)",
+        "\ud83d\udcc8 Chart Pattern: Cup and Handle \ud83c\udf75 (Bullish Breakout \ud83d\ude80)",
+        "\u26a1 Breakout Zone: Only 0.1% away from breakout trigger (\u20b9318.90)",
+        "\ud83d\udd25 Heavy Volume Surge: 2.0x of 1M Avg Volume",
+        "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25",
+        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
+      ],
+      "weaknesses": [
+        "\u26a0\ufe0f High Valuation P/E: 124.6x"
       ]
     },
     {
@@ -1654,90 +1740,6 @@ window.stockData = {
       "weaknesses": [
         "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure"
       ]
-    },
-    {
-      "symbol": "SANSTAR.NS",
-      "clean_symbol": "SANSTAR",
-      "name": "Sanstar Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 97.5,
-      "prev_close": 93.7,
-      "day_change_pct": 4.06,
-      "day_high": 98.69,
-      "day_low": 92.5,
-      "volume": 265295,
-      "vol_1m_avg": 117101,
-      "vol_surge_ratio": 2.27,
-      "52w_high": 137.49,
-      "52w_low": 74.3,
-      "sma_20": 94.11,
-      "sma_50": 94.88,
-      "sma_200": 101.6,
-      "rsi_14": 58.1,
-      "macd_val": -0.12,
-      "macd_signal": -0.68,
-      "macd_hist": 0.56,
-      "pe_ratio": 38.24,
-      "roe": 6.3,
-      "debt_to_equity": 0.03,
-      "debt_status": "Low Debt (Healthy)",
-      "debt_score_penalty": 0,
-      "rev_growth_yoy": 11.1,
-      "earnings_growth_yoy": 866.7,
-      "dividend_yield": 0.0,
-      "promoter_holding": 77.0,
-      "institutional_holding": 0.0,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Range Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 60,
-      "breakout_level": 98.69,
-      "pattern_description": "Stock trading in a sideways consolidation range.",
-      "accumulation_status": "Neutral Balance \u2696\ufe0f",
-      "is_volume_dryup": false,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 98.79,
-      "sell_trigger_price": 92.7,
-      "buy_status": "\u26a1 BUY ABOVE \u20b998.79 (1.3% away)",
-      "swing_target_1": 98.69,
-      "swing_target_2": 137.49,
-      "swing_stoploss": 92.7,
-      "breakout_proximity_pct": 1.2,
-      "is_near_breakout_zone": true,
-      "breakout_readiness_score": 154.8,
-      "composite_score": 55,
-      "long_term_signal": "HOLD",
-      "swing_signal": "NEAR BREAKOUT ZONE \u26a1",
-      "swing_reason": "Stock trading in a sideways consolidation range.",
-      "events": [
-        {
-          "date": "2026-12-25",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +866.7%)",
-          "summary": "Company declared strong YoY revenue growth of 11.1% and Net Profit growth of 866.7%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**\u26a1 WATCHLIST BREAKOUT ZONE - BUY TRIGGER: \u20b998.79** \u2022 Coiling **1.2% away** from breakout level (\u20b998.69) in **Range Consolidation** setup. \u2022 **Sell/Stop Loss Trigger:** \u20b992.70 \u2022 **Target 1:** \u20b998.69 \u2022 **Target 2:** \u20b9137.49",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+866.7%) & Revenue (+11.1%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +866.7%)",
-        "\u26a1 Breakout Zone: Only 1.2% away from breakout trigger (\u20b998.79)",
-        "\ud83d\udd25 Heavy Volume Surge: 2.27x of 1M Avg Volume",
-        "\ud83c\udfaf RSI Bullish Momentum Zone: 58.1"
-      ],
-      "weaknesses": [
-        "No major red flags detected"
-      ]
     }
   ],
   "all_stocks": [
@@ -2028,7 +2030,7 @@ window.stockData = {
       "macd_val": 16.4,
       "macd_signal": 20.96,
       "macd_hist": -4.56,
-      "pe_ratio": 83.71,
+      "pe_ratio": 81.42,
       "roe": 21.2,
       "debt_to_equity": 0.48,
       "debt_status": "Low Debt (Healthy)",
@@ -2088,7 +2090,7 @@ window.stockData = {
         "\ud83c\udfaf RSI Bullish Momentum Zone: 57.1"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 83.7x"
+        "\u26a0\ufe0f High Valuation P/E: 81.4x"
       ]
     },
     {
@@ -2862,6 +2864,92 @@ window.stockData = {
       ],
       "weaknesses": [
         "No major red flags detected"
+      ]
+    },
+    {
+      "symbol": "AEGISVOPAK.NS",
+      "clean_symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 318.9,
+      "prev_close": 320.0,
+      "day_change_pct": -0.34,
+      "day_high": 332.85,
+      "day_low": 317.4,
+      "volume": 2172913,
+      "vol_1m_avg": 1084184,
+      "vol_surge_ratio": 2.0,
+      "52w_high": 332.85,
+      "52w_low": 157.89,
+      "sma_20": 309.04,
+      "sma_50": 280.09,
+      "sma_200": 250.51,
+      "rsi_14": 68.8,
+      "macd_val": 9.77,
+      "macd_signal": 10.15,
+      "macd_hist": -0.38,
+      "pe_ratio": 124.57,
+      "roe": 7.0,
+      "debt_to_equity": 0.9,
+      "debt_status": "Moderate Debt",
+      "debt_score_penalty": 5,
+      "rev_growth_yoy": 44.3,
+      "earnings_growth_yoy": 59.2,
+      "dividend_yield": 6.0,
+      "promoter_holding": 87.3,
+      "institutional_holding": 5.0,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Cup and Handle \ud83c\udf75",
+      "pattern_bias": "Bullish Breakout \ud83d\ude80",
+      "pattern_confidence": 90,
+      "breakout_level": 318.45,
+      "pattern_description": "Classic Cup & Handle pattern. Rounded base (32.0% depth) with tight handle consolidation and 2.0x volume breakout.",
+      "accumulation_status": "Institutional Accumulation \ud83d\udd25",
+      "is_volume_dryup": false,
+      "breakout_summary": "Consolidation Range",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 318.9,
+      "sell_trigger_price": 304.4,
+      "buy_status": "\ud83d\udd25 BREAKOUT TRIGGERED - ENTER NOW",
+      "swing_target_1": 332.85,
+      "swing_target_2": 339.05,
+      "swing_stoploss": 304.4,
+      "breakout_proximity_pct": 0.1,
+      "is_near_breakout_zone": true,
+      "breakout_readiness_score": 173.6,
+      "composite_score": 64,
+      "long_term_signal": "ACCUMULATE",
+      "swing_signal": "BREAKOUT CONFIRMED \ud83d\udd25",
+      "swing_reason": "Classic Cup & Handle pattern. Rounded base (32.0% depth) with tight handle consolidation and 2.0x volume breakout.",
+      "events": [
+        {
+          "date": "2026-12-25",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +59.2%)",
+          "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**\ud83d\udd25 BREAKOUT ACTIVE - BUY NOW ABOVE \u20b9318.90** \u2022 Breakout triggered on **Cup and Handle \ud83c\udf75** with **2.0x** volume surge and Institutional Accumulation \ud83d\udd25. \u2022 **Sell/Stop Loss Trigger:** \u20b9304.40 \u2022 **Target 1:** \u20b9332.85 \u2022 **Target 2:** \u20b9339.05",
+      "strengths": [
+        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+59.2%) & Revenue (+44.3%)",
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +59.2%)",
+        "\ud83d\udcc8 Chart Pattern: Cup and Handle \ud83c\udf75 (Bullish Breakout \ud83d\ude80)",
+        "\u26a1 Breakout Zone: Only 0.1% away from breakout trigger (\u20b9318.90)",
+        "\ud83d\udd25 Heavy Volume Surge: 2.0x of 1M Avg Volume",
+        "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25",
+        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
+      ],
+      "weaknesses": [
+        "\u26a0\ufe0f High Valuation P/E: 124.6x"
       ]
     },
     {
@@ -4820,7 +4908,7 @@ window.stockData = {
       "macd_val": 1.73,
       "macd_signal": 0.84,
       "macd_hist": 0.89,
-      "pe_ratio": 21.75,
+      "pe_ratio": 22.39,
       "roe": 10.7,
       "debt_to_equity": 0.01,
       "debt_status": "Low Debt (Healthy)",
@@ -5153,7 +5241,7 @@ window.stockData = {
       "macd_val": -20.18,
       "macd_signal": -22.44,
       "macd_hist": 2.26,
-      "pe_ratio": 6.64,
+      "pe_ratio": 6.53,
       "roe": 29.2,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -6319,7 +6407,7 @@ window.stockData = {
       "macd_val": 0.52,
       "macd_signal": 1.99,
       "macd_hist": -1.47,
-      "pe_ratio": 7.17,
+      "pe_ratio": 7.18,
       "roe": 15.1,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -7881,7 +7969,7 @@ window.stockData = {
       "macd_val": -10.37,
       "macd_signal": -13.6,
       "macd_hist": 3.23,
-      "pe_ratio": 14.16,
+      "pe_ratio": 14.39,
       "roe": 20.3,
       "debt_to_equity": 0.55,
       "debt_status": "Moderate Debt",
@@ -7964,7 +8052,7 @@ window.stockData = {
       "macd_val": -5.9,
       "macd_signal": -5.88,
       "macd_hist": -0.01,
-      "pe_ratio": 10.48,
+      "pe_ratio": 10.38,
       "roe": 21.5,
       "debt_to_equity": 0.07,
       "debt_status": "Low Debt (Healthy)",
@@ -8212,7 +8300,7 @@ window.stockData = {
       "macd_val": -0.58,
       "macd_signal": -1.06,
       "macd_hist": 0.48,
-      "pe_ratio": 41.84,
+      "pe_ratio": 41.09,
       "roe": 5.1,
       "debt_to_equity": 0.03,
       "debt_status": "Low Debt (Healthy)",
@@ -12623,7 +12711,7 @@ window.stockData = {
       "macd_val": -7.99,
       "macd_signal": -7.68,
       "macd_hist": -0.31,
-      "pe_ratio": 83.9,
+      "pe_ratio": 85.19,
       "roe": 0.4,
       "debt_to_equity": 0.0,
       "debt_status": "Zero Debt",
@@ -12677,7 +12765,7 @@ window.stockData = {
         "\ud83d\udee1\ufe0f Zero Debt Balance Sheet"
       ],
       "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 83.9x"
+        "\u26a0\ufe0f High Valuation P/E: 85.2x"
       ]
     },
     {
@@ -12704,7 +12792,7 @@ window.stockData = {
       "macd_val": -0.78,
       "macd_signal": -0.41,
       "macd_hist": -0.36,
-      "pe_ratio": 21.51,
+      "pe_ratio": 21.87,
       "roe": 12.5,
       "debt_to_equity": 0.06,
       "debt_status": "Low Debt (Healthy)",
@@ -13357,7 +13445,7 @@ window.stockData = {
       "macd_val": -2.3,
       "macd_signal": -2.13,
       "macd_hist": -0.17,
-      "pe_ratio": 14.07,
+      "pe_ratio": 14.27,
       "roe": 14.9,
       "debt_to_equity": 0.3,
       "debt_status": "Low Debt (Healthy)",
@@ -14169,7 +14257,7 @@ window.stockData = {
       "macd_val": -3.82,
       "macd_signal": -2.22,
       "macd_hist": -1.61,
-      "pe_ratio": 32.71,
+      "pe_ratio": 33.46,
       "roe": 0.0,
       "debt_to_equity": 1.07,
       "debt_status": "High Debt Warning",
@@ -14964,6 +15052,19 @@ window.stockData = {
       "symbol": "HDFCBANK.NS",
       "clean_symbol": "HDFCBANK",
       "name": "HDFC Bank Ltd"
+    },
+    {
+      "date": "2026-12-25",
+      "date_tag": "Today",
+      "is_upcoming_3_days": true,
+      "type": "Quarterly Earnings Growth",
+      "title": "Strong Earnings Growth (YoY Profit +59.2%)",
+      "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
+      "impact": "Bullish Re-rating \ud83d\ude80",
+      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
+      "symbol": "AEGISVOPAK.NS",
+      "clean_symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd"
     },
     {
       "date": "2026-12-25",
