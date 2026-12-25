@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "25-Dec-2026 12:01:17 PM IST (Indian Standard Time)",
+    "last_updated": "25-Dec-2026 12:16:13 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,280.40",
@@ -17,12 +17,12 @@ window.stockData = {
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 158,
+    "total_stocks_scanned": 159,
     "swing_top_20_count": 20,
     "strong_buys_count": 22,
     "pattern_breakouts_count": 20,
-    "upcoming_3d_events_count": 141,
-    "scan_time_seconds": 17.2
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 17.3
   },
   "top_20_swing": [
     {
@@ -10174,6 +10174,89 @@ window.stockData = {
       ]
     },
     {
+      "symbol": "ACMESOLAR.NS",
+      "clean_symbol": "ACMESOLAR",
+      "name": "Acme Solar Holdings Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 404.9,
+      "prev_close": 400.35,
+      "day_change_pct": 1.14,
+      "day_high": 409.0,
+      "day_low": 390.0,
+      "volume": 875746,
+      "vol_1m_avg": 830375,
+      "vol_surge_ratio": 1.05,
+      "52w_high": 476.9,
+      "52w_low": 195.73,
+      "sma_20": 407.6,
+      "sma_50": 408.33,
+      "sma_200": 360.61,
+      "rsi_14": 48.1,
+      "macd_val": -2.41,
+      "macd_signal": -2.25,
+      "macd_hist": -0.16,
+      "pe_ratio": 35.03,
+      "roe": 11.5,
+      "debt_to_equity": 3.3,
+      "debt_status": "High Debt Warning",
+      "debt_score_penalty": 15,
+      "rev_growth_yoy": 89.6,
+      "earnings_growth_yoy": 99.5,
+      "dividend_yield": 5.0,
+      "promoter_holding": 71.5,
+      "institutional_holding": 20.5,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Range Consolidation",
+      "pattern_bias": "Neutral",
+      "pattern_confidence": 60,
+      "breakout_level": 436.6,
+      "pattern_description": "Stock trading in a sideways consolidation range.",
+      "accumulation_status": "Distribution / Selling Pressure \ud83d\udd34",
+      "is_volume_dryup": false,
+      "breakout_summary": "Consolidation Range",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 437.04,
+      "sell_trigger_price": 376.86,
+      "buy_status": "\u26a1 BUY ABOVE \u20b9437.04 (7.9% away)",
+      "swing_target_1": 416.76,
+      "swing_target_2": 426.47,
+      "swing_stoploss": 376.86,
+      "breakout_proximity_pct": 7.8,
+      "is_near_breakout_zone": false,
+      "breakout_readiness_score": 37.9,
+      "composite_score": 29,
+      "long_term_signal": "REDUCE / AVOID",
+      "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
+      "swing_reason": "Stock trading in a sideways consolidation range.",
+      "events": [
+        {
+          "date": "2026-12-25",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +99.5%)",
+          "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9437.04** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 1.05x. \u2022 **Sell/Stop Loss Trigger:** \u20b9376.86 \u2022 **Target 1:** \u20b9416.76 \u2022 **Target 2:** \u20b9426.47",
+      "strengths": [
+        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+99.5%) & Revenue (+89.6%)",
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +99.5%)",
+        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
+      ],
+      "weaknesses": [
+        "\u26a0\ufe0f Volume Dynamics: Institutional Distribution / Selling Pressure",
+        "\u26a0\ufe0f High Debt Ratio: 3.30"
+      ]
+    },
+    {
       "symbol": "CANBK.NS",
       "clean_symbol": "CANBK",
       "name": "Canara Bank",
@@ -16072,6 +16155,19 @@ window.stockData = {
       "symbol": "ELECON.NS",
       "clean_symbol": "ELECON",
       "name": "Elecon Engineering Company Ltd"
+    },
+    {
+      "date": "2026-12-25",
+      "date_tag": "Today",
+      "is_upcoming_3_days": true,
+      "type": "Quarterly Earnings Growth",
+      "title": "Strong Earnings Growth (YoY Profit +99.5%)",
+      "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
+      "impact": "Bullish Re-rating \ud83d\ude80",
+      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
+      "symbol": "ACMESOLAR.NS",
+      "clean_symbol": "ACMESOLAR",
+      "name": "Acme Solar Holdings Ltd"
     },
     {
       "date": "2026-12-25",
