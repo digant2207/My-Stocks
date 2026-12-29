@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "29-Dec-2026 04:46:21 PM IST (Indian Standard Time)",
+    "last_updated": "29-Dec-2026 05:14:34 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,274.85",
@@ -17,12 +17,12 @@
         "is_positive": false
       }
     },
-    "total_stocks_scanned": 158,
+    "total_stocks_scanned": 157,
     "swing_top_20_count": 20,
     "strong_buys_count": 22,
     "pattern_breakouts_count": 18,
-    "upcoming_3d_events_count": 143,
-    "scan_time_seconds": 24.5
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 24.4
   },
   "top_20_swing": [
     {
@@ -4058,90 +4058,6 @@
       ],
       "weaknesses": [
         "No major red flags detected"
-      ]
-    },
-    {
-      "symbol": "AEGISVOPAK.NS",
-      "clean_symbol": "AEGISVOPAK",
-      "name": "Aegis Vopak Terminals Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 317.65,
-      "prev_close": 325.1,
-      "day_change_pct": -2.29,
-      "day_high": 325.1,
-      "day_low": 316.3,
-      "volume": 442392,
-      "vol_1m_avg": 1057466,
-      "vol_surge_ratio": 0.42,
-      "52w_high": 332.85,
-      "52w_low": 157.89,
-      "sma_20": 310.86,
-      "sma_50": 280.9,
-      "sma_200": 251.18,
-      "rsi_14": 63.5,
-      "macd_val": 9.77,
-      "macd_signal": 10.14,
-      "macd_hist": -0.37,
-      "pe_ratio": 124.08,
-      "roe": 7.0,
-      "debt_to_equity": 0.9,
-      "debt_status": "Moderate Debt",
-      "debt_score_penalty": 5,
-      "rev_growth_yoy": 44.3,
-      "earnings_growth_yoy": 59.2,
-      "dividend_yield": 6.0,
-      "promoter_holding": 87.3,
-      "institutional_holding": 5.1,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Range Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 60,
-      "breakout_level": 332.85,
-      "pattern_description": "Stock trading in a sideways consolidation range.",
-      "accumulation_status": "Institutional Accumulation \ud83d\udd25",
-      "is_volume_dryup": false,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 333.18,
-      "sell_trigger_price": 306.2,
-      "buy_status": "\u26a1 BUY ABOVE \u20b9333.18 (4.9% away)",
-      "swing_target_1": 332.85,
-      "swing_target_2": 339.97,
-      "swing_stoploss": 306.2,
-      "breakout_proximity_pct": 4.8,
-      "is_near_breakout_zone": false,
-      "breakout_readiness_score": 36.1,
-      "composite_score": 54,
-      "long_term_signal": "HOLD",
-      "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
-      "swing_reason": "Stock trading in a sideways consolidation range.",
-      "events": [
-        {
-          "date": "2026-12-29",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +59.2%)",
-          "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9333.18** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.42x. \u2022 **Sell/Stop Loss Trigger:** \u20b9306.20 \u2022 **Target 1:** \u20b9332.85 \u2022 **Target 2:** \u20b9339.97",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+59.2%) & Revenue (+44.3%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +59.2%)",
-        "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25",
-        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)",
-        "\ud83c\udfaf RSI Bullish Momentum Zone: 63.5"
-      ],
-      "weaknesses": [
-        "\u26a0\ufe0f High Valuation P/E: 124.1x"
       ]
     },
     {
@@ -15188,19 +15104,6 @@
       "symbol": "MOTHERSON.NS",
       "clean_symbol": "MOTHERSON",
       "name": "Samvardhana Motherson International Ltd"
-    },
-    {
-      "date": "2026-12-29",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +59.2%)",
-      "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "AEGISVOPAK.NS",
-      "clean_symbol": "AEGISVOPAK",
-      "name": "Aegis Vopak Terminals Ltd"
     },
     {
       "date": "2026-12-29",
