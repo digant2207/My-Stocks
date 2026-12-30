@@ -1,6 +1,6 @@
 {
   "summary": {
-    "last_updated": "30-Dec-2026 04:46:10 PM IST (Indian Standard Time)",
+    "last_updated": "30-Dec-2026 04:49:57 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,078.65",
@@ -10,10 +10,10 @@
         "is_positive": false
       },
       "sensex": {
-        "price": "81,546.42",
-        "raw_price": 81546.42,
-        "change_pts": "-359.80",
-        "change_pct": "-0.44%",
+        "price": "81,642.69",
+        "raw_price": 81642.69,
+        "change_pts": "-263.53",
+        "change_pct": "-0.32%",
         "is_positive": false
       }
     },
@@ -22,7 +22,7 @@
     "strong_buys_count": 24,
     "pattern_breakouts_count": 17,
     "upcoming_3d_events_count": 144,
-    "scan_time_seconds": 26.3
+    "scan_time_seconds": 19.0
   },
   "top_20_swing": [
     {
