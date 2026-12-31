@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "31-Dec-2026 04:31:32 PM IST (Indian Standard Time)",
+    "last_updated": "31-Dec-2026 04:46:20 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,309.90",
@@ -17,12 +17,12 @@ window.stockData = {
         "is_positive": true
       }
     },
-    "total_stocks_scanned": 159,
+    "total_stocks_scanned": 158,
     "swing_top_20_count": 20,
     "strong_buys_count": 20,
     "pattern_breakouts_count": 15,
-    "upcoming_3d_events_count": 144,
-    "scan_time_seconds": 19.0
+    "upcoming_3d_events_count": 143,
+    "scan_time_seconds": 27.4
   },
   "top_20_swing": [
     {
@@ -4126,89 +4126,6 @@ window.stockData = {
       ],
       "weaknesses": [
         "\u26a0\ufe0f High Debt Ratio: 1.10"
-      ]
-    },
-    {
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd",
-      "sector": "Spark Watchlist",
-      "cap_type": "Equity",
-      "tracking_notes": "Google Sheet Spark Stock List",
-      "current_price": 409.35,
-      "prev_close": 411.4,
-      "day_change_pct": -0.5,
-      "day_high": 419.05,
-      "day_low": 406.05,
-      "volume": 465702,
-      "vol_1m_avg": 813405,
-      "vol_surge_ratio": 0.57,
-      "52w_high": 476.9,
-      "52w_low": 195.73,
-      "sma_20": 404.78,
-      "sma_50": 408.05,
-      "sma_200": 363.33,
-      "rsi_14": 51.9,
-      "macd_val": -1.22,
-      "macd_signal": -1.97,
-      "macd_hist": 0.74,
-      "pe_ratio": 35.41,
-      "roe": 11.5,
-      "debt_to_equity": 3.3,
-      "debt_status": "High Debt Warning",
-      "debt_score_penalty": 15,
-      "rev_growth_yoy": 89.6,
-      "earnings_growth_yoy": 99.5,
-      "dividend_yield": 5.0,
-      "promoter_holding": 71.5,
-      "institutional_holding": 20.7,
-      "pledged_pct": 0.0,
-      "primary_pattern": "Range Consolidation",
-      "pattern_bias": "Neutral",
-      "pattern_confidence": 60,
-      "breakout_level": 421.4,
-      "pattern_description": "Stock trading in a sideways consolidation range.",
-      "accumulation_status": "Neutral Balance \u2696\ufe0f",
-      "is_volume_dryup": false,
-      "breakout_summary": "Consolidation Range",
-      "is_20d_high_breakout": false,
-      "is_50d_box_breakout": false,
-      "is_nr7_expansion": false,
-      "is_52w_high_breakout": false,
-      "buy_trigger_price": 421.82,
-      "sell_trigger_price": 398.71,
-      "buy_status": "\u26a1 BUY ABOVE \u20b9421.82 (3.0% away)",
-      "swing_target_1": 434.0,
-      "swing_target_2": 476.9,
-      "swing_stoploss": 398.71,
-      "breakout_proximity_pct": 2.9,
-      "is_near_breakout_zone": true,
-      "breakout_readiness_score": 77.8,
-      "composite_score": 54,
-      "long_term_signal": "HOLD",
-      "swing_signal": "NEAR BREAKOUT ZONE \u26a1",
-      "swing_reason": "Stock trading in a sideways consolidation range.",
-      "events": [
-        {
-          "date": "2026-12-31",
-          "date_tag": "Today",
-          "is_upcoming_3_days": true,
-          "type": "Quarterly Earnings Growth",
-          "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-          "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-          "impact": "Bullish Re-rating \ud83d\ude80",
-          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
-        }
-      ],
-      "ai_suggestion": "**\u26a1 WATCHLIST BREAKOUT ZONE - BUY TRIGGER: \u20b9421.82** \u2022 Coiling **2.9% away** from breakout level (\u20b9421.40) in **Range Consolidation** setup. \u2022 **Sell/Stop Loss Trigger:** \u20b9398.71 \u2022 **Target 1:** \u20b9434.00 \u2022 **Target 2:** \u20b9476.90",
-      "strengths": [
-        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+99.5%) & Revenue (+89.6%)",
-        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +99.5%)",
-        "\u26a1 Breakout Zone: Only 2.9% away from breakout trigger (\u20b9421.82)",
-        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)"
-      ],
-      "weaknesses": [
-        "\u26a0\ufe0f High Debt Ratio: 3.30"
       ]
     },
     {
@@ -15255,19 +15172,6 @@ window.stockData = {
       "symbol": "LUMAXIND.NS",
       "clean_symbol": "LUMAXIND",
       "name": "Lumax Industries Ltd"
-    },
-    {
-      "date": "2026-12-31",
-      "date_tag": "Today",
-      "is_upcoming_3_days": true,
-      "type": "Quarterly Earnings Growth",
-      "title": "Strong Earnings Growth (YoY Profit +99.5%)",
-      "summary": "Company declared strong YoY revenue growth of 89.6% and Net Profit growth of 99.5%.",
-      "impact": "Bullish Re-rating \ud83d\ude80",
-      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
-      "symbol": "ACMESOLAR.NS",
-      "clean_symbol": "ACMESOLAR",
-      "name": "Acme Solar Holdings Ltd"
     },
     {
       "date": "2026-12-31",
