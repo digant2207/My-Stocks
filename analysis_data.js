@@ -1,6 +1,6 @@
 window.stockData = {
   "summary": {
-    "last_updated": "01-Jan-2027 04:46:15 PM IST (Indian Standard Time)",
+    "last_updated": "01-Jan-2027 05:23:38 PM IST (Indian Standard Time)",
     "indices": {
       "nifty": {
         "price": "25,275.50",
@@ -10,19 +10,19 @@ window.stockData = {
         "is_positive": true
       },
       "sensex": {
-        "price": "82,228.83",
-        "raw_price": 82228.83,
-        "change_pts": "+113.52",
-        "change_pct": "+0.14%",
+        "price": "82,154.55",
+        "raw_price": 82154.55,
+        "change_pts": "+39.24",
+        "change_pct": "+0.05%",
         "is_positive": true
       }
     },
-    "total_stocks_scanned": 157,
+    "total_stocks_scanned": 158,
     "swing_top_20_count": 20,
     "strong_buys_count": 19,
     "pattern_breakouts_count": 17,
-    "upcoming_3d_events_count": 141,
-    "scan_time_seconds": 25.2
+    "upcoming_3d_events_count": 142,
+    "scan_time_seconds": 17.8
   },
   "top_20_swing": [
     {
@@ -3955,6 +3955,90 @@ window.stockData = {
       ],
       "weaknesses": [
         "\u26a0\ufe0f High Debt Ratio: 3.42"
+      ]
+    },
+    {
+      "symbol": "AEGISVOPAK.NS",
+      "clean_symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "sector": "Spark Watchlist",
+      "cap_type": "Equity",
+      "tracking_notes": "Google Sheet Spark Stock List",
+      "current_price": 315.0,
+      "prev_close": 311.95,
+      "day_change_pct": 0.98,
+      "day_high": 316.6,
+      "day_low": 306.4,
+      "volume": 579095,
+      "vol_1m_avg": 975514,
+      "vol_surge_ratio": 0.59,
+      "52w_high": 332.85,
+      "52w_low": 157.89,
+      "sma_20": 312.6,
+      "sma_50": 283.22,
+      "sma_200": 252.95,
+      "rsi_14": 59.5,
+      "macd_val": 7.66,
+      "macd_signal": 9.19,
+      "macd_hist": -1.52,
+      "pe_ratio": 123.05,
+      "roe": 7.0,
+      "debt_to_equity": 0.9,
+      "debt_status": "Moderate Debt",
+      "debt_score_penalty": 5,
+      "rev_growth_yoy": 44.3,
+      "earnings_growth_yoy": 59.2,
+      "dividend_yield": 6.0,
+      "promoter_holding": 87.3,
+      "institutional_holding": 5.2,
+      "pledged_pct": 0.0,
+      "primary_pattern": "Range Consolidation",
+      "pattern_bias": "Neutral",
+      "pattern_confidence": 60,
+      "breakout_level": 332.85,
+      "pattern_description": "Stock trading in a sideways consolidation range.",
+      "accumulation_status": "Institutional Accumulation \ud83d\udd25",
+      "is_volume_dryup": false,
+      "breakout_summary": "Consolidation Range",
+      "is_20d_high_breakout": false,
+      "is_50d_box_breakout": false,
+      "is_nr7_expansion": false,
+      "is_52w_high_breakout": false,
+      "buy_trigger_price": 333.18,
+      "sell_trigger_price": 307.91,
+      "buy_status": "\u26a1 BUY ABOVE \u20b9333.18 (5.8% away)",
+      "swing_target_1": 332.85,
+      "swing_target_2": 336.48,
+      "swing_stoploss": 307.91,
+      "breakout_proximity_pct": 5.7,
+      "is_near_breakout_zone": false,
+      "breakout_readiness_score": 36.4,
+      "composite_score": 54,
+      "long_term_signal": "HOLD",
+      "swing_signal": "NEUTRAL / WATCH \u2696\ufe0f",
+      "swing_reason": "Stock trading in a sideways consolidation range.",
+      "events": [
+        {
+          "date": "2027-01-01",
+          "date_tag": "Today",
+          "is_upcoming_3_days": true,
+          "type": "Quarterly Earnings Growth",
+          "title": "Strong Earnings Growth (YoY Profit +59.2%)",
+          "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
+          "impact": "Bullish Re-rating \ud83d\ude80",
+          "impact_reason": "Beating growth expectations provides positive fundamental momentum."
+        }
+      ],
+      "ai_suggestion": "**ACCUMULATE ON DIPS - BUY TRIGGER: \u20b9333.18** \u2022 Consolidating in **Range Consolidation** base (Consolidation Range). Volume RVOL: 0.59x. \u2022 **Sell/Stop Loss Trigger:** \u20b9307.91 \u2022 **Target 1:** \u20b9332.85 \u2022 **Target 2:** \u20b9336.48",
+      "strengths": [
+        "\ud83d\udcca Last Result: Outstanding YoY Net Profit Growth (+59.2%) & Revenue (+44.3%)",
+        "\ud83d\udcc5 Upcoming Event (Today): Quarterly Earnings Growth - Strong Earnings Growth (YoY Profit +59.2%)",
+        "\ud83d\udca7 Volume Dynamics: Institutional Accumulation \ud83d\udd25",
+        "\ud83d\udcc8 Above 200-day EMA (Long-term Bull Trend)",
+        "\ud83c\udfaf RSI Bullish Momentum Zone: 59.5"
+      ],
+      "weaknesses": [
+        "\u26a0\ufe0f High Valuation P/E: 123.0x"
       ]
     },
     {
@@ -15067,6 +15151,19 @@ window.stockData = {
       "symbol": "BAJFINANCE.NS",
       "clean_symbol": "BAJFINANCE",
       "name": "Bajaj Finance Ltd"
+    },
+    {
+      "date": "2027-01-01",
+      "date_tag": "Today",
+      "is_upcoming_3_days": true,
+      "type": "Quarterly Earnings Growth",
+      "title": "Strong Earnings Growth (YoY Profit +59.2%)",
+      "summary": "Company declared strong YoY revenue growth of 44.3% and Net Profit growth of 59.2%.",
+      "impact": "Bullish Re-rating \ud83d\ude80",
+      "impact_reason": "Beating growth expectations provides positive fundamental momentum.",
+      "symbol": "AEGISVOPAK.NS",
+      "clean_symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd"
     },
     {
       "date": "2027-01-01",
